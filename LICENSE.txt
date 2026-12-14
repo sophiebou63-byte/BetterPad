@@ -1,0 +1,81 @@
+BetterPad — License
+===================
+
+© 2026 Sophie Boucher. All rights reserved.
+
+BetterPad (formerly MicroLive) (the program, its audio engine, native libraries, interface, artwork,
+remote control and source code) is the work of Sophie Boucher (soso).
+
+1. What you may do
+   - Download, install and use BetterPad free of charge, for personal use,
+     on as many computers as you like.
+   - Freely use the sounds, recordings and creations you make with BetterPad:
+     they belong to you.
+   - Share the official download link.
+
+2. What is forbidden without the author's written permission
+   - Copying, modifying, adapting, translating or reusing all or part of the
+     source code, the audio engine or the artwork.
+   - Selling, renting, reselling or distributing BetterPad, modified or not,
+     including in a bundle, a download site or another program.
+   - Removing or altering the author, copyright and license notices.
+   - Decompiling or disassembling the program, except where the law expressly
+     allows it.
+   - Presenting BetterPad, or a derivative, as your own work.
+
+3. Warranty
+   BetterPad is provided "as is", without warranty of any kind. The author
+   cannot be held liable for damages arising from its use, to the extent
+   permitted by law. The audio engine changes your microphone's configuration:
+   it can be removed at any time from BetterPad ("Remove engine from mic").
+
+4. Third-party components
+   BetterPad uses components by other authors, under their own licenses
+   (see "Components used" in About, or the licenses folder).
+
+5. Contact
+   For any permission request: Sophie Boucher, via the project's GitHub page.
+
+This license is governed by French law. The French version prevails.
+
+
+BetterPad — Licence d’utilisation
+=================================
+
+© 2026 Sophie Boucher. Tous droits réservés.
+
+BetterPad (anciennement MicroLive) (le programme, son moteur audio, ses bibliothèques natives, son interface,
+ses illustrations, sa télécommande et son code source) est l’œuvre de Sophie Boucher (soso).
+
+1. Ce que tu peux faire
+   - Télécharger, installer et utiliser BetterPad gratuitement, pour un usage personnel,
+     sur autant d’ordinateurs que tu le souhaites.
+   - Utiliser librement les sons, enregistrements et créations que tu fais avec BetterPad :
+     ils t’appartiennent.
+   - Partager le lien officiel de téléchargement.
+
+2. Ce qui est interdit sans l’accord écrit de l’autrice
+   - Copier, modifier, adapter, traduire ou réutiliser tout ou partie du code source,
+     du moteur audio ou des illustrations.
+   - Vendre, louer, revendre ou distribuer BetterPad, modifié ou non, y compris dans
+     un pack, un site de téléchargement ou un autre logiciel.
+   - Retirer ou modifier les mentions d’auteur, de copyright et de cette licence.
+   - Décompiler ou désassembler le programme, sauf dans les cas où la loi l’autorise
+     expressément.
+   - Présenter BetterPad, ou un dérivé, comme ton propre travail.
+
+3. Garantie
+   BetterPad est fourni « tel quel », sans garantie d’aucune sorte. L’autrice ne peut
+   pas être tenue responsable des dommages liés à son utilisation, dans la limite
+   permise par la loi. Le moteur audio modifie la configuration de ton microphone :
+   il peut être retiré à tout moment depuis BetterPad (« Retirer le moteur du
+   micro »).
+
+4. Composants tiers
+   BetterPad utilise des composants d’autres auteurs, sous leurs propres licences
+   (voir « Composants utilisés » dans À propos, ou le dossier licenses).
+
+5. Contact
+   Pour toute demande d’autorisation : Sophie Boucher, via la page GitHub du projet.
+
+Cette licence est régie par le droit français.
