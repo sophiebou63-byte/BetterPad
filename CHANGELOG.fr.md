@@ -4,6 +4,17 @@
 
 Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur cette page. Jusqu'à la 0.30, l'appli s'appelait MicroLive.
 
+## 0.37.0 · Éditeur à côté de l'appli et listes à ta façon
+
+- L'**éditeur** s'ouvre à côté de l'appli et s'accroche à son bord comme une pièce de puzzle. BetterPad reste utilisable pendant que tu montes.
+- Glisse un son de BetterPad ou un fichier audio du PC directement sur une piste.
+- Rogner laisse le bloc en place, pour l'ajuster autant de fois que tu veux. Avant d'enregistrer, BetterPad demande quoi faire d'un silence entre deux blocs.
+- Les boutons d'écoute deviennent Pause ; nouveaux boutons « Depuis le début » et « Arrêter ».
+- **Choisis les dossiers à afficher** depuis la colonne Dossier, et donne une couleur à chaque dossier.
+- Les colonnes de l'accueil se choisissent, se déplacent et s'élargissent, avec des en-têtes plus clairs partout.
+- La diffusion peut démarrer sans appli activée ; le mixeur défile avec la molette.
+- Corrections : en anglais, une ligne pouvait montrer l'étoile ou le raccourci d'un autre son ; sur les téléphones larges, la barre du haut du pad était coupée.
+
 ## 0.36.0 · Interface Néon, mixeur et accueil à onglets
 
 - Nouvelle **interface Néon** (Paramètres › Apparence et langue) : onglets dans la barre du haut, barre latérale repliable, mixeur à côté des sons. Elle est proposée d'office aux nouveaux ; personne d'autre ne change d'interface.

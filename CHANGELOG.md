@@ -4,6 +4,17 @@
 
 Every version since 0.28, including those never released on this page. Up to 0.30 the app was called MicroLive.
 
+## 0.37.0 · Editor next to the app, and lists your way
+
+- The **editor** opens next to the app and snaps to its edge like a puzzle piece. You can keep using BetterPad while editing.
+- Drag a BetterPad sound or an audio file from your PC straight onto a track.
+- Trimming leaves the block in place, so you can adjust it as often as you like. Before saving, BetterPad asks what to do with silence between blocks.
+- Playback buttons turn into Pause; new "From the start" and "Stop" buttons.
+- **Choose the folders to show** from the Folder column, and give each folder a color.
+- Home page columns can be chosen, moved and resized, with clearer headers everywhere.
+- Streaming can start with no app enabled; the mixer scrolls with the mouse wheel.
+- Fixes: in English, a row could show another sound's star or shortcut; on wide phones, the pad's top bar was cut off.
+
 ## 0.36.0 · Neon interface, mixer and tabbed home
 
 - New **Neon interface** (Settings › Appearance and language): tabs in the top bar, foldable sidebar, mixer next to your sounds. It is the default for new users; nobody else is switched.
