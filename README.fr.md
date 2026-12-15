@@ -64,6 +64,8 @@ Relie un dossier BetterPad à un dossier de ton PC : chaque audio que tu y ajout
 
 <p align="center"><img src="assets/screenshots/fr/pad.png" alt="Le pad sur téléphone" width="100%"></p>
 
+**Tu peux même éditer un son depuis le pad :** ouvre le Studio sur ton téléphone, choisis un passage, coupe, ajoute un fondu, écoute le résultat, puis enregistre-le dans BetterPad. Le PC peut rester dans ton jeu.
+
 ## Et aussi
 
 | | |
