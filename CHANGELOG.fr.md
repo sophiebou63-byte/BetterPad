@@ -1,0 +1,70 @@
+# Changements
+
+[🇬🇧 English version](CHANGELOG.md)
+
+Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur cette page. Jusqu'à la 0.30, l'appli s'appelait MicroLive.
+
+## 0.36.0 · Interface Néon, mixeur et accueil à onglets
+
+- Nouvelle **interface Néon** (Paramètres › Apparence et langue) : onglets dans la barre du haut, barre latérale repliable, mixeur à côté des sons. Elle est proposée d'office aux nouveaux ; personne d'autre ne change d'interface.
+- L'onglet Diffusion devient un **mixeur** : une tranche pour ta voix, tes sons et chaque appli, avec volume, niveau et muet. Le muet coupe seulement dans le micro ; toi, tu entends toujours.
+- Retard mesuré et historique du niveau pendant la diffusion.
+- **Accueil à onglets** : Favoris, Récents, Ajoutés, Plus utilisés, Extraits.
+- Icônes de dossiers en couleur, avec le nombre de sons.
+- L'interface illustrée Sakura porte la mention « Projet » : elle n'est pas terminée.
+
+## 0.35.0 · Éditeur à plusieurs pistes *(jamais parue ici)*
+
+- **Jusqu'à 8 pistes** pour superposer des sons et des musiques, chacune avec son volume et son muet.
+- **Rogner en tirant le bord d'un bloc** ; tire dans l'autre sens pour récupérer le son.
+- Ctrl+clic pour choisir plusieurs blocs : les déplacer, retirer, copier ou leur mettre un fondu ensemble.
+- Bouton « Garder la sélection », annuler et rétablir en haut, et un avertissement quand le mélange est trop fort.
+
+## 0.34.0 · Outils d'accueil et aide de première visite *(jamais parue ici)*
+
+- Outils sur l'accueil : diffuser, enregistrer, sauver les dernières 10 s à 1 min, ouvrir l'éditeur. Tu les choisis et les ranges.
+- Éditeur accessible depuis toutes les pages, même vide, avec une recherche pour ajouter des sons de ta bibliothèque.
+- Un carré à côté d'un son en cours arrête seulement celui-là.
+- Colonnes au choix sur la page Extraits.
+- Option pour modifier aussi tes fichiers d'origine quand tu renommes ou remplaces un son (désactivée au départ).
+- Une confirmation de plus avant de supprimer des fichiers, et de petites aides la première fois que tu ouvres une page.
+
+## 0.33.0 · Page Extraits, annuler et rétablir *(jamais parue ici)*
+
+- **Annuler et rétablir** dans toute l'appli (Ctrl+Z, Ctrl+Y), jusqu'à sa fermeture.
+- Nouvelle page **Extraits**, et des extraits en boutons du soundboard sans créer de fichier.
+- Éditeur de son mieux rangé.
+- Au premier démarrage, choix entre garder des copies ou utiliser tes fichiers.
+- Bouton « Mises à jour » qui ouvre la page GitHub. BetterPad ne s'y connecte jamais tout seul.
+- Correction : certains choix des Paramètres étaient noirs sur fond sombre.
+
+## 0.32.0 · Loupe d'aide
+
+- **Loupe d'aide** : clique sur un élément entouré pour savoir à quoi il sert. La fiche peut être détachée.
+- « Ajoutés récemment » à l'accueil, et de nouvelles pages de guide.
+- Corrections : plantage au clic droit sur l'en-tête du tableau ; glisser plusieurs sons choisis les déplace tous.
+
+## 0.31.0 · MicroLive devient BetterPad
+
+- Nouveau nom et nouveau logo. Tes sons et tes réglages sont gardés.
+- Colonnes du tableau au choix et déplaçables.
+- Relier un dossier ou changer celui des enregistrements propose de copier ou déplacer les fichiers.
+- Plusieurs polices, défilement fluide, et le bip de début n'est plus enregistré.
+
+## 0.30.0 · Installateur et fichiers d'origine *(jamais parue ici)*
+
+- Installateur sans droits administrateur.
+- Volume, boucle et raccourci directement dans le tableau ; sons à glisser sur les dossiers.
+- Choix entre des copies et tes fichiers d'origine.
+- Message clair quand le micro n'est pas prêt, et un guide avec chapitres et zoom.
+
+## 0.29.0 · Paramètres, langues et guide *(jamais parue ici)*
+
+- Paramètres rangés en sections, avec export, import et remise par défaut.
+- Mode clair, sombre ou comme Windows ; français ou anglais.
+- Guide illustré, raccourci pour arrêter tous les sons, et lancement avec Windows.
+
+## 0.28.0 · Dossiers reliés *(jamais parue ici)*
+
+- **Dossiers reliés à ton PC** : les fichiers que tu y ajoutes arrivent tout seuls, sans doublon.
+- Copies nommées comme tes sons, et dossier des enregistrements au choix.
