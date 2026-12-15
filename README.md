@@ -64,6 +64,8 @@ Link a BetterPad folder to a folder on your PC: every audio file you add there s
 
 <p align="center"><img src="assets/screenshots/en/pad.png" alt="The phone pad" width="100%"></p>
 
+**You can even edit a sound from the pad:** open the Studio on your phone, pick a part, cut, add a fade, listen to the result, then save it in BetterPad. Your PC can stay in your game.
+
 ## And also
 
 | | |
