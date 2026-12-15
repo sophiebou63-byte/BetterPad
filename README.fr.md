@@ -18,26 +18,27 @@
 
 **BetterPad** est un soundboard gratuit pour Windows. Joue des bruitages, de la musique ou des extraits directement dans ton micro, et diffuse n'importe quelle appli (Spotify, un jeu, une vidéo) en même temps que ta voix. Tes amis entendent tout dans **Discord, VRChat, tes jeux ou tes appels** — sans câble virtuel, sans réglages compliqués.
 
-![Le soundboard de BetterPad](assets/screenshots/fr/soundboard.png)
+![Le soundboard de BetterPad](assets/screenshots/fr/neon-home.png)
 
 ## Pourquoi tu vas l'adorer
 
 - 🎛️ **Un vrai soundboard** — dossiers, favoris, récents, recherche, un volume et une boucle par son, un raccourci clavier par son (même en jeu, même réduit).
-- 🎧 **Tes applis dans ton micro** — coche Spotify, ton jeu ou ton navigateur, règle chaque volume, et ta voix reste devant. La musique baisse toute seule quand tu parles.
+- 🎧 **Un vrai mixeur** — ta voix, tes sons et chaque appli (Spotify, ton jeu, ton navigateur) ont leur volume, leur niveau et leur bouton muet. La musique peut baisser toute seule quand tu parles.
 - 📁 **Dossiers reliés à ton PC** — relie un dossier BetterPad à un dossier de ton ordinateur : chaque audio que tu y ajoutes arrive tout seul, sans doublon.
-- ✂️ **Éditeur intégré** — coupe, raccourcis, ajoute des fondus et crée des extraits avec leur propre boucle et raccourci.
+- ✂️ **Éditeur à plusieurs pistes** — superpose jusqu'à 8 pistes, rogne en tirant les bords, coupe, ajoute des fondus et crée des extraits avec leur propre boucle et raccourci.
 - 🔴 **Enregistrement et derniers instants** — enregistre ton PC, tes applis et ton micro, ou sauve « ce qui vient de se passer » en un raccourci.
 - 📱 **Télécommande sur téléphone** — scanne un QR code et pilote BetterPad depuis ton téléphone, avec un pad de boutons que tu composes toi-même.
 - 🛡️ **Protection de la voix** — coupe automatiquement ton micro dans une appli (comme Discord) pendant les sons choisis.
-- 🎨 **À ton image** — mode clair ou sombre, plusieurs polices, français ou anglais, et un guide illustré avec un tuto pas à pas.
+- ↩️ **Annuler et rétablir** — reviens sur un déplacement, un nom ou un réglage, jusqu'à la fermeture de l'appli.
+- 🎨 **À ton image** — interface Néon ou Originale, mode clair ou sombre, plusieurs polices, français ou anglais, et un guide illustré avec un tuto pas à pas.
 
 <table>
   <tr>
-    <td><img src="assets/screenshots/fr/diffusion.png" alt="Diffuser tes applis"></td>
+    <td><img src="assets/screenshots/fr/neon-mixer.png" alt="Mixeur"></td>
     <td><img src="assets/screenshots/fr/recording.png" alt="Enregistrer un son"></td>
   </tr>
   <tr>
-    <td align="center"><b>Diffuse tes applis</b> dans ton micro</td>
+    <td align="center"><b>Mixe</b> ta voix, tes sons et tes applis</td>
     <td align="center"><b>Enregistre</b> ton PC, tes applis et ton micro</td>
   </tr>
   <tr>
@@ -63,12 +64,14 @@ Va sur la **[dernière version](https://github.com/sophiebou63-byte/BetterPad/re
 
 **Configuration :** Windows 10 ou 11 (64 bits). Rien d'autre à installer.
 
+**Ce qui a changé :** voir la [liste des changements, version par version](CHANGELOG.fr.md).
+
 ## Bien démarrer
 
 1. **Prépare ton micro :** Paramètres › Micro et sortie → choisis le micro que tu utilises dans Discord ou ton jeu → **Installer le moteur** (une seconde, sans redémarrer).
 2. **Ajoute des sons :** glisse des fichiers audio (mp3, wav, ogg…) dans la fenêtre, ou utilise **Importer des sons**.
 3. **Joue :** clique sur ▶ — tes amis l'entendent dans ton micro.
-4. **Diffuse tes applis :** onglet Diffusion → coche tes applis → **Démarrer la diffusion**.
+4. **Diffuse tes applis :** onglet Mixeur → active tes applis → **Démarrer la diffusion**.
 
 Le guide illustré complet est dans l'appli (onglet **Guide**).
 

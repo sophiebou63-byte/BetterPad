@@ -18,26 +18,27 @@
 
 **BetterPad** is a free soundboard for Windows. Play sound effects, music or clips straight into your microphone, and stream any app (Spotify, a game, a video) along with your voice. Your friends hear everything in **Discord, VRChat, games or calls** — no virtual cable, no complicated setup.
 
-![BetterPad soundboard](assets/screenshots/en/soundboard.png)
+![BetterPad soundboard](assets/screenshots/en/neon-home.png)
 
 ## Why you'll like it
 
 - 🎛️ **A real soundboard** — folders, favorites, recents, search, a volume and a loop per sound, a global keyboard shortcut per sound (works in game, even minimized).
-- 🎧 **Stream your apps into your mic** — tick Spotify, your game or your browser, set each volume, and your voice stays on top. Music lowers by itself when you talk.
+- 🎧 **A real mixer** — your voice, your sounds and each app (Spotify, your game, your browser) have their own volume, level and mute. Music can lower by itself when you talk.
 - 📁 **Folders linked to your PC** — link a BetterPad folder to a folder on your computer: every audio file you add there shows up by itself, with no duplicates.
-- ✂️ **Built-in editor** — trim, cut, fade, and save clips with their own loop and shortcut.
+- ✂️ **Multitrack editor** — layer up to 8 tracks, trim by dragging edges, cut, fade, and save clips with their own loop and shortcut.
 - 🔴 **Record & instant replay** — record your PC, your apps and your mic, or save "what just happened" with one shortcut.
 - 📱 **Phone remote** — scan a QR code and control BetterPad from your phone with a button pad you design yourself.
 - 🛡️ **Voice protection** — automatically mutes your mic in an app (like Discord) while chosen sounds play.
-- 🎨 **Make it yours** — light or dark mode, several fonts, English or French, and an illustrated guide with a step-by-step tour.
+- ↩️ **Undo and redo** — go back on a move, a rename or a setting, until you close the app.
+- 🎨 **Make it yours** — Neon or Original interface, light or dark mode, several fonts, English or French, and an illustrated guide with a step-by-step tour.
 
 <table>
   <tr>
-    <td><img src="assets/screenshots/en/diffusion.png" alt="Stream your apps"></td>
+    <td><img src="assets/screenshots/en/neon-mixer.png" alt="Mixer"></td>
     <td><img src="assets/screenshots/en/recording.png" alt="Record a sound"></td>
   </tr>
   <tr>
-    <td align="center"><b>Stream your apps</b> into your mic</td>
+    <td align="center"><b>Mix</b> your voice, sounds and apps</td>
     <td align="center"><b>Record</b> your PC, apps and mic</td>
   </tr>
   <tr>
@@ -63,12 +64,14 @@ Go to the **[latest release](https://github.com/sophiebou63-byte/BetterPad/relea
 
 **Requirements:** Windows 10 or 11 (64-bit). Nothing else to install.
 
+**What changed:** see the [list of changes, version by version](CHANGELOG.md).
+
 ## Getting started
 
 1. **Set up your mic:** Settings › Mic and output → choose the mic you use in Discord or your game → **Install the engine** (takes a second, no restart).
 2. **Add sounds:** drag audio files (mp3, wav, ogg…) into the window, or use **Import sounds**.
 3. **Play:** click ▶ on a sound — your friends hear it in your mic.
-4. **Stream apps:** Streaming tab → tick your apps → **Start streaming**.
+4. **Stream apps:** Mixer tab → switch on your apps → **Start streaming**.
 
 The full illustrated guide is built into the app (**Guide** tab).
 
