@@ -44,7 +44,7 @@ Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active le
 
 Une barre se pose devant ton jeu : derniers instants, enregistrement, diffusion, lecture et arrêt des sons. Un clic dessus ne te fait pas quitter la partie. Ouvre le panneau pour chercher un son, ou réduis la barre à quelques icônes.
 
-Un moment drôle vient de passer ? Sauve-le, ouvre-le dans l'éditeur, choisis le passage et **diffuse-le dans ton micro sans rien enregistrer**.
+Un moment drôle vient de passer ? Sauve-le, ouvre-le dans l'éditeur, choisis le passage et **diffuse-le dans ton micro sans rien enregistrer**. Il ne vaut pas le coup ? Supprime-le depuis la même fenêtre.
 
 <sub>Fonctionne avec les jeux en fenêtre ou sans bordure. En plein écran exclusif, Windows cache la barre. BetterPad ne s'injecte dans aucun jeu.</sub>
 

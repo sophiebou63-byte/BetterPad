@@ -4,6 +4,17 @@
 
 Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur cette page. Jusqu'à la 0.30, l'appli s'appelait MicroLive.
 
+## 0.43.0 · Faire le tri et glisser des sons sans quitter le jeu
+
+- **Clic droit sur un son en mode gaming** : l’écouter, l’éditer, lui donner un raccourci, le renommer, le déplacer ou le supprimer.
+- **Glisse un son** du panneau gaming sur une piste de son éditeur.
+- **Supprime une capture ratée** directement depuis l’éditeur du mode gaming. Aussi sur le pad, depuis le Studio ou le menu d’un bouton.
+- BetterPad demande toujours avant. Les fichiers supprimés vont dans la corbeille de Windows.
+
+## 0.42.1 · Un crayon sur la barre mini *(jamais parue ici)*
+
+- La barre mini du mode gaming a un crayon qui ouvre ta dernière capture dans l’éditeur. Un point s’y allume quand elle est prête.
+
 ## 0.42.0 · Accueil plus joli et mode gaming plus visible
 
 - **Outils de l'accueil redessinés**, assortis à l'interface. Chaque carte montre son état : arrêtée, en direct, ou temps d'enregistrement.
