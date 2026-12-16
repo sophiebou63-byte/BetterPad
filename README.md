@@ -189,7 +189,11 @@ No. BetterPad is free for everyone, but its code isn't public.
 
 ## 🔮 Maybe in a future version
 
-**A voice changer**, with the option to import RVC voices. It's an idea I'm looking into: nothing is built yet, and there is no date or promise.
+These are ideas I'm looking into: nothing is built yet, and there is no date or promise. Extensions would be **optional**: BetterPad stays the same if you don't install them.
+
+- 🎙️ **An RVC voice extension**: a voice changer, with the option to import RVC voices.
+- 🌐 **A browser extension**: right-click a media in Chrome (or a compatible browser) to download the MP3. It lands straight in a "Downloads" folder in the app, or a folder of yours that you choose, ready to edit without importing it by hand.
+- 🧩 **Build your own extensions**: an API so anyone can make their own extensions.
 
 Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
