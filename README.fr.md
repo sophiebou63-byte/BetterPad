@@ -170,6 +170,12 @@ Non. BetterPad est gratuit pour un usage personnel, mais son code n'est pas publ
 
 </details>
 
+## 🔮 Peut-être dans une future version
+
+**Un modificateur de voix**, avec la possibilité d'importer des voix RVC. C'est une idée à l'étude : rien n'est encore fait, et il n'y a ni date ni promesse.
+
+Ça t'intéresse ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
+
 ## Suivre le projet
 
 - 🆕 [Toute l'histoire de l'appli, depuis la 0.1](CHANGELOG.fr.md)

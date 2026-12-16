@@ -170,6 +170,12 @@ No. BetterPad is free for personal use, but its code isn't public.
 
 </details>
 
+## 🔮 Maybe in a future version
+
+**A voice changer**, with the option to import RVC voices. It's an idea I'm looking into: nothing is built yet, and there is no date or promise.
+
+Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
+
 ## Follow the project
 
 - 🆕 [The app's whole history, since 0.1](CHANGELOG.md)
