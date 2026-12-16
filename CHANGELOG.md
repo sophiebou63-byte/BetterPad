@@ -2,7 +2,18 @@
 
 [🇫🇷 Version française](CHANGELOG.fr.md)
 
-Every version since 0.28, including those never released on this page. Up to 0.30 the app was called MicroLive.
+The app's whole history, from the latest to the very first version. Many of these were never released here: their notes are kept to show how it grew. Up to 0.30 it was called MicroLive.
+
+| Date | Version | Milestone |
+| --- | --- | --- |
+| Nov 8, 2026 | 0.1 | First prototype |
+| Nov 9, 2026 | 0.3.2 | Its own audio engine |
+| Nov 10, 2026 | 0.4 → 0.9 | Soundboard, recording, editor, instant replay |
+| Dec 6, 2026 | 0.24.5 | Phone pad and studio already there |
+| Dec 14, 2026 | 0.31.0 | MicroLive becomes BetterPad |
+| Dec 16, 2026 | 0.43.0 | Gaming mode, mixer and multitrack editor |
+
+**Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
 
 ## 0.43.0 · Clean up and drag sounds without leaving the game
 
@@ -133,3 +144,292 @@ Every version since 0.28, including those never released on this page. Up to 0.3
 
 - **Folders linked to your PC**: files you add there arrive by themselves, without duplicates.
 - Copies named like your sounds, and a choice of recordings folder.
+
+<a id="pad"></a>
+
+# MicroLive: the pad grows (0.17 to 0.27)
+
+## 0.27.0 · Pad profiles
+
+- **Several pads** to choose from (profiles): create, copy or rename them. Switching never deletes anything.
+- The pad search becomes a magnifier in the tab row.
+- Cleaner recordings and instant replays when the sound is loud.
+
+## 0.26.9 · Pad folders easier to set up
+
+- Open, move or delete a pad folder from the top of its sheet, with a clear "Settings" button.
+
+## 0.26.8 · Mini-folders on the pad
+
+- **Group several buttons in a pad folder**: drag them onto it, open it with a tap.
+- When deleting a folder, choose whether to keep its buttons.
+
+## 0.26.7 · Free placement on the pad
+
+- Buttons stick to their neighbors, to the quarter cell or to the pixel.
+- The pad’s scrollbar is hidden, with a button to show it.
+
+## 0.26.6 · Instant replay counter
+
+- The counter shows the time **not saved yet**: saving 10 seconds takes them off.
+
+## 0.26.5 · Waveform fixed
+
+- Fixed a part of the waveform missing on screen. The sound itself was fine.
+
+## 0.26.4 · Smoother editor
+
+- Resizing the editor no longer slows it down.
+- **Preview volume** and a **Pause** button, in the app and on the pad.
+
+## 0.26.3 · Sound name after editing
+
+- Replacing a sound in the editor now also applies the new name you typed.
+
+## 0.26.2 · Back to the classic mic
+
+- The virtual outputs from 0.26.0 and 0.26.1 are removed: too complicated. Everything goes through your real mic again.
+- The pad search moves above the pages.
+
+## 0.26.1 · Mic choice and pad search
+
+- A button to change mic or output without getting stuck.
+- **Search the whole library from the pad.**
+
+## 0.26.0 · Trial of separate virtual outputs
+
+- Trial: voice only to Discord, sounds to games. Dropped in 0.26.2.
+
+## 0.25.1 · Choose the protection hotkey
+
+- Voice protection accepts the key combination you want.
+
+## 0.25.0 · Voice protection
+
+- **Mutes your mic in an app (Discord…) while certain sounds play**, using that app’s own hotkey.
+- Can be set from the pad, with a shield button.
+
+## 0.24.9 · Menu inside the button name
+
+- On the pad, tapping the name of a picture button opens its menu; tapping the picture plays the sound.
+
+## 0.24.8 · Preview from the pad
+
+- **Preview a sound on the phone** without sending it to the mic.
+- Choose which clip a button plays.
+
+## 0.24.7 · Change a page’s folder
+
+- Changing the folder of a pad page replaces its sounds properly, or keeps them if you prefer.
+
+## 0.24.6 · Capture sources from the pad
+
+- Choose on the pad what gets recorded: PC, apps, mic. Separate settings for recording and instant replay.
+
+## 0.24.5 · More reliable touch pad
+
+- One tap no longer triggers two actions.
+- Remove or delete a sound from the pad’s studio, using the Windows Recycle Bin.
+- Clips are only created when you ask for them.
+
+## 0.24.4 · Large libraries
+
+- The grid stays light even with many sounds.
+
+## 0.24.3 · Hotkeys always active
+
+- Hotkeys work during an import or with the editor open.
+- Pad studio: your edit comes back after a Wi-Fi drop.
+
+## 0.24.2 · Protected library
+
+- **Automatic daily backup**, and a button to restore it if something goes wrong.
+- Sending files to the Recycle Bin no longer freezes the app.
+
+## 0.24.1 · Fast import and duplicates
+
+- Import many files with a progress bar and a Cancel button.
+- Files already in the library are recognized, even under another name.
+
+## 0.24.0 · Lighter app and pad
+
+- No more short freeze each time a sound plays.
+- Volume changes are heard right away.
+- The editor asks before dropping an edit.
+
+## 0.23.3 · Smoother scrolling
+
+- Smoother mouse wheel and folder switching.
+
+## 0.23.2 · Lighter interface
+
+- The illustrated interface asks far less of the graphics card.
+
+## 0.23.1 · Navigation without freezes
+
+- Changing view or folder no longer freezes the app.
+
+## 0.23.0 · Cleaner sound
+
+- **Anti-click fades** when sounds start, pause and stop.
+- Gentler limiter: a loud sound no longer distorts your voice.
+
+## 0.22.0 · Stable sound and instant navigation
+
+- No more dropouts coming back over time.
+- Automatic recovery after sleep or an unplugged mic.
+- Pages open right away.
+
+## 0.21.0 · Play, Pause and Stop on the pad
+
+- Three big buttons at the bottom of the pad.
+- An error no longer closes the app while live, and only one window opens at a time.
+
+## 0.20.6 · Two-column pad home
+
+- Favorites on the left, recent sounds on the right.
+- Two previews: "from here" or "the selection".
+
+## 0.20.5 · Copy the selection or the block
+
+- Two separate buttons to copy a part or a whole block.
+- Button pictures crop themselves, and the pad editor can use the full width.
+
+## 0.20.4 · Separate playback point
+
+- Clicking the waveform sets a playback point without losing the selection.
+
+## 0.20.3 · Copy, paste and zoom
+
+- **Copy and paste** between sounds, and between the app and the pad.
+- Zoom in the clip selector.
+
+## 0.20.2 · Free sizes on the pad
+
+- Drag a button’s corner to resize it.
+- Custom order, and pictures filling the whole button.
+
+## 0.20.1 · Pad updated live
+
+- Favorites and recent sounds follow the PC right away.
+- One sound can have several buttons.
+
+## 0.20.0 · Block editor and drag and drop
+
+- **The editor works with blocks**: cut, move, and drag fades with the mouse.
+- **Drag files or folders** into the library.
+- Find an original file that was moved.
+
+## 0.19.1 · Bigger pictures on the pad
+
+- Bigger pictures, and right-click no longer opens the browser’s menu.
+
+## 0.19.0 · Pad mini-menu and volumes
+
+- A ▾ menu on each button: loop, pause, volume, favorite.
+- Buttons show what is playing and the time left.
+- **Volume of your voice** and of your apps, in the app and on the pad.
+
+## 0.18.2 · A sound from a clip
+
+- Save only the part you chose, or turn a clip into a new sound.
+
+## 0.18.1 · Right-click fix
+
+- Right-clicking a sound no longer closes the app.
+- Several clips per sound on the pad too.
+
+## 0.18.0 · Several clips and automatic lowering
+
+- **Several clips per sound**, each with its own loop and hotkey.
+- **Music lowers when you talk**, or while a sound plays.
+- Select several sounds at once.
+
+## 0.17.5 · Right-click and loops
+
+- Right-click a sound for its options; the same hotkey starts and stops a loop.
+
+## 0.17.4 · More compatible mics
+
+- The engine accepts many more mics and formats, and undoes everything if the setup fails.
+
+## 0.17.3 · Sakura artwork cleaned up
+
+- Panels of the illustrated interface redrawn.
+
+## 0.17.2 · Grid with icons
+
+- List or grid in the Original interface, with an icon for each sound.
+
+## 0.17.1 · Manage sounds from the pad
+
+- Rename, move, create a clip or a hotkey from the phone.
+
+## 0.17.0 · The phone pad
+
+- **Your phone becomes a remote**: scan the QR code, build your pages and buttons.
+- **Studio on the phone** to record and trim sounds.
+
+<a id="debuts"></a>
+
+# MicroLive: the early days (0.1 to 0.14)
+
+## 0.14.0 · Illustrated interface
+
+- New drawn interface, with cherry trees and lanterns (the future Sakura).
+- A personal icon for each sound.
+
+## 0.10.0 · Styles and icons
+
+- First layouts, styles and personal icons.
+
+## 0.9.3 · Two mics
+
+- Mix two mics and choose where the sound goes.
+
+## 0.9.1 · Sturdier instant replay
+
+- The memory keeps going even if a source drops for a moment.
+
+## 0.9.0 · Clips and Recycle Bin
+
+- **Pick a part on the waveform** and play it, looped or with its own hotkey.
+- Remove a sound, or delete its files too.
+- One folder for all recordings.
+
+## 0.8 · Folder order and fades
+
+- Arrange your folders in the order you like.
+- Fade-in, fade-out and softer cuts.
+
+## 0.7 · Cut parts out
+
+- Delete a part of a sound, and undo if needed.
+- Customizable home, and sorting by favorites.
+
+## 0.6 · Instant replay
+
+- **Save what just happened**, from 10 seconds to 10 minutes.
+- Stream all the PC’s sound at once.
+
+## 0.5 · Recording, editor and hotkeys
+
+- **Record** the PC, an app or the mic.
+- First editor, with the sound’s waveform.
+- One hotkey per sound, even minimized.
+
+## 0.4 · The soundboard
+
+- **Import your sounds**, sort them into folders and play them into your mic.
+- Favorites, search, loop and volume for each sound.
+
+## 0.3.2 · Its own audio engine
+
+- **The app’s own audio engine**, installed in your real mic, with no virtual cable and no reboot.
+- Setup checks itself and undoes everything if it fails.
+
+## 0.1 · The very first prototype
+
+- Sends the sound of one or more chosen apps into the mic, along with your voice.
+
+*Notes for versions 0.2, 0.3.0, 0.3.1, 0.9.2, 0.11 to 0.13, 0.15 and 0.16 could not be found.*

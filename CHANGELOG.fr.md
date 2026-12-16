@@ -2,7 +2,18 @@
 
 [🇬🇧 English version](CHANGELOG.md)
 
-Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur cette page. Jusqu'à la 0.30, l'appli s'appelait MicroLive.
+Toute l'histoire de l'appli, de la plus récente à la toute première version. Beaucoup de ces versions ne sont jamais parues ici : leurs notes sont gardées pour montrer son évolution. Jusqu'à la 0.30, elle s'appelait MicroLive.
+
+| Date | Version | Étape |
+| --- | --- | --- |
+| 8 nov. 2026 | 0.1 | Premier prototype |
+| 9 nov. 2026 | 0.3.2 | Son propre moteur audio |
+| 10 nov. 2026 | 0.4 → 0.9 | Soundboard, enregistrement, éditeur, derniers instants |
+| 6 déc. 2026 | 0.24.5 | Pad et studio sur téléphone déjà en place |
+| 14 déc. 2026 | 0.31.0 | MicroLive devient BetterPad |
+| 16 déc. 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
+
+**Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
 ## 0.43.0 · Faire le tri et glisser des sons sans quitter le jeu
 
@@ -133,3 +144,292 @@ Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur c
 
 - **Dossiers reliés à ton PC** : les fichiers que tu y ajoutes arrivent tout seuls, sans doublon.
 - Copies nommées comme tes sons, et dossier des enregistrements au choix.
+
+<a id="pad"></a>
+
+# MicroLive : le pad grandit (0.17 à 0.27)
+
+## 0.27.0 · Profils du pad
+
+- **Plusieurs pads** au choix (profils) : en créer, copier, renommer. Changer de profil ne supprime rien.
+- Recherche du pad réduite à une loupe, dans la ligne des onglets.
+- Enregistrements et derniers instants plus propres quand le son est fort.
+
+## 0.26.9 · Dossiers du pad plus faciles à régler
+
+- Ouvrir, déplacer ou supprimer un dossier du pad se trouve en haut de sa fiche, avec un bouton « Réglages » visible.
+
+## 0.26.8 · Petits dossiers sur le pad
+
+- **Range plusieurs boutons dans un dossier** du pad : glisse-les dessus, ouvre-le d’un toucher.
+- En supprimant un dossier, choisis de garder ses boutons ou non.
+
+## 0.26.7 · Placement libre sur le pad
+
+- Les boutons se collent à leurs voisins, au quart de case ou au pixel près.
+- Barre de défilement du pad masquée, avec un bouton pour la montrer.
+
+## 0.26.6 · Compteur des derniers instants
+
+- Le compteur montre le temps **pas encore sauvé** : sauver 10 secondes les retire du compteur.
+
+## 0.26.5 · Onde corrigée
+
+- Correction d’une partie de l’onde qui manquait à l’écran. Le son n’était pas touché.
+
+## 0.26.4 · Éditeur plus fluide
+
+- Agrandir l’éditeur ne le ralentit plus.
+- **Volume d’écoute** et bouton **Pause**, dans l’appli et sur le pad.
+
+## 0.26.3 · Nom du son après édition
+
+- Remplacer un son dans l’éditeur applique aussi le nouveau nom saisi.
+
+## 0.26.2 · Retour au micro classique
+
+- Les sorties virtuelles des 0.26.0 et 0.26.1 sont retirées : trop compliquées. Tout passe de nouveau par ton vrai micro.
+- La recherche du pad passe au-dessus des pages.
+
+## 0.26.1 · Choix des micros et recherche sur le pad
+
+- Bouton pour changer de micro ou de sortie sans rester bloqué.
+- **Recherche dans toute la bibliothèque depuis le pad.**
+
+## 0.26.0 · Essai de sorties virtuelles séparées
+
+- Essai : la voix seule vers Discord, les sons vers les jeux. Abandonné en 0.26.2.
+
+## 0.25.1 · Raccourci de protection au choix
+
+- La protection de la voix accepte la combinaison de touches que tu veux.
+
+## 0.25.0 · Protection de la voix
+
+- **Coupe ton micro dans une appli (Discord…) pendant certains sons**, grâce à son propre raccourci.
+- Réglable depuis le pad, avec un bouton bouclier.
+
+## 0.24.9 · Menu dans le nom des boutons
+
+- Sur le pad, toucher le nom d’un bouton illustré ouvre son menu ; toucher l’image joue le son.
+
+## 0.24.8 · Écouter depuis le pad
+
+- **Écouter un son sur le téléphone** sans l’envoyer dans le micro.
+- Choisir quel extrait joue un bouton.
+
+## 0.24.7 · Changer le dossier d’une page
+
+- Changer le dossier d’une page du pad remplace bien ses sons, ou les garde si tu préfères.
+
+## 0.24.6 · Sources de capture depuis le pad
+
+- Choisis sur le pad ce qui est enregistré : PC, applis, micro. Réglages séparés pour l’enregistrement et les derniers instants.
+
+## 0.24.5 · Pad tactile plus fiable
+
+- Un appui ne déclenche plus deux actions à la fois.
+- Retirer ou supprimer un son depuis le studio du pad, avec la corbeille de Windows.
+- Les extraits se créent seulement quand tu le demandes.
+
+## 0.24.4 · Grandes bibliothèques
+
+- La grille reste légère même avec beaucoup de sons.
+
+## 0.24.3 · Raccourcis toujours actifs
+
+- Les raccourcis marchent pendant un import ou avec l’éditeur ouvert.
+- Studio du pad : ton montage est retrouvé après une coupure du Wi-Fi.
+
+## 0.24.2 · Bibliothèque protégée
+
+- **Sauvegarde automatique chaque jour**, et bouton pour restaurer en cas de problème.
+- L’envoi à la corbeille ne fige plus l’appli.
+
+## 0.24.1 · Import rapide et doublons
+
+- Import de nombreux fichiers avec barre de progression et bouton Annuler.
+- Les fichiers déjà présents sont reconnus, même avec un autre nom.
+
+## 0.24.0 · Appli et pad plus légers
+
+- Plus de petit blocage à chaque son joué.
+- Les changements de volume s’entendent tout de suite.
+- L’éditeur demande avant d’abandonner un montage.
+
+## 0.23.3 · Défilement plus fluide
+
+- Molette et changement de dossier plus fluides.
+
+## 0.23.2 · Interface plus légère
+
+- L’interface illustrée demande beaucoup moins à la carte graphique.
+
+## 0.23.1 · Navigation sans blocage
+
+- Changer de vue ou de dossier ne fige plus l’appli.
+
+## 0.23.0 · Un son plus propre
+
+- **Fondus anti-clic** au début, à la pause et à l’arrêt des sons.
+- Limiteur plus doux : ta voix n’est plus déformée par un son fort.
+
+## 0.22.0 · Son stable et navigation instantanée
+
+- Plus de coupures qui reviennent au fil des minutes.
+- Reprise automatique après une veille ou un micro débranché.
+- Les pages s’ouvrent tout de suite.
+
+## 0.21.0 · Lecture, Pause et Stop sur le pad
+
+- Trois grands boutons en bas du pad.
+- Une erreur ne ferme plus l’appli en plein direct, et une seule fenêtre s’ouvre à la fois.
+
+## 0.20.6 · Accueil du pad en deux colonnes
+
+- Favoris à gauche, récents à droite.
+- Deux écoutes : « d’ici » ou « la sélection ».
+
+## 0.20.5 · Copier la sélection ou le bloc
+
+- Deux boutons séparés pour copier un passage ou un bloc entier.
+- Images des boutons recadrées toutes seules, et éditeur du pad en pleine largeur.
+
+## 0.20.4 · Point de lecture séparé
+
+- Cliquer sur l’onde pose un point de lecture sans perdre la sélection.
+
+## 0.20.3 · Copier, coller et zoom
+
+- **Copier et coller** entre les sons, et entre l’appli et le pad.
+- Zoom dans le sélecteur d’extraits.
+
+## 0.20.2 · Tailles libres sur le pad
+
+- Tire le coin d’un bouton pour changer sa taille.
+- Ordre personnalisé, et image sur tout le bouton.
+
+## 0.20.1 · Pad à jour en direct
+
+- Favoris et récents suivent le PC tout de suite.
+- Un même son peut avoir plusieurs boutons.
+
+## 0.20.0 · Éditeur à blocs et glisser-déposer
+
+- **L’éditeur travaille par blocs** : couper, déplacer, fondus à tirer à la souris.
+- **Glisse des fichiers ou des dossiers** dans la bibliothèque.
+- Retrouver un fichier d’origine déplacé.
+
+## 0.19.1 · Grandes images sur le pad
+
+- Images plus grandes, et le menu du navigateur ne s’ouvre plus au clic droit.
+
+## 0.19.0 · Mini-menu et volumes du pad
+
+- Menu ▾ sur chaque bouton : boucle, pause, volume, favori.
+- Les boutons montrent la lecture en cours et le temps restant.
+- **Volume de ta voix** et des applis, dans l’appli et sur le pad.
+
+## 0.18.2 · Un son à partir d’un extrait
+
+- Enregistre seulement le passage choisi, ou transforme un extrait en nouveau son.
+
+## 0.18.1 · Correction du clic droit
+
+- Le clic droit sur un son ne ferme plus l’appli.
+- Plusieurs extraits par son aussi sur le pad.
+
+## 0.18.0 · Plusieurs extraits et baisse automatique
+
+- **Plusieurs extraits par son**, chacun avec sa boucle et son raccourci.
+- **La musique baisse quand tu parles**, ou pendant un son.
+- Choisir plusieurs sons à la fois.
+
+## 0.17.5 · Clic droit et boucles
+
+- Clic droit sur un son pour ses options ; le même raccourci lance et arrête une boucle.
+
+## 0.17.4 · Plus de micros compatibles
+
+- Le moteur accepte beaucoup plus de micros et de formats, et revient en arrière si l’installation échoue.
+
+## 0.17.3 · Décor Sakura nettoyé
+
+- Panneaux de l’interface illustrée redessinés.
+
+## 0.17.2 · Grille avec icônes
+
+- Liste ou grille dans l’interface Originale, avec une icône par son.
+
+## 0.17.1 · Gérer ses sons depuis le pad
+
+- Renommer, déplacer, créer un extrait ou un raccourci depuis le téléphone.
+
+## 0.17.0 · Le pad sur téléphone
+
+- **Ton téléphone devient une télécommande** : scanne le QR code, compose tes pages et tes boutons.
+- **Studio sur le téléphone** pour enregistrer et couper des sons.
+
+<a id="debuts"></a>
+
+# MicroLive : les débuts (0.1 à 0.14)
+
+## 0.14.0 · Interface illustrée
+
+- Nouvelle interface dessinée, avec cerisiers et lanternes (la future Sakura).
+- Une icône personnelle pour chaque son.
+
+## 0.10.0 · Styles et icônes
+
+- Essais de dispositions, de styles et d’icônes personnelles.
+
+## 0.9.3 · Deux micros
+
+- Mélange deux micros et choisis où part le son.
+
+## 0.9.1 · Derniers instants plus solides
+
+- La mémoire continue même si une source se coupe un moment.
+
+## 0.9.0 · Extraits et corbeille
+
+- **Choisis un passage sur l’onde** et joue-le, en boucle ou avec son raccourci.
+- Retirer un son, ou supprimer aussi ses fichiers.
+- Un dossier pour tous les enregistrements.
+
+## 0.8 · Ordre des dossiers et fondus
+
+- Range tes dossiers dans l’ordre que tu veux.
+- Fondus d’entrée et de sortie, et coupes adoucies.
+
+## 0.7 · Couper des passages
+
+- Supprime un passage d’un son, et annule si besoin.
+- Accueil au choix, et tri par favoris.
+
+## 0.6 · Derniers instants
+
+- **Sauve ce qui vient de se passer**, de 10 secondes à 10 minutes.
+- Diffuse tout le son du PC d’un coup.
+
+## 0.5 · Enregistrement, éditeur et raccourcis
+
+- **Enregistrer** le PC, une appli ou le micro.
+- Premier éditeur avec l’onde du son.
+- Un raccourci par son, même fenêtre réduite.
+
+## 0.4 · Le soundboard
+
+- **Importe tes sons**, range-les en dossiers et joue-les dans ton micro.
+- Favoris, recherche, boucle et volume par son.
+
+## 0.3.2 · Un moteur audio maison
+
+- **Moteur audio de l’appli**, installé dans ton vrai micro, sans câble virtuel ni redémarrage.
+- L’installation se vérifie toute seule et revient en arrière en cas d’échec.
+
+## 0.1 · Le tout premier prototype
+
+- Envoie le son d’une ou plusieurs applis choisies dans le micro, avec ta voix.
+
+*Je n'ai pas retrouvé les notes des versions 0.2, 0.3.0, 0.3.1, 0.9.2, 0.11 à 0.13, 0.15 et 0.16.*
