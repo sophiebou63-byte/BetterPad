@@ -49,10 +49,9 @@ BetterPad (anciennement MicroLive) (le programme, son moteur audio, ses biblioth
 ses illustrations, sa télécommande et son code source) est l’œuvre de Sophie Boucher (soso).
 
 1. Ce que tu peux faire
-   - Télécharger, installer et utiliser BetterPad gratuitement. Tout le monde peut
-     s’en servir, y compris pour des streams, des vidéos ou un travail qui rapportent
-     de l’argent,
-     sur autant d’ordinateurs que tu le souhaites.
+   - Télécharger, installer et utiliser BetterPad gratuitement, sur autant d’ordinateurs
+     que tu le souhaites. Tout le monde peut s’en servir, y compris pour des streams,
+     des vidéos ou un travail qui rapportent de l’argent.
    - Utiliser librement les sons, enregistrements et créations que tu fais avec BetterPad :
      ils t’appartiennent.
    - Partager le lien officiel de téléchargement.
