@@ -1,0 +1,42 @@
+name: "🐞 Signaler un bug (français)"
+description: "Quelque chose ne marche pas dans BetterPad"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci ! Ces messages sont publics : masque les noms et les dossiers privés sur tes captures."
+  - type: textarea
+    id: what
+    attributes:
+      label: "Que se passe-t-il ?"
+      description: "Et à quoi tu t’attendais."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Comment le reproduire ?"
+      description: "Les étapes, une par ligne. Écris « je ne sais pas » si c’est arrivé une seule fois."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version de BetterPad"
+      description: "En bas à gauche de l’appli ou dans Paramètres. Exemple : 0.42.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Version de Windows"
+      description: "Exemple : Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: mic
+    attributes:
+      label: "Micro et appli utilisés"
+      description: "Utile pour un problème de son. Exemple : casque USB, Discord"
+    validations:
+      required: false

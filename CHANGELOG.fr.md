@@ -4,6 +4,49 @@
 
 Toutes les versions depuis la 0.28, même celles qui ne sont jamais parues sur cette page. Jusqu'à la 0.30, l'appli s'appelait MicroLive.
 
+## 0.42.0 · Accueil plus joli et mode gaming plus visible
+
+- **Outils de l'accueil redessinés**, assortis à l'interface. Chaque carte montre son état : arrêtée, en direct, ou temps d'enregistrement.
+- Le **mode gaming** a sa carte sur l'accueil et un bouton bien visible en haut.
+- « Derniers instants » montre sa mémoire qui se remplit.
+- Dans une petite fenêtre, tous les onglets restent visibles.
+- Guide, bulles de première visite et loupe à jour avec tout ce qui est arrivé depuis la 0.38.
+
+## 0.41.0 · Diffuser un passage sans l'enregistrer *(jamais parue ici)*
+
+- **Diffuser la sélection** depuis l'éditeur : le passage choisi part dans ton micro tel que tu l'entends, sans créer de fichier. Aussi sur le pad.
+- En mode gaming, « Éditer le dernier » ouvre le moment que tu viens de capturer.
+- **Taille au choix** pour la barre, le panneau et l’éditeur du mode gaming : tire leur coin.
+- Barre mini en icônes : enregistrer, diffuser, lecture/pause et arrêt.
+- Créer un extrait directement depuis l'éditeur.
+- Le mixeur à droite se replie (interface Néon).
+- Pad : rogne un bloc au doigt, sans que la vue bouge.
+
+## 0.40.0 · Un vrai studio sur ton téléphone *(jamais parue ici)*
+
+- Studio du pad : **ajoute des sons pendant le montage** et superpose jusqu’à 8 pistes.
+- Rétablir, garder la sélection et rogner les blocs.
+- Sur téléphone, les actions utiles restent sous le pouce. Sur PC, des raccourcis clavier.
+- À l’enregistrement, le pad demande quoi faire des silences entre les blocs.
+- Correction : en anglais, le bouton pour enregistrer le montage s’appelait « Record ».
+
+## 0.39.0 · Mode gaming et couleurs *(jamais parue ici)*
+
+- **Mode gaming** : une barre devant les jeux en fenêtre ou sans bordure, avec derniers instants, enregistrement, diffusion, arrêt et éditeur.
+- Panneau complet : recherche, dossiers, favoris, mode compact, opacité et mixage.
+- Un clic sur la barre ne fait pas sortir du jeu. BetterPad ne s’injecte dans aucun jeu.
+- **Nuancier** : une couleur pour l’appli, une autre pour le mode gaming. Treize toutes prêtes, ou la tienne.
+- Correction : la molette pouvait baisser une voix réglée au-dessus de 150 %.
+
+## 0.38.0 · Des dossiers sous contrôle, et changement de micro *(jamais parue ici)*
+
+- **Dossiers reliés** : rien ne s’ajoute sans ton accord. « Actualiser » propose les nouveaux fichiers : tout ajouter, ou choisir un par un.
+- **Change de micro** en un clic, même pendant la diffusion.
+- Première ouverture : BetterPad propose de préparer ton micro.
+- Volume dans ton casque : baisse ce que tu entends, sans rien changer pour tes amis.
+- Menu des dossiers plus clair, et de la place après la fin d’un son dans l’éditeur.
+- Corrections : un disque débranché ne fait plus croire que des sons sont supprimés ; un fichier remplacé sur le PC est maintenant mis à jour dans BetterPad.
+
 ## 0.37.0 · Éditeur à côté de l'appli et listes à ta façon
 
 - L'**éditeur** s'ouvre à côté de l'appli et s'accroche à son bord comme une pièce de puzzle. BetterPad reste utilisable pendant que tu montes.
