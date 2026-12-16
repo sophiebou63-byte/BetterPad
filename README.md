@@ -31,6 +31,8 @@
 **Windows 10 or 11, 64-bit.** Free for everyone, streamers included. No account, no ads.
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
+🛡️ **Installer checked:** no alerts from 69 antivirus engines. [See the VirusTotal scan](https://www.virustotal.com/gui/file/b4e3ea6d46e4dd27ea9c19fb934e6eb7f48f8abc57bbf61d8d88c3933e861f92/detection).
+
 ## Ready in 4 steps
 
 1. **Install** BetterPad with the `Setup.exe` file from the [latest release](https://github.com/sophiebou63-byte/BetterPad/releases/latest). No admin rights needed.
