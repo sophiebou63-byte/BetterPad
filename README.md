@@ -172,7 +172,7 @@ No. BetterPad is free for personal use, but its code isn't public.
 
 ## Follow the project
 
-- 🆕 [Every change, version by version](CHANGELOG.md)
+- 🆕 [The app's whole history, since 0.1](CHANGELOG.md)
 - 🐞 [Report a bug or suggest an idea](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose)
 - 💬 [Ask a question](https://github.com/sophiebou63-byte/BetterPad/discussions)
 - 🔒 [Privacy](PRIVACY.md)
