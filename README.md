@@ -11,7 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest">Portable version</a> · <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#faq">FAQ</a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
+  <br><sub>These two buttons start the download right away.</sub>
+</p>
+
+<p align="center">
+  <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#faq">FAQ</a>
 </p>
 
 <p align="center"><img src="assets/screenshots/en/home.png" alt="The BetterPad home page: sounds, tools and mixer" width="100%"></p>
