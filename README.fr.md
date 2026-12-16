@@ -189,7 +189,11 @@ Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 ## 🔮 Peut-être dans une future version
 
-**Un modificateur de voix**, avec la possibilité d'importer des voix RVC. C'est une idée à l'étude : rien n'est encore fait, et il n'y a ni date ni promesse.
+Ce sont des idées à l'étude : rien n'est encore fait, et il n'y a ni date ni promesse. Les extensions seraient **optionnelles** : BetterPad reste le même si tu ne les installes pas.
+
+- 🎙️ **Une extension voix RVC** : un modificateur de voix, avec la possibilité d'importer des voix RVC.
+- 🌐 **Une extension pour ton navigateur** : un clic droit sur un média dans Chrome (ou un navigateur compatible) pour télécharger le MP3. Il arrive directement dans un dossier « Téléchargements » de l'appli, ou dans un dossier à toi que tu choisis, prêt à éditer sans l'importer à la main.
+- 🧩 **Créer tes propres extensions** : une API pour que chacun puisse construire ses extensions lui-même.
 
 Ça t'intéresse ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
