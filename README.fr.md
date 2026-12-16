@@ -20,6 +20,8 @@
   <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#questions-fréquentes">Questions</a>
 </p>
 
+<p align="center"><sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
+
 <p align="center"><img src="assets/screenshots/fr/home.png" alt="L'accueil de BetterPad : les sons, les outils et le mixeur" width="100%"></p>
 <p align="center"><sub>L'accueil, avec le mixeur de tes applis à droite.</sub></p>
 
@@ -202,7 +204,3 @@ Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 BetterPad est **gratuit pour tout le monde**, y compris pour des streams ou des vidéos qui rapportent de l'argent. Le code et l'appli restent à leur autrice : tu ne peux ni les copier, ni les revendre. © 2026 Sophie Boucher (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify et Windows appartiennent à leurs propriétaires. BetterPad n'est affilié à aucun d'eux.
-
----
-
-<sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub>

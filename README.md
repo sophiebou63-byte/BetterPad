@@ -20,6 +20,8 @@
   <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#faq">FAQ</a>
 </p>
 
+<p align="center"><sub>BetterPad is a side project I'm sharing after losing my job. If you enjoy it and want to help, a small coffee is always appreciated: <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
+
 <p align="center"><img src="assets/screenshots/en/home.png" alt="The BetterPad home page: sounds, tools and mixer" width="100%"></p>
 <p align="center"><sub>The home page, with your app mixer on the right.</sub></p>
 
@@ -202,7 +204,3 @@ Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/Bet
 
 BetterPad is **free for everyone**, including streams or videos that earn money. The code and the app remain their author's: you may not copy or resell them. © 2026 Sophie Boucher (soso), all rights reserved. See [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify and Windows belong to their owners. BetterPad is not affiliated with any of them.
-
----
-
-<sub>BetterPad is a side project I'm sharing after losing my job. If you enjoy it and want to help, a small coffee is always appreciated: <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub>
