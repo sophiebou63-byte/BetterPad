@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#questions-fréquentes">Questions</a>
+  <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#-en-construction--des-trucs-super-cool-arrivent">🚧 À venir</a> · <a href="#questions-fréquentes">Questions</a>
 </p>
 
 <p align="center"><sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
@@ -34,6 +34,15 @@
 **Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 
+## 🚧 En construction : des trucs super cool arrivent
+
+BetterPad grandit vite, et la suite s'annonce encore meilleure. Voici les projets sur lesquels je réfléchis. Ce sont des idées à l'étude, sans date ni promesse, et les extensions seront **optionnelles** : BetterPad reste le même si tu ne les installes pas.
+
+- 🎙️ **Une extension voix RVC** : un modificateur de voix, avec la possibilité d'importer des voix RVC.
+- 🌐 **Une extension pour ton navigateur** : un clic droit sur un média dans Chrome (ou un navigateur compatible) pour télécharger le MP3. Il arrive directement dans un dossier « Téléchargements » de l'appli, ou dans un dossier à toi que tu choisis, prêt à éditer sans l'importer à la main.
+- 🧩 **Créer tes propres extensions** : une API pour que chacun puisse construire ses extensions lui-même.
+
+👀 **Pour ne rien rater**, clique sur **Watch** puis **Custom → Releases** en haut de cette page, et ajoute une ⭐ si le projet te plaît. Une idée ou une envie ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
 ## Prêt en 4 étapes
 
@@ -186,16 +195,6 @@ Non. Tout reste sur ton PC et ton réseau local. Détails dans la [page confiden
 Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 </details>
-
-## 🔮 Peut-être dans une future version
-
-Ce sont des idées à l'étude : rien n'est encore fait, et il n'y a ni date ni promesse. Les extensions seraient **optionnelles** : BetterPad reste le même si tu ne les installes pas.
-
-- 🎙️ **Une extension voix RVC** : un modificateur de voix, avec la possibilité d'importer des voix RVC.
-- 🌐 **Une extension pour ton navigateur** : un clic droit sur un média dans Chrome (ou un navigateur compatible) pour télécharger le MP3. Il arrive directement dans un dossier « Téléchargements » de l'appli, ou dans un dossier à toi que tu choisis, prêt à éditer sans l'importer à la main.
-- 🧩 **Créer tes propres extensions** : une API pour que chacun puisse construire ses extensions lui-même.
-
-Ça t'intéresse ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
 ## Suivre le projet
 
