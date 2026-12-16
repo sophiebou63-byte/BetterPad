@@ -155,10 +155,17 @@ It has been tested on headset mics and a professional mic, but not on a large sc
 </details>
 
 <details>
-<summary><b>My phone won’t connect</b></summary>
+<summary><b>My phone won’t connect to the pad</b></summary>
 <br>
 
-The phone and the PC must be on the same network, with BetterPad open. Try Settings › Remote › **Repair the firewall**. If your PC has several network adapters, pick your router's in "Network".
+The phone and the PC must be on the same network, with BetterPad open.
+
+**Common cause: your network is set to "Public" in Windows**, which then blocks other devices. Two ways to fix it:
+
+1. In BetterPad: Settings › Remote › **Repair the firewall**, then accept the Windows prompt. This works on a public network too.
+2. Or, if it really is your home network, set it to private in Windows: Settings › Network & internet › your Wi-Fi or Ethernet › **Private network**.
+
+Still nothing? If your PC has several network adapters, pick your router's in "Network". Avoid "guest" Wi-Fi: it often keeps devices from seeing each other, like the Wi-Fi in a hotel or café.
 
 </details>
 

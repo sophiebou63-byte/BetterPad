@@ -155,10 +155,17 @@ Il a été testé sur des casques-micros et un micro professionnel, mais pas à 
 </details>
 
 <details>
-<summary><b>Mon téléphone ne se connecte pas</b></summary>
+<summary><b>Mon téléphone ne se connecte pas au pad</b></summary>
 <br>
 
-Le téléphone et le PC doivent être sur le même réseau, avec BetterPad ouvert. Essaie Paramètres › Télécommande › **Réparer le pare-feu**. Si ton PC a plusieurs cartes réseau, choisis celle de ta box dans « Réseau ».
+Le téléphone et le PC doivent être sur le même réseau, avec BetterPad ouvert.
+
+**Cause fréquente : ton réseau est en mode « Public » dans Windows**, qui bloque alors les autres appareils. Deux solutions :
+
+1. Dans BetterPad : Paramètres › Télécommande › **Réparer le pare-feu**, puis accepte la demande de Windows. Ça marche aussi en réseau public.
+2. Ou, si c'est bien ton réseau à la maison, passe-le en privé dans Windows : Paramètres › Réseau et Internet › ton Wi-Fi ou Ethernet › **Réseau privé**.
+
+Toujours rien ? Si ton PC a plusieurs cartes réseau, choisis celle de ta box dans « Réseau ». Évite le Wi-Fi « invité » : il empêche souvent les appareils de se voir, comme le Wi-Fi d'un hôtel ou d'un café.
 
 </details>
 
