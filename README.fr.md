@@ -1,112 +1,186 @@
 <p align="center">
-  <img src="assets/banner-fr.png" alt="BetterPad — Tes sons, tes applis, ta voix" width="100%">
+  <img src="assets/banner-fr.png" alt="BetterPad : tes sons, tes applis, ta voix" width="100%">
 </p>
 
-<h1 align="center">Tes sons et tes applis dans ton micro.<br>Sans câble virtuel.</h1>
+<h1 align="center">BetterPad — Soundboard gratuit pour Discord et Windows</h1>
+
+<p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><b>⬇ Télécharger BetterPad pour Windows</b></a>
-  &nbsp;·&nbsp; <a href="README.md">🇬🇧 English version</a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Télécharger pour Windows" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows">
-  <img alt="Gratuit" src="https://img.shields.io/badge/prix-gratuit-success">
-  <img alt="Statut" src="https://img.shields.io/badge/statut-acc%C3%A8s%20anticip%C3%A9-orange">
-  <img alt="Langues" src="https://img.shields.io/badge/langues-Fran%C3%A7ais%20%7C%20English-blue">
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest">Version portable</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#questions-fréquentes">Questions</a>
 </p>
 
-**BetterPad** est un soundboard gratuit pour Windows. Il mélange tes sons, le son de tes applis et ta voix, directement dans le micro que tu utilises déjà. Tes amis entendent tout, dans Discord, VRChat, tes jeux ou tes appels.
+<p align="center"><img src="assets/screenshots/fr/home.png" alt="L'accueil de BetterPad : les sons, les outils et le mixeur" width="100%"></p>
+<p align="center"><sub>L'accueil, avec le mixeur de tes applis à droite.</sub></p>
 
-<p align="center"><img src="assets/screenshots/fr/home.png" alt="L'accueil de BetterPad, avec le mixeur à droite" width="100%"></p>
+- 🎵 **Tes sons dans ton micro.** Tes amis les entendent sur Discord, VRChat, en jeu ou en appel.
+- 🔌 **Sans câble virtuel.** Tu gardes ton micro : rien à changer dans Discord.
+- 🎮 **Utilisable en jeu.** Une petite barre, des raccourcis et les derniers instants à portée de clic.
+- ✂️ **Un vrai éditeur.** Coupe, superpose et diffuse un passage, sans quitter l'appli.
 
-## 🔌 Pas de câble virtuel, pas de prise de tête
-
-<p align="center"><img src="assets/screenshots/fr/how.png" alt="Ta voix, tes sons et tes applis arrivent dans ton vrai micro" width="100%"></p>
-
-D'habitude, passer de la musique dans son micro demande un câble audio virtuel, un logiciel de routage, puis de changer de micro dans chaque appli. Ici, non :
-
-- **Tu gardes ton micro.** BetterPad travaille dedans : rien à changer dans Discord ni dans tes jeux.
-- **Une installation d'une seconde**, sans redémarrer le PC, et qui se retire aussi simplement.
-- **Ta voix reste là**, même quand aucun son ne joue.
-
-## 🎚️ Diffuse tes applis, avec un vrai mixeur
-
-<p align="center"><img src="assets/screenshots/fr/mixer.png" alt="Le mixeur : une tranche par source" width="100%"></p>
-
-Spotify, ton jeu, une vidéo : active une appli et elle part dans ton micro avec ta voix. Chaque source a son volume, son niveau et son bouton muet. Couper une appli pour tes amis ne la coupe pas pour toi.
-
-La musique peut **baisser toute seule quand tu parles**, et les applis trop faibles peuvent être remontées automatiquement.
-
-## ✂️ Un éditeur à plusieurs pistes, dans le soundboard
-
-<p align="center"><img src="assets/screenshots/fr/editor.png" alt="L'éditeur, avec trois pistes superposées" width="100%"></p>
-
-Superpose jusqu'à 8 pistes, rogne un son en tirant son bord, coupe, déplace plusieurs blocs, ajoute des fondus. Glisse un son de ta bibliothèque ou un fichier de ton PC : il se pose là où tu le lâches.
-
-**L'éditeur s'accroche au bord de BetterPad**, comme une pièce de puzzle. Tu montes d'un côté, tu joues tes sons de l'autre.
-
-<p align="center"><img src="assets/screenshots/fr/together.png" alt="BetterPad et son éditeur, côte à côte" width="100%"></p>
-
-## 🎯 Des extraits, sans créer de fichiers
-
-<p align="center"><img src="assets/screenshots/fr/clips.png" alt="Les extraits d'un son, et leurs boutons au-dessus de la liste" width="100%"></p>
-
-Choisis un passage sur l'onde et garde-le comme extrait. Un même son peut en avoir plusieurs, chacun avec sa boucle, son raccourci clavier et son bouton dans le soundboard. Ton fichier d'origine ne change pas.
-
-## 📁 Des dossiers qui se rangent tout seuls
-
-<p align="center"><img src="assets/screenshots/fr/folders.png" alt="Choisir les dossiers à afficher" width="100%"></p>
-
-Relie un dossier BetterPad à un dossier de ton PC : chaque audio que tu y ajoutes arrive tout seul, sans doublon. Donne une couleur à chaque dossier, coche ceux que tu veux voir et choisis tes colonnes.
-
-## 📱 Ton téléphone en télécommande
-
-<p align="center"><img src="assets/screenshots/fr/pad.png" alt="Le pad sur téléphone" width="100%"></p>
-
-**Tu peux même éditer un son depuis le pad :** ouvre le Studio sur ton téléphone, choisis un passage, coupe, ajoute un fondu, écoute le résultat, puis enregistre-le dans BetterPad. Le PC peut rester dans ton jeu.
-
-## Et aussi
-
-| | |
-| --- | --- |
-| ⌨️ **Raccourcis clavier** | Un par son ou par extrait, même en jeu et fenêtre réduite. |
-| 🔴 **Enregistrement** | Le son du PC, des applis choisies et du micro. |
-| ⏪ **Derniers instants** | Sauve ce qui vient de se passer, jusqu'à 10 minutes en arrière. |
-| 🛡️ **Protection de la voix** | Coupe ton micro dans une appli pendant les sons choisis. |
-| ↩️ **Annuler et rétablir** | Reviens sur un déplacement, un nom ou un réglage. |
-| 🎨 **À ton image** | Interface Néon ou Originale, claire ou sombre, en français ou en anglais. |
-| 🔍 **Aide intégrée** | Un guide illustré, et une loupe qui explique chaque bouton. |
-
-## Téléchargement
-
-Va sur la **[dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** et choisis :
-
-| Fichier | Pour qui |
-| --- | --- |
-| `BetterPad-x.y.z-Setup.exe` | **Conseillé.** S'installe pour ton compte, sans droits administrateur, et se désinstalle depuis Windows. |
-| `BetterPad-x.y.z-portable.zip` | Version portable : dézippe où tu veux et lance `BetterPad.exe`. |
-
-**Configuration :** Windows 10 ou 11 (64 bits). Rien d'autre à installer.
-
-**Premier lancement :** BetterPad n'a pas encore de certificat payant. Windows peut afficher *« Windows a protégé votre ordinateur »* : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
+**Windows 10 ou 11, 64 bits.** Gratuit pour un usage personnel, sans compte ni publicité.
+**Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 ## Prêt en 4 étapes
 
-1. **Ton micro :** Paramètres › Micro et sortie, choisis celui que tu utilises dans Discord ou ton jeu, puis **Installer le moteur**.
-2. **Tes sons :** glisse des fichiers audio dans la fenêtre.
-3. **Joue :** clique sur ▶, tes amis l'entendent.
-4. **Tes applis :** onglet Mixeur, active celles que tu veux, puis **Démarrer la diffusion**.
+1. **Installe** BetterPad avec le fichier `Setup.exe` de la [dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/latest). Pas besoin de droits administrateur.
+2. **Choisis ton micro**, celui que tu utilises déjà dans Discord ou ton jeu.
+3. **Installe le moteur** sur ce micro. Windows demande ton accord administrateur et le son se coupe un instant. Pas de redémarrage.
+4. **Glisse un son** dans la fenêtre et clique sur ▶. Dans Discord, garde ton micro habituel.
 
-## ⚠️ Accès anticipé
+<p align="center"><img src="assets/screenshots/fr/setup.png" alt="La fenêtre qui prépare ton micro au premier lancement" width="560"></p>
 
-BetterPad est un projet personnel **encore en cours** : il reste des bugs et certaines fonctions vont évoluer. Dis-moi ce que tu en penses ou signale un bug dans les [issues](https://github.com/sophiebou63-byte/BetterPad/issues).
+Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active les applis voulues, puis **Démarrer la diffusion**.
 
-**Ce qui a changé :** [toutes les versions](CHANGELOG.fr.md).
+## Ce que tu peux faire
+
+### 🎮 Mode gaming : tout sous la main pendant la partie
+
+<p align="center"><img src="assets/screenshots/fr/gaming.png" alt="La barre de jeu, le panneau des sons et l'éditeur" width="100%"></p>
+
+Une barre se pose devant ton jeu : derniers instants, enregistrement, diffusion, lecture et arrêt des sons. Un clic dessus ne te fait pas quitter la partie. Ouvre le panneau pour chercher un son, ou réduis la barre à quelques icônes.
+
+Un moment drôle vient de passer ? Sauve-le, ouvre-le dans l'éditeur, choisis le passage et **diffuse-le dans ton micro sans rien enregistrer**.
+
+<sub>Fonctionne avec les jeux en fenêtre ou sans bordure. En plein écran exclusif, Windows cache la barre. BetterPad ne s'injecte dans aucun jeu.</sub>
+
+### 🎚️ Un mixeur pour tes applis
+
+<p align="center"><img src="assets/screenshots/fr/mixer.png" alt="Le mixeur : une tranche par source" width="100%"></p>
+
+Ta voix, tes sons et chaque appli ont leur volume, leur niveau et leur bouton muet. Couper une appli pour tes amis ne la coupe pas pour toi. La musique peut baisser toute seule quand tu parles.
+
+### ✂️ Un éditeur à plusieurs pistes
+
+<p align="center"><img src="assets/screenshots/fr/editor.png" alt="L'éditeur, avec trois pistes superposées" width="100%"></p>
+
+Superpose jusqu'à 8 pistes, rogne un son en tirant son bord, coupe, déplace, ajoute des fondus. L'éditeur s'accroche au bord de BetterPad : glisse un son d'une fenêtre à l'autre.
+
+<p align="center"><img src="assets/screenshots/fr/together.png" alt="BetterPad et son éditeur, côte à côte" width="100%"></p>
+
+### 📱 Ton téléphone en télécommande, et en studio
+
+<p align="center"><img src="assets/screenshots/fr/pad.png" alt="Le pad et le studio sur téléphone" width="100%"></p>
+
+Scanne le QR code et le pad s'ouvre dans le navigateur du téléphone ou de la tablette. L'onglet Studio monte tes sons au doigt, avec plusieurs pistes.
+
+### 🎯 Des extraits, sans créer de fichiers
+
+<p align="center"><img src="assets/screenshots/fr/clips.png" alt="Les extraits d'un son, et leurs boutons au-dessus de la liste" width="100%"></p>
+
+Garde un passage comme extrait, avec sa boucle, son raccourci clavier et son bouton. Ton fichier d'origine ne change pas.
+
+### 📁 Des dossiers reliés à ton PC
+
+<p align="center"><img src="assets/screenshots/fr/folders.png" alt="Choisir les dossiers à afficher" width="100%"></p>
+
+Relie un dossier BetterPad à un dossier de ton PC. Quand de nouveaux sons y arrivent, BetterPad te les propose : tu ajoutes tout, tu choisis un par un, ou tu demandes l'ajout automatique.
+
+### Et aussi
+
+| | |
+| --- | --- |
+| ⏪ **Derniers instants** | Sauve ce qui vient de se passer, jusqu'à 10 minutes en arrière. |
+| ⌨️ **Raccourcis clavier** | Un par son ou par extrait, même en jeu et fenêtre réduite. |
+| 🔴 **Enregistrement** | Le son du PC, des applis choisies et du micro. |
+| 🎙️ **Plusieurs micros** | Passe de l’un à l’autre en un clic, même pendant la diffusion. |
+| 🛡️ **Protection de la voix** | Coupe ton micro dans une appli pendant les sons choisis. |
+| 🎨 **À ton image** | Deux interfaces, claires ou sombres, et la couleur que tu veux. En français et en anglais. |
+| 🔍 **Aide intégrée** | Un guide illustré, et une loupe qui explique chaque bouton. |
+
+## Comment ça marche
+
+<p align="center"><img src="assets/screenshots/fr/how.png" alt="Ta voix, tes sons et tes applis arrivent dans ton vrai micro" width="100%"></p>
+
+D'habitude, passer de la musique dans son micro demande un câble audio virtuel, puis de changer de micro dans chaque appli. BetterPad ajoute un petit moteur au micro que tu choisis, et mélange tout dedans. Ta voix reste là, même quand aucun son ne joue.
+
+## Télécharger
+
+Tout est dans la **[dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** :
+
+| Fichier | Pour qui |
+| --- | --- |
+| `BetterPad-x.y.z-Setup.exe` | **Conseillé.** S'installe pour ton compte et se désinstalle depuis Windows. |
+| `BetterPad-x.y.z-portable.zip` | Sans installation : dézippe où tu veux et lance `BetterPad.exe`. |
+
+> **Pourquoi Windows affiche un avertissement ?** BetterPad n'a pas encore de certificat de signature, qui est payant. Windows ne connaît donc pas son éditeur. Télécharge-le seulement depuis cette page, et compare si tu veux l'empreinte SHA-256 du fichier avec celle indiquée dans la version. En cas de doute, ne l'ouvre pas et [pose-moi la question](https://github.com/sophiebou63-byte/BetterPad/discussions).
+
+**Mettre à jour :** ferme BetterPad, puis lance le nouvel installateur. Tes sons et tes réglages sont gardés.
+
+**Désinstaller et retrouver ton micro comme avant :**
+
+1. Dans BetterPad : Paramètres › Micro et sortie › **Retirer le moteur du micro**. Fais-le en premier.
+2. Dans Windows : Applications installées › BetterPad › Désinstaller. Windows te demande si tu veux aussi effacer tes sons et tes réglages.
+3. Les dossiers de ton PC reliés à BetterPad ne sont jamais effacés. Avec la version portable, supprime simplement son dossier après l'étape 1.
+
+## Questions fréquentes
+
+<details>
+<summary><b>Personne ne m’entend, ou mes sons ne passent pas dans Discord</b></summary>
+<br>
+
+1. Dans Discord › Paramètres › Voix et vidéo, choisis **le même micro** que dans BetterPad › Paramètres › Micro et sortie.
+2. Vérifie que le moteur est installé sur ce micro.
+3. Si ta voix passe mais que tes sons sont hachés ou absents, essaie de désactiver la suppression du bruit de Discord : elle peut prendre un bruitage pour du bruit.
+4. Toujours rien ? Paramètres › Micro et sortie › **Réactiver l'audio**.
+
+</details>
+
+<details>
+<summary><b>Faut-il des droits administrateur ?</b></summary>
+<br>
+
+Pas pour installer l'appli. Oui pour installer ou retirer le moteur du micro : Windows te demande alors ton accord.
+
+</details>
+
+<details>
+<summary><b>Est-ce que ça marche avec mon micro ?</b></summary>
+<br>
+
+Il a été testé sur des casques-micros et un micro professionnel, mais pas à grande échelle. Certaines configurations audio peuvent ne pas être compatibles. Le moteur se retire à tout moment.
+
+</details>
+
+<details>
+<summary><b>Mon téléphone ne se connecte pas</b></summary>
+<br>
+
+Le téléphone et le PC doivent être sur le même réseau, avec BetterPad ouvert. Essaie Paramètres › Télécommande › **Réparer le pare-feu**. Si ton PC a plusieurs cartes réseau, choisis celle de ta box dans « Réseau ».
+
+</details>
+
+<details>
+<summary><b>Mes sons et ma voix sont-ils envoyés quelque part ?</b></summary>
+<br>
+
+Non. Tout reste sur ton PC et ton réseau local. Détails dans la [page confidentialité](PRIVACY.fr.md).
+
+</details>
+
+<details>
+<summary><b>Est-ce open source ?</b></summary>
+<br>
+
+Non. BetterPad est gratuit pour un usage personnel, mais son code n'est pas public.
+
+</details>
+
+## Suivre le projet
+
+- 🆕 [Tous les changements, version par version](CHANGELOG.fr.md)
+- 🐞 [Signaler un bug ou proposer une idée](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose)
+- 💬 [Poser une question](https://github.com/sophiebou63-byte/BetterPad/discussions)
+- 🔒 [Confidentialité](PRIVACY.fr.md)
 
 ## Licence
 
 BetterPad est **gratuit pour un usage personnel**. © 2026 Sophie Boucher (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
+Discord, VRChat, Spotify et Windows appartiennent à leurs propriétaires. BetterPad n'est affilié à aucun d'eux.
 
 ---
 

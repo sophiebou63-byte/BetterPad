@@ -1,0 +1,17 @@
+name: "💡 Proposer une idée (français)"
+description: "Une fonction ou une amélioration"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: "Qu’aimerais-tu pouvoir faire ?"
+      description: "Explique la situation, pas seulement le bouton."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Comment tu l’imagines ?"
+    validations:
+      required: false

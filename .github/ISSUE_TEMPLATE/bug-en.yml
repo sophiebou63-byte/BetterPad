@@ -1,0 +1,42 @@
+name: "🐞 Report a bug (English)"
+description: "Something is not working in BetterPad"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you! These messages are public: hide private names and folders in your screenshots."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happens?"
+      description: "And what you expected instead."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can it be reproduced?"
+      description: "The steps, one per line. Write \"not sure\" if it happened only once."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "BetterPad version"
+      description: "At the bottom left of the app or in Settings. Example: 0.42.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version"
+      description: "Example: Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: mic
+    attributes:
+      label: "Mic and app used"
+      description: "Helpful for audio problems. Example: USB headset, Discord"
+    validations:
+      required: false

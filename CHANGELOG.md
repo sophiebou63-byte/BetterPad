@@ -4,6 +4,49 @@
 
 Every version since 0.28, including those never released on this page. Up to 0.30 the app was called MicroLive.
 
+## 0.42.0 · Nicer home, easier to find gaming mode
+
+- **Redesigned home tools**, matching the interface. Each card shows its state: off, live, or how long it has been recording.
+- **Gaming mode** has its own card on the home page and a clear button at the top.
+- Instant replay shows its memory filling up.
+- In small windows, every tab stays visible.
+- Guide, first-visit tips and help magnifier updated for everything added since 0.38.
+
+## 0.41.0 · Stream a part without saving it *(never released here)*
+
+- **Stream the selection** from the editor: the chosen part goes into your mic as you hear it, with no file saved. Also on the phone pad.
+- In gaming mode, "Edit last" opens the moment you just captured.
+- **Choose the size** of the gaming bar, panel and editor by dragging their corner.
+- Mini bar with icons: record, stream, play/pause and stop.
+- Create a clip straight from the editor.
+- The mixer on the right can be folded (Neon interface).
+- Pad: trim a block with your finger, without the view moving.
+
+## 0.40.0 · A real studio on your phone *(never released here)*
+
+- Pad Studio: **add sounds while editing** and layer up to 8 tracks.
+- Redo, keep the selection, and trim blocks.
+- On a phone, the useful actions stay under your thumb. On a PC, keyboard shortcuts.
+- When saving, the pad asks what to do with silence between blocks.
+- Fix: in English, the pad's save button was called "Record".
+
+## 0.39.0 · Gaming mode and colors *(never released here)*
+
+- **Gaming mode**: a bar in front of windowed or borderless games, with instant replay, recording, streaming, stop and editor.
+- Full panel: search, folders, favorites, compact mode, opacity and mix.
+- Clicking the bar doesn't take you out of the game. BetterPad injects nothing into games.
+- **Color chart**: one color for the app, another for gaming mode. Thirteen ready-made, or your own.
+- Fix: the mouse wheel could lower a voice set above 150 %.
+
+## 0.38.0 · Folders under your control, and mic switching *(never released here)*
+
+- **Linked folders**: nothing is added without your say. "Refresh" offers the new files: add them all or choose one by one.
+- **Switch mics** in one click, even while streaming.
+- First launch: BetterPad offers to set up your mic.
+- Headphone volume: lower what you hear without changing what your friends hear.
+- Clearer folder menu, and free space after the end of a sound in the editor.
+- Fixes: an unplugged drive no longer makes sounds look deleted; a file replaced on the PC is now updated in BetterPad.
+
 ## 0.37.0 · Editor next to the app, and lists your way
 
 - The **editor** opens next to the app and snaps to its edge like a puzzle piece. You can keep using BetterPad while editing.

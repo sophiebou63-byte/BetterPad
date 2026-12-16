@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question / Une question
+    url: https://github.com/sophiebou63-byte/BetterPad/discussions
+    about: Ask here if you are not sure it is a bug. / Pose ta question ici si tu n'es pas sûr que ce soit un bug.
