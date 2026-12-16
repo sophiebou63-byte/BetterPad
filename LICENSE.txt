@@ -7,8 +7,9 @@ BetterPad (formerly MicroLive) (the program, its audio engine, native libraries,
 remote control and source code) is the work of Sophie Boucher (soso).
 
 1. What you may do
-   - Download, install and use BetterPad free of charge, for personal use,
-     on as many computers as you like.
+   - Download, install and use BetterPad free of charge, on as many computers
+     as you like. Everyone may use it, including for streams, videos or work
+     that earn money.
    - Freely use the sounds, recordings and creations you make with BetterPad:
      they belong to you.
    - Share the official download link.
@@ -48,7 +49,9 @@ BetterPad (anciennement MicroLive) (le programme, son moteur audio, ses biblioth
 ses illustrations, sa télécommande et son code source) est l’œuvre de Sophie Boucher (soso).
 
 1. Ce que tu peux faire
-   - Télécharger, installer et utiliser BetterPad gratuitement, pour un usage personnel,
+   - Télécharger, installer et utiliser BetterPad gratuitement. Tout le monde peut
+     s’en servir, y compris pour des streams, des vidéos ou un travail qui rapportent
+     de l’argent,
      sur autant d’ordinateurs que tu le souhaites.
    - Utiliser librement les sons, enregistrements et créations que tu fais avec BetterPad :
      ils t’appartiennent.
