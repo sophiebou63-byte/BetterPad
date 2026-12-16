@@ -15,6 +15,13 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
+## 0.43.1 · Réglages protégés et menus réparés
+
+- **Correction : les menus ouverts avec le bouton « ⋯ » affichaient des carrés à la place du texte.**
+- Ouvrir une ancienne version n’efface plus ton interface, tes couleurs ni tes réglages du mode gaming.
+- Si Windows lance encore une ancienne version au démarrage, BetterPad la remplace par celle-ci.
+- Un message te prévient quand une ancienne version est déjà ouverte.
+
 ## 0.43.0 · Faire le tri et glisser des sons sans quitter le jeu
 
 - **Clic droit sur un son en mode gaming** : l’écouter, l’éditer, lui donner un raccourci, le renommer, le déplacer ou le supprimer.

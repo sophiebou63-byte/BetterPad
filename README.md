@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
 </p>
 
@@ -33,7 +33,7 @@
 **Windows 10 or 11, 64-bit.** Free for everyone, streamers included. No account, no ads.
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
-🛡️ **Installer checked:** no alerts from 69 antivirus engines. [See the VirusTotal scan](https://www.virustotal.com/gui/file/b4e3ea6d46e4dd27ea9c19fb934e6eb7f48f8abc57bbf61d8d88c3933e861f92/detection).
+
 
 ## Ready in 4 steps
 
@@ -202,5 +202,5 @@ Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/Bet
 
 ## License
 
-BetterPad is **free for everyone**, including streams or videos that earn money. The code and the app remain their author's: you may not copy or resell them. © 2026 Sophie Boucher (soso), all rights reserved. See [LICENSE.txt](LICENSE.txt).
+BetterPad is **free for everyone**, including streams or videos that earn money. The code and the app remain their author's: you may not copy or resell them. © 2026 SB (soso), all rights reserved. See [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify and Windows belong to their owners. BetterPad is not affiliated with any of them.

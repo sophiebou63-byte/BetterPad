@@ -1,10 +1,10 @@
 BetterPad — License
 ===================
 
-© 2026 Sophie Boucher. All rights reserved.
+© 2026 SB. All rights reserved.
 
 BetterPad (formerly MicroLive) (the program, its audio engine, native libraries, interface, artwork,
-remote control and source code) is the work of Sophie Boucher (soso).
+remote control and source code) is the work of SB (soso).
 
 1. What you may do
    - Download, install and use BetterPad free of charge, on as many computers
@@ -35,7 +35,7 @@ remote control and source code) is the work of Sophie Boucher (soso).
    (see "Components used" in About, or the licenses folder).
 
 5. Contact
-   For any permission request: Sophie Boucher, via the project's GitHub page.
+   For any permission request: SB, via the project's GitHub page.
 
 This license is governed by French law. The French version prevails.
 
@@ -43,10 +43,10 @@ This license is governed by French law. The French version prevails.
 BetterPad — Licence d’utilisation
 =================================
 
-© 2026 Sophie Boucher. Tous droits réservés.
+© 2026 SB. Tous droits réservés.
 
 BetterPad (anciennement MicroLive) (le programme, son moteur audio, ses bibliothèques natives, son interface,
-ses illustrations, sa télécommande et son code source) est l’œuvre de Sophie Boucher (soso).
+ses illustrations, sa télécommande et son code source) est l’œuvre de SB (soso).
 
 1. Ce que tu peux faire
    - Télécharger, installer et utiliser BetterPad gratuitement, sur autant d’ordinateurs
@@ -78,6 +78,6 @@ ses illustrations, sa télécommande et son code source) est l’œuvre de Sophi
    (voir « Composants utilisés » dans À propos, ou le dossier licenses).
 
 5. Contact
-   Pour toute demande d’autorisation : Sophie Boucher, via la page GitHub du projet.
+   Pour toute demande d’autorisation : SB, via la page GitHub du projet.
 
 Cette licence est régie par le droit français.

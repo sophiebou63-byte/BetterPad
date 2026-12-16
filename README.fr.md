@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.0/BetterPad-0.43.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
 </p>
 
@@ -33,7 +33,7 @@
 **Windows 10 ou 11, 64 bits.** Gratuit pour tout le monde, streamers compris. Sans compte ni publicité.
 **Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
-🛡️ **Installateur vérifié :** aucune alerte sur 69 antivirus. [Voir l’analyse VirusTotal](https://www.virustotal.com/gui/file/b4e3ea6d46e4dd27ea9c19fb934e6eb7f48f8abc57bbf61d8d88c3933e861f92/detection).
+
 
 ## Prêt en 4 étapes
 
@@ -202,5 +202,5 @@ Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 ## Licence
 
-BetterPad est **gratuit pour tout le monde**, y compris pour des streams ou des vidéos qui rapportent de l'argent. Le code et l'appli restent à leur autrice : tu ne peux ni les copier, ni les revendre. © 2026 Sophie Boucher (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
+BetterPad est **gratuit pour tout le monde**, y compris pour des streams ou des vidéos qui rapportent de l'argent. Le code et l'appli restent à leur autrice : tu ne peux ni les copier, ni les revendre. © 2026 SB (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify et Windows appartiennent à leurs propriétaires. BetterPad n'est affilié à aucun d'eux.
