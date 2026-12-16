@@ -1,6 +1,6 @@
 # Privacy
 
-[🇫🇷 Version française](PRIVACY.fr.md) · Applies to BetterPad 0.42.0
+[🇫🇷 Version française](PRIVACY.fr.md) · Applies to BetterPad 0.43.0
 
 **BetterPad runs on your PC. It has no account, no ads and no usage statistics, and sends nothing to a server.**
 

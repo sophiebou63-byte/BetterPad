@@ -44,7 +44,7 @@ To send Spotify, your game or a video too: open the **Mixer** tab, switch on the
 
 A bar sits in front of your game: instant replay, recording, streaming, play and stop. Clicking it doesn't take you out of the game. Open the panel to find a sound, or shrink the bar down to a few icons.
 
-Something funny just happened? Save it, open it in the editor, pick the part and **stream it into your mic without saving a file**.
+Something funny just happened? Save it, open it in the editor, pick the part and **stream it into your mic without saving a file**. Not worth keeping? Delete it from the same window.
 
 <sub>Works with windowed and borderless games. In exclusive fullscreen, Windows hides the bar. BetterPad doesn't inject anything into your games.</sub>
 

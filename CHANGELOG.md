@@ -4,6 +4,17 @@
 
 Every version since 0.28, including those never released on this page. Up to 0.30 the app was called MicroLive.
 
+## 0.43.0 · Clean up and drag sounds without leaving the game
+
+- **Right-click a sound in gaming mode**: preview it, edit it, give it a hotkey, rename it, move it, or delete it.
+- **Drag a sound** from the gaming panel onto a track of its editor.
+- **Delete a capture you don’t want** straight from the gaming editor. Also on the phone pad, from the Studio or a button’s menu.
+- BetterPad always asks first. Deleted files go to the Windows Recycle Bin.
+
+## 0.42.1 · A pencil on the mini bar *(never released here)*
+
+- The gaming mini bar has a pencil that opens your last capture in the editor. A dot lights up on it when one is ready.
+
 ## 0.42.0 · Nicer home, easier to find gaming mode
 
 - **Redesigned home tools**, matching the interface. Each card shows its state: off, live, or how long it has been recording.

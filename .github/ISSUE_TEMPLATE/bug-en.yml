@@ -23,7 +23,7 @@ body:
     id: version
     attributes:
       label: "BetterPad version"
-      description: "At the bottom left of the app or in Settings. Example: 0.42.0"
+      description: "At the bottom left of the app or in Settings. Example: 0.43.0"
     validations:
       required: true
   - type: input
