@@ -22,7 +22,7 @@
 - 🎮 **Made to use in game.** A small bar, hotkeys and instant replay one click away.
 - ✂️ **A real editor.** Cut, layer and stream a part without leaving the app.
 
-**Windows 10 or 11, 64-bit.** Free for personal use, no account, no ads.
+**Windows 10 or 11, 64-bit.** Free for everyone, streamers included. No account, no ads.
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 ## Ready in 4 steps
@@ -166,7 +166,7 @@ No. Everything stays on your PC and local network. Details on the [privacy page]
 <summary><b>Is it open source?</b></summary>
 <br>
 
-No. BetterPad is free for personal use, but its code isn't public.
+No. BetterPad is free for everyone, but its code isn't public.
 
 </details>
 
@@ -185,7 +185,7 @@ Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/Bet
 
 ## License
 
-BetterPad is **free for personal use**. © 2026 Sophie Boucher (soso), all rights reserved. See [LICENSE.txt](LICENSE.txt).
+BetterPad is **free for everyone**, including streams or videos that earn money. The code and the app remain their author's: you may not copy or resell them. © 2026 Sophie Boucher (soso), all rights reserved. See [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify and Windows belong to their owners. BetterPad is not affiliated with any of them.
 
 ---

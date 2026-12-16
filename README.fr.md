@@ -22,7 +22,7 @@
 - 🎮 **Utilisable en jeu.** Une petite barre, des raccourcis et les derniers instants à portée de clic.
 - ✂️ **Un vrai éditeur.** Coupe, superpose et diffuse un passage, sans quitter l'appli.
 
-**Windows 10 ou 11, 64 bits.** Gratuit pour un usage personnel, sans compte ni publicité.
+**Windows 10 ou 11, 64 bits.** Gratuit pour tout le monde, streamers compris. Sans compte ni publicité.
 **Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 ## Prêt en 4 étapes
@@ -166,7 +166,7 @@ Non. Tout reste sur ton PC et ton réseau local. Détails dans la [page confiden
 <summary><b>Est-ce open source ?</b></summary>
 <br>
 
-Non. BetterPad est gratuit pour un usage personnel, mais son code n'est pas public.
+Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 </details>
 
@@ -185,7 +185,7 @@ Non. BetterPad est gratuit pour un usage personnel, mais son code n'est pas publ
 
 ## Licence
 
-BetterPad est **gratuit pour un usage personnel**. © 2026 Sophie Boucher (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
+BetterPad est **gratuit pour tout le monde**, y compris pour des streams ou des vidéos qui rapportent de l'argent. Le code et l'appli restent à leur autrice : tu ne peux ni les copier, ni les revendre. © 2026 Sophie Boucher (soso), tous droits réservés. Voir [LICENSE.txt](LICENSE.txt).
 Discord, VRChat, Spotify et Windows appartiennent à leurs propriétaires. BetterPad n'est affilié à aucun d'eux.
 
 ---
