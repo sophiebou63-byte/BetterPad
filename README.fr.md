@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest">Version portable</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#questions-fréquentes">Questions</a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest">Version portable</a> · <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#questions-fréquentes">Questions</a>
 </p>
 
 <p align="center"><img src="assets/screenshots/fr/home.png" alt="L'accueil de BetterPad : les sons, les outils et le mixeur" width="100%"></p>
