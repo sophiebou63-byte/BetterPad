@@ -4,14 +4,14 @@
 
 Toute l'histoire de l'appli, de la plus récente à la toute première version. Beaucoup de ces versions ne sont jamais parues ici : leurs notes sont gardées pour montrer son évolution. Jusqu'à la 0.30, elle s'appelait MicroLive.
 
-| Date | Version | Étape |
+| Mois | Version | Étape |
 | --- | --- | --- |
-| 8 nov. 2026 | 0.1 | Premier prototype |
-| 9 nov. 2026 | 0.3.2 | Son propre moteur audio |
-| 10 nov. 2026 | 0.4 → 0.9 | Soundboard, enregistrement, éditeur, derniers instants |
-| 6 déc. 2026 | 0.24.5 | Pad et studio sur téléphone déjà en place |
-| 14 déc. 2026 | 0.31.0 | MicroLive devient BetterPad |
-| 16 déc. 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
+| Novembre 2026 | 0.1 | Premier prototype |
+| Novembre 2026 | 0.3.2 | Son propre moteur audio |
+| Novembre 2026 | 0.4 → 0.9 | Soundboard, enregistrement, éditeur, derniers instants |
+| Décembre 2026 | 0.24.5 | Pad et studio sur téléphone déjà en place |
+| Décembre 2026 | 0.31.0 | MicroLive devient BetterPad |
+| Décembre 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
