@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
 </p>
 
@@ -61,7 +61,7 @@ Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active le
 
 <p align="center"><img src="assets/screenshots/fr/gaming.png" alt="La barre de jeu, le panneau des sons et l'éditeur" width="100%"></p>
 
-Une barre se pose devant ton jeu : derniers instants, enregistrement, diffusion, lecture et arrêt des sons. Un clic dessus ne te fait pas quitter la partie. Ouvre le panneau pour chercher un son, ou réduis la barre à quelques icônes.
+Une barre se pose devant ton jeu : derniers instants, enregistrement, diffusion, lecture et arrêt des sons. Un clic dessus ne te fait pas quitter la partie. Ouvre le panneau pour chercher un son ou un extrait, et le mixeur pour régler chaque appli. Tu peux réduire la barre, l'éditeur et le mixeur quand tu as besoin de place.
 
 Un moment drôle vient de passer ? Sauve-le, ouvre-le dans l'éditeur, choisis le passage et **diffuse-le dans ton micro sans rien enregistrer**. Il ne vaut pas le coup ? Supprime-le depuis la même fenêtre.
 
@@ -91,7 +91,7 @@ Scanne le QR code et le pad s'ouvre dans le navigateur du téléphone ou de la t
 
 <p align="center"><img src="assets/screenshots/fr/clips.png" alt="Les extraits d'un son, et leurs boutons au-dessus de la liste" width="100%"></p>
 
-Garde un passage comme extrait, avec sa boucle, son raccourci clavier et son bouton. Ton fichier d'origine ne change pas.
+Garde un passage comme extrait, avec sa boucle, son raccourci clavier et son bouton. Ton fichier d'origine ne change pas. Tes extraits se gèrent depuis l'appli, l'éditeur, le mode gaming et le pad.
 
 ### 📁 Des dossiers reliés à ton PC
 
