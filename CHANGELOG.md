@@ -15,6 +15,27 @@ The app's whole history, from the latest to the very first version. Many of thes
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
 
+## 0.46.0 · Clips always at hand
+
+- **The clip manager is always visible in both editors**, even with no clip yet or in a small window. A clip keeps a part of a sound without changing it or creating a file.
+- **Foldable sections in the gaming editor**: click a title to save space. BetterPad remembers your choice.
+- Fix: the “Add a sound” list closes when you click elsewhere.
+
+## 0.45.0 · The gaming editor and mixer shrink to an icon *(never released here)*
+
+- **Shrink the gaming editor or mixer to a small icon**, and reopen it with one click.
+- **Clip manager in the editor**, as on the pad: play, set from the selection, hotkey, loop, rename, or turn into a sound.
+- The gaming editor has the same rounded frame as the bar. Volume sliders are longer on the pad on large screens.
+
+## 0.44.0 · The mixer and your clips in gaming mode *(never released here)*
+
+- **The app mixer opens in its own window in gaming mode**, without hiding the bar.
+- **Your clips are in the gaming folder list**, with their hotkeys.
+- **A line moves along the waveform** while a part is streaming.
+- Fix: the gaming folder list, settings and menus no longer close by themselves.
+- Fix: the interface size changes when you release the slider, not while you drag it.
+- The gaming search takes the keyboard more reliably.
+
 ## 0.43.1 · Settings protected and menus fixed
 
 - **Fix: menus opened from the “⋯” button showed squares instead of text.**
