@@ -15,6 +15,15 @@ The app's whole history, from the latest to the very first version. Many of thes
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
 
+## 0.50.0 · Test version: extensions
+
+> 🧪 Test version, published next to the stable version. A brand-new system, with no guarantee it will continue.
+
+- **Extensions**: drop a `.betterpad` file into BetterPad to add a feature. Turn each extension on or off, remove it and set it up in Settings › Extensions. Official extensions are signed. See [extensions](EXTENSIONS.md).
+- **Keyboard shortcuts for extension buttons**, working everywhere, even in game.
+- **Official extensions**: Download (a video's audio as an MP3, with right-click in the browser), Twitch chat, Game events, Random sound.
+- **Local API** (Settings › Remote › Local API): a tool on this PC, such as a Stream Deck, can play your sounds. It only works from this PC, with a token.
+
 ## 0.46.0 · Clips always at hand
 
 - **The clip manager is always visible in both editors**, even with no clip yet or in a small window. A clip keeps a part of a sound without changing it or creating a file.

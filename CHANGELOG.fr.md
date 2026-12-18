@@ -15,6 +15,15 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
+## 0.50.0 · Version test : les extensions
+
+> 🧪 Version test, publiée à côté de la version stable. Système tout nouveau, sans garantie de continuité.
+
+- **Extensions** : glisse un fichier `.betterpad` dans BetterPad pour ajouter une fonction. Activer, désactiver, retirer et régler chaque extension dans Paramètres › Extensions. Les extensions officielles sont signées. Voir [les extensions](EXTENSIONS.fr.md).
+- **Raccourcis clavier pour les boutons d'extension**, qui marchent partout, même en jeu.
+- **Extensions officielles** : Téléchargement (l'audio d'une vidéo en MP3, avec clic droit dans le navigateur), Chat Twitch, Événements de jeu, Son au hasard.
+- **API locale** (Paramètres › Télécommande › API locale) : un outil de ce PC, par exemple un Stream Deck, peut jouer tes sons. Elle ne marche que depuis ce PC, avec un jeton.
+
 ## 0.46.0 · Les extraits toujours sous la main
 
 - **Le gestionnaire d’extraits est toujours visible dans les deux éditeurs**, même sans extrait ou dans une petite fenêtre. Un extrait garde un passage sans modifier le son ni créer de fichier.

@@ -35,6 +35,14 @@
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 
+## 🧪 New, in testing: extensions
+
+The **0.50.0 test version** brings extensions: a file you drop into BetterPad to add a feature. The first ones are ready: **download a sound from a video** (with right-click in the browser), **Twitch chat** that plays your sounds, **game events**, and **random sound**. Extensions are optional, and their buttons can have a keyboard shortcut, even in game.
+
+⚠️ A brand-new system: nothing is guaranteed, it may change or may not continue. The stable version is still 0.46.0.
+
+👉 **[Download the 0.50.0 test version](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0)** · **[Extensions: what they do and how to use them](EXTENSIONS.md)**
+
 ## 🚧 Under construction: cool stuff is coming
 
 BetterPad is growing fast, and what's next looks even better. Here are the projects I'm thinking about. They're ideas I'm looking into, with no date or promise, and extensions will be **optional**: BetterPad stays the same if you don't install them.
