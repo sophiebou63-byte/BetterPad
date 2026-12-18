@@ -35,6 +35,14 @@
 **Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 
+## 🧪 Nouveau, en test : les extensions
+
+La **version test 0.50.0** apporte les extensions : un fichier à glisser dans BetterPad pour ajouter une fonction. Les premières sont prêtes : **téléchargement d'un son depuis une vidéo** (avec clic droit dans le navigateur), **chat Twitch** qui joue tes sons, **événements de jeu**, et **son au hasard**. Les extensions sont optionnelles, et leurs boutons peuvent avoir un raccourci clavier, même en jeu.
+
+⚠️ Système tout nouveau : rien n'est garanti, il peut changer ou ne pas être continué. La version stable reste la 0.46.0.
+
+👉 **[Télécharger la version test 0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0)** · **[Les extensions : ce qu'elles font et comment les utiliser](EXTENSIONS.fr.md)**
+
 ## 🚧 En construction : des trucs super cool arrivent
 
 BetterPad grandit vite, et la suite s'annonce encore meilleure. Voici les projets sur lesquels je réfléchis. Ce sont des idées à l'étude, sans date ni promesse, et les extensions seront **optionnelles** : BetterPad reste le même si tu ne les installes pas.
