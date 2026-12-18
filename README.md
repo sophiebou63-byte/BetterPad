@@ -7,6 +7,7 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
+  <b>BetterPad 0.50.0 · Test version</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.md">Explore extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
@@ -15,6 +16,8 @@
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html"><img alt="VirusTotal: view the latest installer antivirus report" src="https://img.shields.io/badge/VirusTotal-View%20scan%20report-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
+  <br><br><b>Stable version 0.46.0 · without extensions</b><br>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe">Installer (.exe)</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip">Portable (.zip)</a>
 </p>
 
 <p align="center">

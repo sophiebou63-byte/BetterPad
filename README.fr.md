@@ -7,6 +7,7 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
+  <b>BetterPad 0.50.0 · Version en test</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Télécharger pour Windows" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
@@ -15,6 +16,8 @@
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html?lang=fr"><img alt="VirusTotal : consulter le rapport antivirus du dernier installateur" src="https://img.shields.io/badge/VirusTotal-Voir%20le%20rapport-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
+  <br><br><b>Version stable 0.46.0 · sans extensions</b><br>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe">Installateur (.exe)</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip">Version portable (.zip)</a>
 </p>
 
 <p align="center">
