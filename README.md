@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.43.1/BetterPad-0.43.1-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
 </p>
 
@@ -61,7 +61,7 @@ To send Spotify, your game or a video too: open the **Mixer** tab, switch on the
 
 <p align="center"><img src="assets/screenshots/en/gaming.png" alt="The in-game bar, the sound panel and the editor" width="100%"></p>
 
-A bar sits in front of your game: instant replay, recording, streaming, play and stop. Clicking it doesn't take you out of the game. Open the panel to find a sound, or shrink the bar down to a few icons.
+A bar sits in front of your game: instant replay, recording, streaming, play and stop. Clicking it doesn't take you out of the game. Open the panel to find a sound or a clip, and the mixer to set each app. You can shrink the bar, the editor and the mixer when you need room.
 
 Something funny just happened? Save it, open it in the editor, pick the part and **stream it into your mic without saving a file**. Not worth keeping? Delete it from the same window.
 
@@ -91,7 +91,7 @@ Scan the QR code and the pad opens in your phone's or tablet's browser. The Stud
 
 <p align="center"><img src="assets/screenshots/en/clips.png" alt="A sound's clips, and their buttons above the list" width="100%"></p>
 
-Keep a part as a clip, with its own loop, hotkey and button. Your original file doesn't change.
+Keep a part as a clip, with its own loop, hotkey and button. Your original file doesn't change. Manage your clips from the app, the editor, gaming mode and the pad.
 
 ### 📁 Folders linked to your PC
 

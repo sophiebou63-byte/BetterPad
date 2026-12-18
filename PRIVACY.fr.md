@@ -1,6 +1,6 @@
 # Confidentialité
 
-[🇬🇧 English version](PRIVACY.md) · Valable pour BetterPad 0.43.1
+[🇬🇧 English version](PRIVACY.md) · Valable pour BetterPad 0.46.0
 
 **BetterPad fonctionne sur ton PC. Il n'a ni compte, ni publicité, ni statistiques d'utilisation, et n'envoie rien à un serveur.**
 
