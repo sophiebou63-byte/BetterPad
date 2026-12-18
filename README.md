@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#faq">FAQ</a>
+  <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#-under-construction-cool-stuff-is-coming">🚧 Coming soon</a> · <a href="#faq">FAQ</a>
 </p>
 
 <p align="center"><sub>BetterPad is a side project I'm sharing after losing my job. If you enjoy it and want to help, a small coffee is always appreciated: <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
@@ -34,6 +34,15 @@
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 
+## 🚧 Under construction: cool stuff is coming
+
+BetterPad is growing fast, and what's next looks even better. Here are the projects I'm thinking about. They're ideas I'm looking into, with no date or promise, and extensions will be **optional**: BetterPad stays the same if you don't install them.
+
+- 🎙️ **An RVC voice extension**: a voice changer, with the option to import RVC voices.
+- 🌐 **A browser extension**: right-click a media in Chrome (or a compatible browser) to download the MP3. It lands straight in a "Downloads" folder in the app, or a folder of yours that you choose, ready to edit without importing it by hand.
+- 🧩 **Build your own extensions**: an API so anyone can make their own extensions.
+
+👀 **Don't miss a thing**: click **Watch**, then **Custom → Releases** at the top of this page, and add a ⭐ if you like the project. Got an idea or a wish? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
 ## Ready in 4 steps
 
@@ -186,16 +195,6 @@ No. Everything stays on your PC and local network. Details on the [privacy page]
 No. BetterPad is free for everyone, but its code isn't public.
 
 </details>
-
-## 🔮 Maybe in a future version
-
-These are ideas I'm looking into: nothing is built yet, and there is no date or promise. Extensions would be **optional**: BetterPad stays the same if you don't install them.
-
-- 🎙️ **An RVC voice extension**: a voice changer, with the option to import RVC voices.
-- 🌐 **A browser extension**: right-click a media in Chrome (or a compatible browser) to download the MP3. It lands straight in a "Downloads" folder in the app, or a folder of yours that you choose, ready to edit without importing it by hand.
-- 🧩 **Build your own extensions**: an API so anyone can make their own extensions.
-
-Interested? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
 ## Follow the project
 
