@@ -1,6 +1,6 @@
 # BetterPad extensions (test version)
 
-> 🧪 **A brand-new system, in testing.** Extensions come with BetterPad **0.50.0**, a test version. Nothing is guaranteed: this system may change, or may not continue. Keep the stable version if you'd rather take no risk.
+> 🧪 **A brand-new system, in testing.** Extensions come with BetterPad **0.50.0**, a test version. Nothing is guaranteed: this system may change, or may not continue. If you'd rather take no risk, [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0), without extensions, is still available.
 
 An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm.
 
