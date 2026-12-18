@@ -32,7 +32,7 @@ jobs:
       - name: Analyze published Setup.exe
         env:
           GH_TOKEN: ${{ github.token }}
-          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          VT_API_KEY: ${{ secrets.VT_API_KEY || secrets.VIRUSTOTAL_API_KEY || secrets.VIRUS_TOTAL_API_KEY }}
         run: |
           if [ "$GITHUB_REF" = "refs/heads/integration/virustotal" ]; then
             python3 .github/scripts/virustotal.py --check-only
