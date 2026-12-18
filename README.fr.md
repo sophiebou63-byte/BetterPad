@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#-en-construction--des-trucs-super-cool-arrivent">🚧 À venir</a> · <a href="#questions-fréquentes">Questions</a>
+  <a href="https://sophiebou63-byte.github.io/BetterPad/fr/">Site</a> · <a href="README.md">🇬🇧 English version</a> · <a href="#prêt-en-4-étapes">Premiers pas</a> · <a href="#-en-construction-et-en-test">🚧 Développement et tests</a> · <a href="#questions-fréquentes">Questions</a>
 </p>
 
 <p align="center"><sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
@@ -46,7 +46,7 @@ La **version test 0.50.0** apporte les extensions : un fichier à glisser dans B
 
 👉 **[Télécharger BetterPad 0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** · **[Les extensions : ce qu'elles font et comment les utiliser](EXTENSIONS.fr.md)**
 
-## 🚧 En construction : des trucs super cool arrivent
+## 🚧 En construction et en test
 
 **[Prochaine mise à jour](https://github.com/sophiebou63-byte/BetterPad/discussions/1)**
 
@@ -55,7 +55,9 @@ La **version test 0.50.0** apporte les extensions : un fichier à glisser dans B
 - 🎮 Un bouton en **mode gaming** pour ouvrir une barre de lecture compacte.
 - 🧠 Libération automatique de la mémoire des sons inutilisés, sans recalculer leurs formes d’onde.
 
-**Extensions facultatives** · Le [téléchargement depuis le navigateur](EXTENSIONS.fr.md) est en test. J’étudie aussi un modificateur de voix RVC avec import de voix et je prépare un [kit public pour créer tes extensions](EXTENSIONS.fr.md#créer-tes-extensions).
+**[Extensions facultatives](EXTENSIONS.fr.md)** · Les tests avancent bien. Le [kit de création d’extensions](EXTENSIONS.fr.md#créer-tes-extensions) et sa documentation accompagneront la version stable du système d’extensions.
+
+J’étudie aussi un modificateur de voix RVC avec import de voix.
 
 👀 **Pour ne rien rater**, clique sur **Watch** puis **Custom → Releases** en haut de cette page, et ajoute une ⭐ si le projet te plaît. Une idée ou une envie ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
