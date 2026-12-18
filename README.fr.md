@@ -48,11 +48,14 @@ La **version test 0.50.0** apporte les extensions : un fichier à glisser dans B
 
 ## 🚧 En construction : des trucs super cool arrivent
 
-BetterPad grandit vite, et la suite s'annonce encore meilleure. Voici les projets sur lesquels je réfléchis. Ce sont des idées à l'étude, sans date ni promesse, et les extensions seront **optionnelles** : BetterPad reste le même si tu ne les installes pas.
+**[Prochaine mise à jour](https://github.com/sophiebou63-byte/BetterPad/discussions/1)**
 
-- 🎙️ **Une extension voix RVC** : un modificateur de voix, avec la possibilité d'importer des voix RVC.
-- 🌐 **Une extension pour ton navigateur** : un clic droit sur un média dans Chrome (ou un navigateur compatible) pour télécharger le MP3. Il arrive directement dans un dossier « Téléchargements » de l'appli, ou dans un dossier à toi que tu choisis, prêt à éditer sans l'importer à la main.
-- 🧩 **Créer tes propres extensions** : une API pour que chacun puisse construire ses extensions lui-même.
+- 🎵 Lecture et édition de **sons de plus de 10 minutes**, avec une alerte si un fichier risque de ralentir ton PC.
+- 🎚️ Une barre de lecture pour l’écoute locale et la diffusion au micro.
+- 🎮 Un bouton en **mode gaming** pour ouvrir une barre de lecture compacte.
+- 🧠 Libération automatique de la mémoire des sons inutilisés, sans recalculer leurs formes d’onde.
+
+**Extensions facultatives** · Le [téléchargement depuis le navigateur](EXTENSIONS.fr.md) est en test. J’étudie aussi un modificateur de voix RVC avec import de voix et je prépare un [kit public pour créer tes extensions](EXTENSIONS.fr.md#créer-tes-extensions).
 
 👀 **Pour ne rien rater**, clique sur **Watch** puis **Custom → Releases** en haut de cette page, et ajoute une ⭐ si le projet te plaît. Une idée ou une envie ? [Dis-le-moi dans les discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 

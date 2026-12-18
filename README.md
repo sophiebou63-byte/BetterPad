@@ -48,11 +48,14 @@ The **0.50.0 test version** brings extensions: a file you drop into BetterPad to
 
 ## 🚧 Under construction: cool stuff is coming
 
-BetterPad is growing fast, and what's next looks even better. Here are the projects I'm thinking about. They're ideas I'm looking into, with no date or promise, and extensions will be **optional**: BetterPad stays the same if you don't install them.
+**[Next update](https://github.com/sophiebou63-byte/BetterPad/discussions/1)**
 
-- 🎙️ **An RVC voice extension**: a voice changer, with the option to import RVC voices.
-- 🌐 **A browser extension**: right-click a media in Chrome (or a compatible browser) to download the MP3. It lands straight in a "Downloads" folder in the app, or a folder of yours that you choose, ready to edit without importing it by hand.
-- 🧩 **Build your own extensions**: an API so anyone can make their own extensions.
+- 🎵 Playback and editing for **audio over 10 minutes**, with a warning if a file may slow down your PC.
+- 🎚️ A playback bar for both local previews and sounds you send through your mic.
+- 🎮 A button in **Gaming mode** to open a compact playback bar.
+- 🧠 Automatic memory cleanup for idle sounds, with waveforms kept ready for reuse.
+
+**Optional extensions** · [Browser downloads](EXTENSIONS.md) are in testing. I’m also exploring an RVC voice changer with custom voices and preparing a [public kit for extension creators](EXTENSIONS.md#build-your-own-extensions).
 
 👀 **Don't miss a thing**: click **Watch**, then **Custom → Releases** at the top of this page, and add a ⭐ if you like the project. Got an idea or a wish? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
