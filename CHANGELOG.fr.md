@@ -15,6 +15,27 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
+## 0.46.0 · Les extraits toujours sous la main
+
+- **Le gestionnaire d’extraits est toujours visible dans les deux éditeurs**, même sans extrait ou dans une petite fenêtre. Un extrait garde un passage sans modifier le son ni créer de fichier.
+- **Sections repliables dans l’éditeur gaming** : clique sur un titre pour gagner de la place. BetterPad retient ton choix.
+- Correction : la liste « Ajouter un son » se ferme quand tu cliques à côté.
+
+## 0.45.0 · L’éditeur et le mixeur gaming se réduisent en icône *(jamais parue ici)*
+
+- **Réduis l’éditeur ou le mixeur gaming en petite icône**, et rouvre-le d’un clic.
+- **Gestionnaire d’extraits dans l’éditeur**, comme sur le pad : diffuser, régler sur la sélection, raccourci, boucle, renommer ou en faire un son.
+- L’éditeur gaming a le même cadre arrondi que la barre. Les curseurs de volume du pad sont plus longs sur grand écran.
+
+## 0.44.0 · Le mixeur et tes extraits en mode gaming *(jamais parue ici)*
+
+- **Le mixeur des applis s’ouvre dans sa propre fenêtre en mode gaming**, sans cacher la barre.
+- **Tes extraits sont dans la liste des dossiers du mode gaming**, avec leurs raccourcis.
+- **Un trait avance sur l’onde** pendant la diffusion d’un passage.
+- Correction : la liste des dossiers, les réglages et les menus du mode gaming ne se referment plus tout seuls.
+- Correction : la taille de l’interface change quand tu lâches le curseur, plus pendant que tu le déplaces.
+- La recherche du mode gaming prend le clavier de façon plus fiable.
+
 ## 0.43.1 · Réglages protégés et menus réparés
 
 - **Correction : les menus ouverts avec le bouton « ⋯ » affichaient des carrés à la place du texte.**
