@@ -151,8 +151,8 @@ def block(asset, digest, stats=None):
             f"SHA-256: `{digest}`  \n"
             f"{detail}  \n"
             f"[View full report / Voir le rapport complet]({link})\n\n"
-            "Only the published Setup.exe is covered; a scan is not a guarantee of safety. / "
-            "Seul le Setup.exe publié est concerné ; une analyse ne garantit pas l'absence de risque.\n"
+            "This report covers the official Setup.exe for this release, identified by its SHA-256 hash. / "
+            "Ce rapport concerne l’installateur officiel de cette version, identifié par son empreinte SHA-256.\n"
             f"<!-- betterpad-virustotal:{digest}:{state} -->\n{END}")
 
 
