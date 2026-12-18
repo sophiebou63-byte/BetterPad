@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#-under-construction-cool-stuff-is-coming">🚧 Coming soon</a> · <a href="#faq">FAQ</a>
+  <a href="https://sophiebou63-byte.github.io/BetterPad/">Website</a> · <a href="README.fr.md">🇫🇷 Version française</a> · <a href="#ready-in-4-steps">Quick start</a> · <a href="#-under-construction-and-in-testing">🚧 Development and testing</a> · <a href="#faq">FAQ</a>
 </p>
 
 <p align="center"><sub>BetterPad is a side project I'm sharing after losing my job. If you enjoy it and want to help, a small coffee is always appreciated: <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
@@ -46,7 +46,7 @@ The **0.50.0 test version** brings extensions: a file you drop into BetterPad to
 
 👉 **[Download BetterPad 0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** · **[Extensions: what they do and how to use them](EXTENSIONS.md)**
 
-## 🚧 Under construction: cool stuff is coming
+## 🚧 Under construction and in testing
 
 **[Next update](https://github.com/sophiebou63-byte/BetterPad/discussions/1)**
 
@@ -55,7 +55,9 @@ The **0.50.0 test version** brings extensions: a file you drop into BetterPad to
 - 🎮 A button in **Gaming mode** to open a compact playback bar.
 - 🧠 Automatic memory cleanup for idle sounds, with waveforms kept ready for reuse.
 
-**Optional extensions** · [Browser downloads](EXTENSIONS.md) are in testing. I’m also exploring an RVC voice changer with custom voices and preparing a [public kit for extension creators](EXTENSIONS.md#build-your-own-extensions).
+**[Optional extensions](EXTENSIONS.md)** · Testing is going well. The [extension development kit](EXTENSIONS.md#build-your-own-extensions) and its documentation will ship with the stable release of the extension system.
+
+I’m also exploring an RVC voice changer with custom voices.
 
 👀 **Don't miss a thing**: click **Watch**, then **Custom → Releases** at the top of this page, and add a ⭐ if you like the project. Got an idea or a wish? [Tell me in the discussions](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
