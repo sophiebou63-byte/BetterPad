@@ -17,7 +17,7 @@ The app's whole history, from the latest to the very first version. Many of thes
 
 ## 0.50.0 · Test version: extensions
 
-> 🧪 Test version, published next to the stable version. A brand-new system, with no guarantee it will continue.
+> 🧪 Test version. A brand-new system, with no guarantee it will continue.
 
 - **Extensions**: drop a `.betterpad` file into BetterPad to add a feature. Turn each extension on or off, remove it and set it up in Settings › Extensions. Official extensions are signed. See [extensions](EXTENSIONS.md).
 - **Keyboard shortcuts for extension buttons**, working everywhere, even in game.

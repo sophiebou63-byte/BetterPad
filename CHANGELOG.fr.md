@@ -17,7 +17,7 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 
 ## 0.50.0 · Version test : les extensions
 
-> 🧪 Version test, publiée à côté de la version stable. Système tout nouveau, sans garantie de continuité.
+> 🧪 Version test. Système tout nouveau, sans garantie de continuité.
 
 - **Extensions** : glisse un fichier `.betterpad` dans BetterPad pour ajouter une fonction. Activer, désactiver, retirer et régler chaque extension dans Paramètres › Extensions. Les extensions officielles sont signées. Voir [les extensions](EXTENSIONS.fr.md).
 - **Raccourcis clavier pour les boutons d'extension**, qui marchent partout, même en jeu.

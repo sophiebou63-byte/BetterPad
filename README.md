@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html"><img alt="VirusTotal: view the latest installer antivirus report" src="https://img.shields.io/badge/VirusTotal-View%20scan%20report-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
 </p>
@@ -39,9 +39,9 @@
 
 The **0.50.0 test version** brings extensions: a file you drop into BetterPad to add a feature. The first ones are ready: **download a sound from a video** (with right-click in the browser), **Twitch chat** that plays your sounds, **game events**, and **random sound**. Extensions are optional, and their buttons can have a keyboard shortcut, even in game.
 
-⚠️ A brand-new system: nothing is guaranteed, it may change or may not continue. The stable version is still 0.46.0.
+⚠️ A brand-new system: nothing is guaranteed, it may change or may not continue. If you prefer, [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0), without extensions, is still available.
 
-👉 **[Download the 0.50.0 test version](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0)** · **[Extensions: what they do and how to use them](EXTENSIONS.md)**
+👉 **[Download BetterPad 0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** · **[Extensions: what they do and how to use them](EXTENSIONS.md)**
 
 ## 🚧 Under construction: cool stuff is coming
 
