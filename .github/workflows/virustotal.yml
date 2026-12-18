@@ -1,0 +1,41 @@
+name: VirusTotal - BetterPad installer
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 * * * *'
+  push:
+    branches: [main, integration/virustotal]
+    paths:
+      - '.github/workflows/virustotal.yml'
+      - '.github/scripts/virustotal.py'
+permissions:
+  contents: read
+concurrency:
+  group: betterpad-virustotal
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout trusted integration
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event_name == 'push' && github.ref || 'refs/heads/main' }}
+          persist-credentials: false
+      - name: Verify integration
+        run: python3 .github/scripts/virustotal.py --self-test
+      - name: Analyze published Setup.exe
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/integration/virustotal" ]; then
+            python3 .github/scripts/virustotal.py --check-only
+          else
+            python3 .github/scripts/virustotal.py
+          fi

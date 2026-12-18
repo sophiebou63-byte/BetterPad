@@ -14,6 +14,7 @@
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_64_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
+  <br><sub><a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest#virustotal">VirusTotal · rapport du dernier installateur</a></sub>
 </p>
 
 <p align="center">
