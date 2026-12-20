@@ -12,8 +12,49 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.24.5 | Phone pad and studio already there |
 | December 2026 | 0.31.0 | MicroLive becomes BetterPad |
 | December 2026 | 0.43.0 | Gaming mode, mixer and multitrack editor |
+| December 2026 | 0.50.0 | Extensions |
+| December 2026 | 0.78.0 | Automations, voice effects, extension kit |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.78.0 · Windows mixer, voice effects, automations and extension kit
+
+> Brings together the work done since 0.50.0. **Not everything has been fully tested.** The new pad features (mixing desk, faders, confirmations, gestures, extension pages) were mostly skimmed during testing. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) and [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) are still available.
+
+**Mixing and voice**
+- **“Mic / Windows” in every mixer** (app, gaming mode, pad): “Windows” sets each app's real volume on your PC, like the Windows volume mixer.
+- **Effects on your voice**: robot, echo, radio, deep voice, high voice, with an amount. Set it in Mix › Effect on my voice. They need the new engine (Settings › Mic and output › Install the engine). Your voice goes back to normal as soon as BetterPad stops.
+- **“Just for me” listening**: a sound can play only in your headset, or on the output you choose, without going into the mic.
+
+**Pad (phone and tablet)**
+- **Full-screen mixing desk**, and **“fader” buttons** to place between your buttons, at the size you want.
+- **“Ask to confirm”** on a button: you have to tap it twice. Handy for “Stop everything”.
+- Extensions can have **their own pages and buttons** on the pad.
+
+**Gaming mode**
+- **Choose the bar's buttons** with a right-click, extension buttons included.
+- Resizable bar (even as a column), panel that grows wider and taller from its edges, mixer in its own window that scales as a whole, floating playback bar.
+
+**Automations** (Settings › Automations)
+- “When… then…”: when a sound starts or ends, when streaming or recording starts, when a **Windows event** happens (headset plugged in, game started or closed, a set time, being away, a file arriving in a folder…) or when an extension says so.
+- Then: play a sound, set a volume with a fade, wait, mute an app, change the voice effect, run an extension action… with **“if / otherwise”** conditions.
+
+**Editor**
+- **Sounds longer than 10 minutes**, played without loading everything into memory.
+- When saving, **choose the folder**. A folder linked to your PC also gets the file.
+
+**In the background**
+- Closing the window keeps **BetterPad next to the clock**: sounds, shortcuts, the pad and automations keep going. Right-click the icon › Quit to close it (Settings › Startup).
+
+**Extensions**
+- Much more is possible: pages, buttons that show a state, pad, gaming bar, automations, mixer, live sound, gestures on the pad.
+- Non-official extensions run on their own: if one crashes, BetterPad keeps going. An extension update that doesn't start goes back to the previous version.
+- **The extension creator kit is available.**
+- **Local API v2**: one key per program (read-only possible), live events, mixer, automations, and “import a link” with the Download extension.
+
+**Fixes**
+- “Replace” in the editor also works for your recordings stored outside the library. If a save fails, a window says so clearly.
+- Gaming mode: “Last moments” no longer makes two files when you pick the length and then click the button.
 
 ## 0.50.0 · Test version: extensions
 

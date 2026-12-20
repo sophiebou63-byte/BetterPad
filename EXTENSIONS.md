@@ -1,41 +1,86 @@
-# BetterPad extensions (test version)
+# BetterPad extensions
 
-> 🧪 **A brand-new system, in testing.** Extensions come with BetterPad **0.50.0**, a test version. Nothing is guaranteed: this system may change, or may not continue. If you'd rather take no risk, [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0), without extensions, is still available.
+[🇫🇷 Version française](EXTENSIONS.fr.md) · [Back to BetterPad](README.md)
 
-An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm.
+<p align="center"><img src="assets/banner-extensions-en.png" alt="Extensions: add only what you need" width="100%"></p>
 
-- **Official** extensions are signed by SB. Others are flagged: an extension is a program, with the same rights as BetterPad on your PC. Only install what you trust.
-- In **Settings › Extensions**, you can turn each extension on or off, remove it, set its options and give its buttons a **keyboard shortcut**. These shortcuts work everywhere, even in game.
-- An extension that crashes doesn't take BetterPad down: its problem shows on its card.
+An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm. They work with BetterPad **0.78.0**.
 
-## Official extensions
+> ⚠️ **Not everything has been fully tested.** All these extensions pass the kit's lab (a fake BetterPad that presses every button). Those that talk to other software (OBS, Streamer.bot, Twitch, music players) haven't all been tried with the real software yet, and their pad buttons were mostly skimmed. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
-### 🌐 Download · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-extension-telechargement-1.0.1.betterpad) (130 MB)
-Imports the audio of a video (YouTube, X, TikTok, Twitch, SoundCloud…) **as an MP3, straight into a BetterPad folder**.
+- The extensions on this page are **signed by SB**. An extension from someone else is flagged, and runs **on its own**: if it crashes, BetterPad keeps going. Only install what you trust.
+- In **Settings › Extensions**: turn on or off, remove, set up, and give each button a **keyboard shortcut** (even in game).
+- Their buttons can go **on the pad**, in the **gaming bar** (right-click the bar) and in your **automations**.
+
+<table>
+<tr><td width="50%"><img alt="Turning extensions on" src="assets/gallery/en/BP-AddOns-EN.gif"></td><td width="50%"><img alt="Making an extension" src="assets/gallery/en/BP-Create-EN.gif"></td></tr>
+</table>
+
+## 🌐 The official extension
+
+### Download 1.0.3 · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad) (130 MB)
+Imports a video's audio (YouTube, X, TikTok, Twitch, SoundCloud…) **as an MP3, straight into a BetterPad folder**.
 - **In BetterPad:** the “Download a sound” card on the home page. Paste the link, pick the folder, and the sound arrives, ready to edit.
-- **In your browser:** click “Add to the browser” once and follow the 4 steps shown (Chrome, Brave or Edge). Then: **right-click a video › Import into BetterPad ›** Downloads or one of your folders. “Open in the editor” option.
-- If the chosen folder is linked to your PC, the MP3 goes into that folder. Otherwise it goes into `Downloads\BetterPad`. The sound always shows up in the right folder of the app.
-- Only links from known sites are accepted, and the included tools are checked before each download. Third-party tools included: yt-dlp, Deno and FFmpeg (LGPL), with their licences.
-- ⚠️ Only import what you have the right to use, and respect each site's terms.
+- **In your browser:** click “Add to the browser” once and follow the steps shown (Chrome, Brave or Edge). Then: **right-click a video › Import into BetterPad**.
+- Another program can also send it a link, through BetterPad's local API.
+- If the chosen folder is linked to your PC, the MP3 goes there. Otherwise it goes to `Downloads\BetterPad`.
+- Third-party tools included: yt-dlp, Deno and FFmpeg (LGPL), with their licenses.
+- ⚠️ Only import what you have the right to use, and follow each site's terms.
 
-### 💬 Twitch chat · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-extension-chat-twitch-1.0.0.betterpad)
-Your Twitch chat plays your sounds. **No account or password**: the extension only reads the chat.
-- Settings: your channel name, then the **allowed sounds folder** (the chat can only play those).
-- In the chat: `!son sound name` (the command can be changed). Case and accents don't matter.
-- Who can use it: everyone, subs/VIPs/mods, or mods only. Pause between two sounds, and pause per person.
-- A sound for **subscriptions**, **raids** and **bits** (from the number of bits you choose).
-- A button, with its shortcut, to mute or unmute the chat live.
+## ✅ Working extensions
 
-### 🎮 Game events · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-extension-evenements-jeu-1.0.0.betterpad)
-Plays a sound when **a word shows up in a game's log**: victory, defeat, kill…
-- Pick the game's log file (a text file, often a `.log` in the game or documents folder).
-- Up to **6 “word → sound” pairs**, for example “Victory” → applause. Case doesn't matter.
-- Only new lines count. Minimum pause between two sounds, shortcut to replay the last event, button to mute.
-- Works with games that write what happens to a text file.
+They do something useful every day.
 
-### 🎲 Random sound · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-extension-son-au-hasard-1.0.1.betterpad)
-A small example: a button that plays a random sound from your library. Give it a shortcut to use it in game.
+| Extension | What it does |
+| --- | --- |
+| 💬 **[Twitch chat 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-chat-twitch-1.1.0.betterpad)** | Your chat plays your sounds with `!son name`, only from the folder you allow, with cooldowns. Sounds for subs, raids and bits. No account or password: it only reads the chat. |
+| 🎬 **[OBS Studio 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-obs-studio-1.1.0.betterpad)** | Switch scenes, start or stop streaming and recording, mute the mic, save the replay, from BetterPad, the pad and the gaming bar. Buttons show OBS's state, and your automations can react to OBS. In OBS: Tools › WebSocket Server Settings. *Tried against a fake OBS.* |
+| 🤖 **[Streamer.bot 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-streamer-bot-1.0.0.betterpad)** | Run your Streamer.bot actions (one button per action) and use its Twitch and YouTube events (follow, sub, raid, bits, channel points, super chat…) in your automations. In Streamer.bot: Servers/Clients › WebSocket Server › Start. |
+| 🎵 **[Music player 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Play/pause, next, previous for Spotify, Deezer, YouTube Music, the Windows player… with no account. The current song shows on the button (Spotify). “New song” for your automations. |
+| ⏱️ **[Timer 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-minuteur-1.4.0.betterpad)** | A to-the-second timer that plays the chosen sound at the end. A big countdown page, on the phone too, and several buttons set to different lengths. |
+| 📊 **[Dashboard 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-tableau-de-bord-1.4.0.betterpad)** | Today's most played sounds, pinned sounds and quick controls. “Replay the last sound” and “Talk over”: hold the button and the sounds drop. |
+| 🎚️ **[Mix profiles 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-profils-mixage-1.0.0.betterpad)** | Save your mix (each app's volume, your voice, what's muted or sent) under a name, and recall it with one button: “Game”, “Chat”, “Music”… |
+| ✨ **[Studio effects 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Eight editor effects: Radio, Phone, Robot, Megaphone, Echo, Distortion, Reverse, Louder. Select a part, then “Effects…”. |
+| 🎮 **[Game events 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-evenements-jeu-1.0.0.betterpad)** | Plays a sound when a word shows up in a game's log (victory, defeat, kill…). Up to 6 events. Works with games that write to a text file. |
+
+<table>
+<tr><td width="50%"><img alt="Twitch chat" src="assets/gallery/en/BP-Twitch-EN.gif"></td><td width="50%"><img alt="Talk over (Dashboard)" src="assets/gallery/en/BP-Talk-EN.gif"></td></tr>
+</table>
+
+## 🧪 Capability showcases
+
+Examples that show what an extension can do. Mostly useful if you want to make your own.
+
+| Extension | What it shows |
+| --- | --- |
+| 🎲 **[RPG Tavern 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-taverne-rpg-1.0.0.betterpad)** | Its own look: golden hexagon buttons, a parchment page, dice (d4 to d20) with the result on the button, ambience sounds. On the PC, the pad and the gaming bar. |
+| 🎛️ **[Touch mixing desk 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-table-mixage-1.0.0.betterpad)** | An interface drawn entirely by the extension (HTML) on the tablet or phone. BetterPad now has its own mixing desk in the pad: this one is an example. |
+| 🔀 **[Random sound 1.0.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-son-au-hasard-1.0.1.betterpad)** | The smallest possible extension: a button that plays a random sound. |
+
+<table>
+<tr><td width="50%"><img alt="RPG Tavern" src="assets/gallery/en/BP-Tavern-EN.gif"></td><td width="50%"><img alt="Studio effects" src="assets/gallery/en/BP-Extensions-EN.gif"></td></tr>
+</table>
+
+<sub>Demo animations: the real interface may differ slightly.</sub>
 
 ## Build your own extensions
 
-Extensions are made in C# with a **public kit** (`BetterPad.Extensions.dll`), with no access to BetterPad's code. An extension can play, stop and adjust sounds, know what's playing, organise sounds and folders (never deleting a file), have its own settings and shortcuts, and act in the background (chat, game, timer). The kit and its documentation will be shared once the system is stable.
+👉 **[Download the creator kit 4.11](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-kit-extensions-4.11.zip)** (220 KB)
+
+Extensions are made in **C# (.NET 10, Windows)**, with no access to BetterPad's code. The kit contains:
+- `outil\BetterPad.Extensions.dll`: what your extension uses to talk to BetterPad.
+- `outil\BetterPadKit.exe`: **new** creates a project, **lab** tries it in a fake BetterPad (no mic, nothing touched on your PC), **pack** makes the `.betterpad` file to share.
+- `documentation\extensions.md`: the whole documentation, with examples (in French).
+- `exemples\`: the code of the extensions on this page (except Download), to build and change.
+
+```
+BetterPadKit new MyExtension my-extension
+cd MyExtension && dotnet build -c Release -o sortie
+copy extension.json sortie\
+BetterPadKit lab sortie
+BetterPadKit pack sortie MyExtension.betterpad
+```
+
+What an extension can do: buttons and pages in BetterPad, on the pad and in the gaming bar (with their state, picture, colors, per-button settings, gestures); play, stop and organize sounds; set the mixer; send live sound; trigger your automations; offer services to other extensions; have its own settings and shortcuts. Other people's extensions run on their own: an error doesn't take BetterPad down.
+
+An extension you make isn't signed by SB: BetterPad flags it and asks for confirmation when installing.

@@ -12,8 +12,49 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.24.5 | Pad et studio sur téléphone déjà en place |
 | Décembre 2026 | 0.31.0 | MicroLive devient BetterPad |
 | Décembre 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
+| Décembre 2026 | 0.50.0 | Les extensions |
+| Décembre 2026 | 0.78.0 | Automatisations, effets de voix, kit d’extensions |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.78.0 · Mixeur Windows, effets de voix, automatisations et kit d’extensions
+
+> Regroupe le travail fait depuis la 0.50.0. **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage, faders, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
+
+**Mixage et voix**
+- **« Micro / Windows » dans chaque mixeur** (appli, mode gaming, pad) : « Windows » règle le vrai volume de chaque appli chez toi, comme le mélangeur de volume de Windows.
+- **Effets sur ta voix** : robot, écho, radio, voix grave, voix aiguë, avec un dosage. Réglage dans Mixage › Effet sur ma voix. Ils demandent d'installer le nouveau moteur (Paramètres › Micro et sortie › Installer le moteur). Ta voix redevient normale dès que BetterPad s'arrête.
+- **Écoute « pour moi seulement »** : un son peut jouer seulement dans ton casque, ou sur la sortie de ton choix, sans passer dans le micro.
+
+**Pad (téléphone et tablette)**
+- **Table de mixage plein écran**, et des **boutons « fader »** à poser entre tes boutons, à la taille que tu veux.
+- **« Demander de confirmer »** sur un bouton : il faut le toucher deux fois. Pratique pour « Tout arrêter ».
+- Les extensions peuvent avoir **leurs pages et leurs boutons** sur le pad.
+
+**Mode gaming**
+- **Choisis les boutons de la barre** d'un clic droit, y compris ceux des extensions.
+- Barre redimensionnable (même en colonne), panneau qui s'élargit et s'allonge par ses bords, mixeur dans sa propre fenêtre qui se réduit entièrement, barre de lecture flottante.
+
+**Automatisations** (Paramètres › Automatisations)
+- « Quand… alors… » : quand un son démarre ou se termine, quand la diffusion ou l'enregistrement commence, quand un **événement Windows** arrive (casque branché, jeu lancé ou fermé, heure précise, absence, fichier arrivé dans un dossier…) ou quand une extension le signale.
+- Alors : jouer un son, régler un volume avec fondu, attendre, couper une appli, changer l'effet de voix, lancer une action d'extension… avec des conditions **« si / sinon »**.
+
+**Éditeur**
+- **Sons de plus de 10 minutes**, lus sans tout charger en mémoire.
+- À l'enregistrement, **choisis le dossier**. Un dossier relié à ton PC reçoit aussi le fichier.
+
+**En arrière-plan**
+- Fermer la fenêtre laisse **BetterPad près de l'horloge** : sons, raccourcis, pad et automatisations continuent. Clic droit sur l'icône › Quitter pour le fermer (réglable dans Paramètres › Démarrage).
+
+**Extensions**
+- Bien plus de possibilités : pages, boutons qui montrent un état, pad, barre gaming, automatisations, mixeur, sons en direct, gestes sur le pad.
+- Les extensions non officielles tournent à part : si l'une plante, BetterPad continue. Une mise à jour d'extension qui ne démarre pas revient à la version d'avant.
+- **Le kit de création d'extensions est disponible.**
+- **API locale v2** : une clé par programme (lecture seule possible), événements en direct, mixeur, automatisations, et « importer un lien » avec l'extension Téléchargement.
+
+**Corrections**
+- « Remplacer » dans l'éditeur marche aussi pour tes enregistrements rangés hors de la bibliothèque. Si un enregistrement échoue, une fenêtre le dit clairement.
+- Mode gaming : « Derniers instants » ne crée plus deux fichiers quand tu choisis la durée puis cliques sur le bouton.
 
 ## 0.50.0 · Version test : les extensions
 

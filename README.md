@@ -7,17 +7,16 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
-  <b>BetterPad 0.50.0 · Test version</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.md">Explore extensions</a><br>
+  <b>BetterPad 0.78.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.md">Explore extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.50.0/BetterPad-0.50.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_64_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-0.78.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-0.78.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html"><img alt="VirusTotal: view the latest installer antivirus report" src="https://img.shields.io/badge/VirusTotal-View%20scan%20report-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
-  <br><br><b>Stable version 0.46.0 · without extensions</b><br>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-Setup.exe">Installer (.exe)</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.46.0/BetterPad-0.46.0-portable.zip">Portable (.zip)</a>
+  <br><br><sub>Previous versions, still available: <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (without extensions)</a></sub>
 </p>
 
 <p align="center">
@@ -38,24 +37,93 @@
 **Early access:** some bugs remain, and some mics may not be compatible. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 
-## 🧪 New, in testing: extensions
+<p align="center"><a href="EXTENSIONS.md"><img src="assets/banner-extensions-en.png" alt="Extensions: add only what you need. See the extensions" width="100%"></a></p>
 
-The **0.50.0 test version** brings extensions: a file you drop into BetterPad to add a feature. The first ones are ready: **download a sound from a video** (with right-click in the browser), **Twitch chat** that plays your sounds, **game events**, and **random sound**. Extensions are optional, and their buttons can have a keyboard shortcut, even in game.
+## 🆕 New in 0.78.0
 
-⚠️ A brand-new system: nothing is guaranteed, it may change or may not continue. If you prefer, [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0), without extensions, is still available.
+⚠️ **Not everything has been fully tested.** The new pad features (mixing desk, faders, confirmations, gestures, extension pages) were mostly skimmed during testing. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) and [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) are still available.
 
-👉 **[Download BetterPad 0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/latest)** · **[Extensions: what they do and how to use them](EXTENSIONS.md)**
+- 🎚️ **“Mic / Windows” in every mixer**: set what goes into the mic, or each app's real volume on your PC.
+- 🗣️ **Effects on your voice**: robot, echo, radio, deep or high voice (new engine to install).
+- 📱 **The pad**: full-screen mixing desk, “fader” buttons, confirm with a double tap.
+- 🤖 **Automations**: “when… then…”, with Windows events and “if / otherwise” conditions.
+- 🕒 **In the background**: BetterPad stays next to the clock when you close the window.
+- 🎮 **Gaming mode**: choose the bar's buttons, and everything resizes.
+
+<details>
+<summary>Everything new since 0.50.0</summary>
+
+**Mixing and voice**
+- **“Mic / Windows” in every mixer** (app, gaming mode, pad): “Windows” sets each app's real volume on your PC, like the Windows volume mixer.
+- **Effects on your voice**: robot, echo, radio, deep voice, high voice, with an amount. Set it in Mix › Effect on my voice. They need the new engine (Settings › Mic and output › Install the engine). Your voice goes back to normal as soon as BetterPad stops.
+- **“Just for me” listening**: a sound can play only in your headset, or on the output you choose, without going into the mic.
+
+**Pad (phone and tablet)**
+- **Full-screen mixing desk**, and **“fader” buttons** to place between your buttons, at the size you want.
+- **“Ask to confirm”** on a button: you have to tap it twice. Handy for “Stop everything”.
+- Extensions can have **their own pages and buttons** on the pad.
+
+**Gaming mode**
+- **Choose the bar's buttons** with a right-click, extension buttons included.
+- Resizable bar (even as a column), panel that grows wider and taller from its edges, mixer in its own window that scales as a whole, floating playback bar.
+
+**Automations** (Settings › Automations)
+- “When… then…”: when a sound starts or ends, when streaming or recording starts, when a **Windows event** happens (headset plugged in, game started or closed, a set time, being away, a file arriving in a folder…) or when an extension says so.
+- Then: play a sound, set a volume with a fade, wait, mute an app, change the voice effect, run an extension action… with **“if / otherwise”** conditions.
+
+**Editor**
+- **Sounds longer than 10 minutes**, played without loading everything into memory.
+- When saving, **choose the folder**. A folder linked to your PC also gets the file.
+
+**In the background**
+- Closing the window keeps **BetterPad next to the clock**: sounds, shortcuts, the pad and automations keep going. Right-click the icon › Quit to close it (Settings › Startup).
+
+**Extensions**
+- Much more is possible: pages, buttons that show a state, pad, gaming bar, automations, mixer, live sound, gestures on the pad.
+- Non-official extensions run on their own: if one crashes, BetterPad keeps going. An extension update that doesn't start goes back to the previous version.
+- **The extension creator kit is available.**
+- **Local API v2**: one key per program (read-only possible), live events, mixer, automations, and “import a link” with the Download extension.
+
+**Fixes**
+- “Replace” in the editor also works for your recordings stored outside the library. If a save fails, a window says so clearly.
+- Gaming mode: “Last moments” no longer makes two files when you pick the length and then click the button.
+
+</details>
+
+### 🌐 The official extension: Download
+
+A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder, from the app or by right-click in Chrome, Brave or Edge. Drop the file into BetterPad to install it. Only import what you have the right to use.
+
+👉 **[Download the Download extension 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 MB) · **[All extensions and the creator kit](EXTENSIONS.md)**
+
+### In pictures
+
+<table>
+<tr><td width="50%"><img alt="Mixer" src="assets/gallery/en/BP-Mix-EN.gif"></td><td width="50%"><img alt="The pad sets the mixer" src="assets/gallery/en/BP-DuoMix-EN.gif"></td></tr>
+<tr><td width="50%"><img alt="Gaming mode" src="assets/gallery/en/BP-Gaming-EN.gif"></td><td width="50%"><img alt="Last moments" src="assets/gallery/en/BP-Replay-EN.gif"></td></tr>
+</table>
+
+<details>
+<summary>See the other demos</summary>
+
+<table>
+<tr><td width="50%"><img alt="Pad" src="assets/gallery/en/BP-Pad-EN.gif"></td><td width="50%"><img alt="Custom pad" src="assets/gallery/en/BP-Layout-EN.gif"></td></tr>
+<tr><td width="50%"><img alt="Pad profiles" src="assets/gallery/en/BP-Profiles-EN.gif"></td><td width="50%"><img alt="Editor" src="assets/gallery/en/BP-Studio-EN.gif"></td></tr>
+</table>
+
+</details>
+
+<sub>Demo animations: the real interface may differ slightly.</sub>
 
 ## 🚧 Under construction and in testing
 
 **[Next update](https://github.com/sophiebou63-byte/BetterPad/discussions/1)**
 
-- 🎵 Playback and editing for **audio over 10 minutes**, with a warning if a file may slow down your PC.
-- 🎚️ A playback bar for both local previews and sounds you send through your mic.
-- 🎮 A button in **Gaming mode** to open a compact playback bar.
-- 🧠 Automatic memory cleanup for idle sounds, with waveforms kept ready for reuse.
+- 🧰 A task queue for extensions' long jobs (downloads, conversions), with their progress.
+- 🧩 Extension widgets to place on the pad.
+- 🧪 More testing on the pad and on extensions that talk to other software (OBS, Streamer.bot, Twitch).
 
-**[Optional extensions](EXTENSIONS.md)** · Testing is going well. The [extension development kit](EXTENSIONS.md#build-your-own-extensions) and its documentation will ship with the stable release of the extension system.
+**[Optional extensions](EXTENSIONS.md)** · The [extension creator kit](EXTENSIONS.md#build-your-own-extensions) and its documentation are available.
 
 I’m also exploring an RVC voice changer with custom voices.
 
@@ -127,6 +195,9 @@ Link a BetterPad folder to a folder on your PC. When new sounds land there, Bett
 | 🛡️ **Voice protection** | Mutes your mic in an app while chosen sounds play. |
 | 🎨 **Make it yours** | Two interfaces, light or dark, in any color you like. In English and French. |
 | 🔍 **Built-in help** | An illustrated guide, and a magnifier that explains every button. |
+| 🤖 **Automations** | “When a game starts, lower the music”: sounds, volumes, Windows events, “if / otherwise” conditions. |
+| 🗣️ **Voice effects** | Robot, echo, radio, deep or high voice, in your mic. |
+| 🕒 **In the background** | With the window closed, BetterPad stays next to the clock and everything keeps going. |
 
 ## How it works
 
