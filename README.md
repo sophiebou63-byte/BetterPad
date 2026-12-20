@@ -98,11 +98,13 @@
 
 </details>
 
-### 🌐 The official extension: Download
+### 🌐 Official extensions: Download, Music player and Studio effects
 
 A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder, from the app or by right-click in Chrome, Brave or Edge. Drop the file into BetterPad to install it. Only import what you have the right to use.
 
-👉 **[Download the Download extension 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 MB) · **[The other extensions and the creator kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [how to use them](EXTENSIONS.md)
+**Music player** controls Spotify, Deezer, YouTube Music… from BetterPad, and **Studio effects** adds eight effects to the editor (Radio, Phone, Robot…). All the other extensions are showcases of what an extension can do.
+
+👉 **[Download the Download extension 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 MB) · **[Music player, Studio effects, the showcases and the creator kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [how to use them](EXTENSIONS.md)
 
 ## 🚧 Under construction and in testing
 

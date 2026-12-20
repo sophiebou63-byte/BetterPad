@@ -98,11 +98,13 @@
 
 </details>
 
-### 🌐 L'extension officielle : Téléchargement
+### 🌐 Les extensions officielles : Téléchargement, Lecteur de musique et Effets Studio
 
 L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad, depuis l'appli ou par clic droit dans Chrome, Brave ou Edge. Glisse le fichier dans BetterPad pour l'installer. Importe seulement ce que tu as le droit d'utiliser.
 
-👉 **[Télécharger l'extension Téléchargement 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 Mo) · **[Les autres extensions et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
+**Lecteur de musique** commande Spotify, Deezer, YouTube Music… depuis BetterPad, et **Effets Studio** ajoute huit effets à l'éditeur (Radio, Téléphone, Robot…). Toutes les autres extensions sont des vitrines de ce qu'une extension peut faire.
+
+👉 **[Télécharger l'extension Téléchargement 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 Mo) · **[Lecteur de musique, Effets Studio, les vitrines et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
 
 ## 🚧 En construction et en test
 
