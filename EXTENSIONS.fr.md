@@ -1,6 +1,6 @@
 # Extensions BetterPad
 
-[🇬🇧 English version](EXTENSIONS.md) · [Retour à BetterPad](README.fr.md)
+[🇬🇧 English version](EXTENSIONS.md) · [Retour à BetterPad](README.fr.md) · 📦 **[La page de téléchargement des extensions et du kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)**
 
 <p align="center"><img src="assets/banner-extensions-fr.png" alt="Extensions : ajoute seulement ce qui te sert" width="100%"></p>
 
@@ -33,15 +33,15 @@ Elles font quelque chose d'utile au quotidien.
 
 | Extension | Ce qu'elle fait |
 | --- | --- |
-| 💬 **[Chat Twitch 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-chat-twitch-1.1.0.betterpad)** | Ton chat joue tes sons avec `!son nom`, seulement depuis le dossier que tu autorises, avec des pauses. Des sons pour les abonnements, les raids et les bits. Aucun compte ni mot de passe : elle lit seulement le chat. |
-| 🎬 **[OBS Studio 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-obs-studio-1.1.0.betterpad)** | Change de scène, lance ou coupe le stream et l'enregistrement, coupe le micro, sauve le replay, depuis BetterPad, le pad et la barre gaming. Les boutons montrent l'état d'OBS, et tes automatisations peuvent réagir à OBS. Dans OBS : Outils › Paramètres du serveur WebSocket. *Essayée avec un faux OBS.* |
-| 🤖 **[Streamer.bot 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-streamer-bot-1.0.0.betterpad)** | Lance tes actions Streamer.bot (un bouton par action) et utilise ses événements Twitch et YouTube (follow, abonnement, raid, bits, points de chaîne, super chat…) dans tes automatisations. Dans Streamer.bot : Servers/Clients › WebSocket Server › Start. |
-| 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music, le lecteur Windows… sans compte. Le morceau en cours s'affiche sur le bouton (Spotify). « Nouvelle chanson » pour tes automatisations. |
-| ⏱️ **[Minuteur 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-minuteur-1.4.0.betterpad)** | Un minuteur à la seconde qui joue le son choisi à la fin. Une grande page de compte à rebours, aussi sur le téléphone, et plusieurs boutons réglés sur des durées différentes. |
-| 📊 **[Tableau de bord 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-tableau-de-bord-1.4.0.betterpad)** | Tes sons les plus joués du jour, tes sons épinglés et des contrôles rapides. « Rejouer le dernier son » et « Parler par-dessus » : maintiens le bouton, les sons baissent. |
-| 🎚️ **[Profils de mixage 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-profils-mixage-1.0.0.betterpad)** | Enregistre ton mixage (volume de chaque appli, ta voix, ce qui est coupé ou envoyé) sous un nom, et rappelle-le d'un bouton : « Jeu », « Discussion », « Musique »… |
-| ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho, Saturation, À l'envers, Plus fort. Sélectionne un passage, puis « Effets… ». |
-| 🎮 **[Événements de jeu 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-evenements-jeu-1.0.0.betterpad)** | Joue un son quand un mot apparaît dans le journal d'un jeu (victoire, défaite, kill…). Jusqu'à 6 événements. Marche avec les jeux qui écrivent dans un fichier texte. |
+| 💬 **[Chat Twitch 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-chat-twitch-1.1.0.betterpad)** | Ton chat joue tes sons avec `!son nom`, seulement depuis le dossier que tu autorises, avec des pauses. Des sons pour les abonnements, les raids et les bits. Aucun compte ni mot de passe : elle lit seulement le chat. |
+| 🎬 **[OBS Studio 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-obs-studio-1.1.0.betterpad)** | Change de scène, lance ou coupe le stream et l'enregistrement, coupe le micro, sauve le replay, depuis BetterPad, le pad et la barre gaming. Les boutons montrent l'état d'OBS, et tes automatisations peuvent réagir à OBS. Dans OBS : Outils › Paramètres du serveur WebSocket. *Essayée avec un faux OBS.* |
+| 🤖 **[Streamer.bot 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-streamer-bot-1.0.0.betterpad)** | Lance tes actions Streamer.bot (un bouton par action) et utilise ses événements Twitch et YouTube (follow, abonnement, raid, bits, points de chaîne, super chat…) dans tes automatisations. Dans Streamer.bot : Servers/Clients › WebSocket Server › Start. |
+| 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music, le lecteur Windows… sans compte. Le morceau en cours s'affiche sur le bouton (Spotify). « Nouvelle chanson » pour tes automatisations. |
+| ⏱️ **[Minuteur 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-minuteur-1.4.0.betterpad)** | Un minuteur à la seconde qui joue le son choisi à la fin. Une grande page de compte à rebours, aussi sur le téléphone, et plusieurs boutons réglés sur des durées différentes. |
+| 📊 **[Tableau de bord 1.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-tableau-de-bord-1.4.0.betterpad)** | Tes sons les plus joués du jour, tes sons épinglés et des contrôles rapides. « Rejouer le dernier son » et « Parler par-dessus » : maintiens le bouton, les sons baissent. |
+| 🎚️ **[Profils de mixage 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-profils-mixage-1.0.0.betterpad)** | Enregistre ton mixage (volume de chaque appli, ta voix, ce qui est coupé ou envoyé) sous un nom, et rappelle-le d'un bouton : « Jeu », « Discussion », « Musique »… |
+| ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho, Saturation, À l'envers, Plus fort. Sélectionne un passage, puis « Effets… ». |
+| 🎮 **[Événements de jeu 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-evenements-jeu-1.0.0.betterpad)** | Joue un son quand un mot apparaît dans le journal d'un jeu (victoire, défaite, kill…). Jusqu'à 6 événements. Marche avec les jeux qui écrivent dans un fichier texte. |
 
 <table>
 <tr><td width="50%"><img alt="Chat Twitch" src="assets/gallery/fr/BP-Twitch-FR.gif"></td><td width="50%"><img alt="Parler par-dessus (Tableau de bord)" src="assets/gallery/fr/BP-Talk-FR.gif"></td></tr>
@@ -53,9 +53,9 @@ Des exemples qui montrent ce qu'une extension peut faire. Utiles surtout si tu v
 
 | Extension | Ce qu'elle montre |
 | --- | --- |
-| 🎲 **[Taverne RPG 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-taverne-rpg-1.0.0.betterpad)** | Une identité visuelle à elle : boutons hexagonaux dorés, page parchemin, dés (d4 à d20) avec le résultat sur le bouton, sons d'ambiance. Sur le PC, le pad et la barre gaming. |
-| 🎛️ **[Table de mixage tactile 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-table-mixage-1.0.0.betterpad)** | Une interface entièrement dessinée par l'extension (HTML) sur la tablette ou le téléphone. BetterPad a maintenant sa propre table de mixage dans le pad : celle-ci sert d'exemple. |
-| 🔀 **[Son au hasard 1.0.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-son-au-hasard-1.0.1.betterpad)** | La plus petite extension possible : un bouton qui joue un son pris au hasard. |
+| 🎲 **[Taverne RPG 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-taverne-rpg-1.0.0.betterpad)** | Une identité visuelle à elle : boutons hexagonaux dorés, page parchemin, dés (d4 à d20) avec le résultat sur le bouton, sons d'ambiance. Sur le PC, le pad et la barre gaming. |
+| 🎛️ **[Table de mixage tactile 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-table-mixage-1.0.0.betterpad)** | Une interface entièrement dessinée par l'extension (HTML) sur la tablette ou le téléphone. BetterPad a maintenant sa propre table de mixage dans le pad : celle-ci sert d'exemple. |
+| 🔀 **[Son au hasard 1.0.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-son-au-hasard-1.0.1.betterpad)** | La plus petite extension possible : un bouton qui joue un son pris au hasard. |
 
 <table>
 <tr><td width="50%"><img alt="Taverne RPG" src="assets/gallery/fr/BP-Tavern-FR.gif"></td><td width="50%"><img alt="Effets Studio" src="assets/gallery/fr/BP-Extensions-FR.gif"></td></tr>
@@ -65,7 +65,7 @@ Des exemples qui montrent ce qu'une extension peut faire. Utiles surtout si tu v
 
 ## Créer tes extensions
 
-👉 **[Télécharger le kit de création 4.11](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-kit-extensions-4.11.zip)** (220 Ko)
+👉 **[Télécharger le kit de création 4.11](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.11.zip)** (220 Ko)
 
 Les extensions se créent en **C# (.NET 10, Windows)**, sans accès au code de BetterPad. Le kit contient :
 - `outil\BetterPad.Extensions.dll` : ce que ton extension utilise pour parler à BetterPad.

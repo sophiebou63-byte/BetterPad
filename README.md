@@ -94,26 +94,7 @@
 
 A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder, from the app or by right-click in Chrome, Brave or Edge. Drop the file into BetterPad to install it. Only import what you have the right to use.
 
-👉 **[Download the Download extension 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 MB) · **[All extensions and the creator kit](EXTENSIONS.md)**
-
-### In pictures
-
-<table>
-<tr><td width="50%"><img alt="Mixer" src="assets/gallery/en/BP-Mix-EN.gif"></td><td width="50%"><img alt="The pad sets the mixer" src="assets/gallery/en/BP-DuoMix-EN.gif"></td></tr>
-<tr><td width="50%"><img alt="Gaming mode" src="assets/gallery/en/BP-Gaming-EN.gif"></td><td width="50%"><img alt="Last moments" src="assets/gallery/en/BP-Replay-EN.gif"></td></tr>
-</table>
-
-<details>
-<summary>See the other demos</summary>
-
-<table>
-<tr><td width="50%"><img alt="Pad" src="assets/gallery/en/BP-Pad-EN.gif"></td><td width="50%"><img alt="Custom pad" src="assets/gallery/en/BP-Layout-EN.gif"></td></tr>
-<tr><td width="50%"><img alt="Pad profiles" src="assets/gallery/en/BP-Profiles-EN.gif"></td><td width="50%"><img alt="Editor" src="assets/gallery/en/BP-Studio-EN.gif"></td></tr>
-</table>
-
-</details>
-
-<sub>Demo animations: the real interface may differ slightly.</sub>
+👉 **[Download the Download extension 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 MB) · **[The other extensions and the creator kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [how to use them](EXTENSIONS.md)
 
 ## 🚧 Under construction and in testing
 
@@ -152,11 +133,15 @@ Something funny just happened? Save it, open it in the editor, pick the part and
 
 <sub>Works with windowed and borderless games. In exclusive fullscreen, Windows hides the bar. BetterPad doesn't inject anything into your games.</sub>
 
+<p align="center"><img alt="The game bar and the sound panel" src="assets/gallery/en/BP-Gaming-EN.gif" width="70%"></p>
+
 ### 🎚️ A mixer for your apps
 
 <p align="center"><img src="assets/screenshots/en/mixer.png" alt="The mixer: one strip per source" width="100%"></p>
 
 Your voice, your sounds and each app get their own volume, level and mute button. Muting an app for your friends doesn't mute it for you. Music can lower by itself when you talk.
+
+<table><tr><td width="50%"><img alt="Raising an app in the mixer" src="assets/gallery/en/BP-Mix-EN.gif"></td><td width="50%"><img alt="Setting the mixer from the phone" src="assets/gallery/en/BP-DuoMix-EN.gif"></td></tr></table>
 
 ### ✂️ A multitrack editor
 
@@ -166,17 +151,29 @@ Layer up to 8 tracks, trim a sound by dragging its edge, cut, move and add fades
 
 <p align="center"><img src="assets/screenshots/en/together.png" alt="BetterPad and its editor, side by side" width="100%"></p>
 
+<p align="center"><img alt="A three-track edit" src="assets/gallery/en/BP-Studio-EN.gif" width="70%"></p>
+
 ### 📱 Your phone as a remote, and a studio
 
 <p align="center"><img src="assets/screenshots/en/pad.png" alt="The pad and the studio on a phone" width="100%"></p>
 
 Scan the QR code and the pad opens in your phone's or tablet's browser. The Studio tab edits your sounds with your finger, on several tracks.
 
+<table><tr><td width="50%"><img alt="Playing a sound from the phone" src="assets/gallery/en/BP-Pad-EN.gif"></td><td width="50%"><img alt="The phone and the PC together" src="assets/gallery/en/BP-DuoPlay-EN.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Placing and resizing buttons" src="assets/gallery/en/BP-Layout-EN.gif"></td><td width="50%"><img alt="Pad profiles for every night" src="assets/gallery/en/BP-Profiles-EN.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Favorites join a page on their own" src="assets/gallery/en/BP-AutoPage-EN.gif"></td><td width="50%"><img alt="Mini folders on the pad" src="assets/gallery/en/BP-Folders-EN.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Preview a part on the phone before streaming it" src="assets/gallery/en/BP-Pocket-EN.gif"></td><td width="50%"><img alt="Streaming a clip from the phone" src="assets/gallery/en/BP-DuoStudio-EN.gif"></td></tr></table>
+
 ### 🎯 Clips, without creating files
 
 <p align="center"><img src="assets/screenshots/en/clips.png" alt="A sound's clips, and their buttons above the list" width="100%"></p>
 
 Keep a part as a clip, with its own loop, hotkey and button. Your original file doesn't change. Manage your clips from the app, the editor, gaming mode and the pad.
+
+<p align="center"><img alt="A clip replayed with one key" src="assets/gallery/en/BP-Clips-EN.gif" width="70%"></p>
 
 ### 📁 Folders linked to your PC
 
@@ -198,6 +195,10 @@ Link a BetterPad folder to a folder on your PC. When new sounds land there, Bett
 | 🤖 **Automations** | “When a game starts, lower the music”: sounds, volumes, Windows events, “if / otherwise” conditions. |
 | 🗣️ **Voice effects** | Robot, echo, radio, deep or high voice, in your mic. |
 | 🕒 **In the background** | With the window closed, BetterPad stays next to the clock and everything keeps going. |
+
+<table><tr><td width="50%"><img alt="Saving the last 30 seconds" src="assets/gallery/en/BP-Replay-EN.gif"></td><td width="50%"><img alt="Muting your mic in Discord during a sound" src="assets/gallery/en/BP-Mute-EN.gif"></td></tr></table>
+
+<sub>Demo animations: the real interface may differ slightly.</sub>
 
 ## How it works
 

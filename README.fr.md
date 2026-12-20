@@ -94,26 +94,7 @@
 
 L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad, depuis l'appli ou par clic droit dans Chrome, Brave ou Edge. Glisse le fichier dans BetterPad pour l'installer. Importe seulement ce que tu as le droit d'utiliser.
 
-👉 **[Télécharger l'extension Téléchargement 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 Mo) · **[Toutes les extensions et le kit de création](EXTENSIONS.fr.md)**
-
-### En images
-
-<table>
-<tr><td width="50%"><img alt="Mixeur" src="assets/gallery/fr/BP-Mix-FR.gif"></td><td width="50%"><img alt="Le pad règle le mixeur" src="assets/gallery/fr/BP-DuoMix-FR.gif"></td></tr>
-<tr><td width="50%"><img alt="Mode gaming" src="assets/gallery/fr/BP-Gaming-FR.gif"></td><td width="50%"><img alt="Derniers instants" src="assets/gallery/fr/BP-Replay-FR.gif"></td></tr>
-</table>
-
-<details>
-<summary>Voir les autres démos</summary>
-
-<table>
-<tr><td width="50%"><img alt="Pad" src="assets/gallery/fr/BP-Pad-FR.gif"></td><td width="50%"><img alt="Pad sur mesure" src="assets/gallery/fr/BP-Layout-FR.gif"></td></tr>
-<tr><td width="50%"><img alt="Profils du pad" src="assets/gallery/fr/BP-Profiles-FR.gif"></td><td width="50%"><img alt="Éditeur" src="assets/gallery/fr/BP-Studio-FR.gif"></td></tr>
-</table>
-
-</details>
-
-<sub>Animations de démonstration : l'interface réelle peut un peu différer.</sub>
+👉 **[Télécharger l'extension Téléchargement 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 Mo) · **[Les autres extensions et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
 
 ## 🚧 En construction et en test
 
@@ -152,11 +133,15 @@ Un moment drôle vient de passer ? Sauve-le, ouvre-le dans l'éditeur, choisis l
 
 <sub>Fonctionne avec les jeux en fenêtre ou sans bordure. En plein écran exclusif, Windows cache la barre. BetterPad ne s'injecte dans aucun jeu.</sub>
 
+<p align="center"><img alt="La barre de jeu et le panneau des sons" src="assets/gallery/fr/BP-Gaming-FR.gif" width="70%"></p>
+
 ### 🎚️ Un mixeur pour tes applis
 
 <p align="center"><img src="assets/screenshots/fr/mixer.png" alt="Le mixeur : une tranche par source" width="100%"></p>
 
 Ta voix, tes sons et chaque appli ont leur volume, leur niveau et leur bouton muet. Couper une appli pour tes amis ne la coupe pas pour toi. La musique peut baisser toute seule quand tu parles.
+
+<table><tr><td width="50%"><img alt="Monter une appli dans le mixeur" src="assets/gallery/fr/BP-Mix-FR.gif"></td><td width="50%"><img alt="Régler le mixeur depuis le téléphone" src="assets/gallery/fr/BP-DuoMix-FR.gif"></td></tr></table>
 
 ### ✂️ Un éditeur à plusieurs pistes
 
@@ -166,17 +151,29 @@ Superpose jusqu'à 8 pistes, rogne un son en tirant son bord, coupe, déplace, a
 
 <p align="center"><img src="assets/screenshots/fr/together.png" alt="BetterPad et son éditeur, côte à côte" width="100%"></p>
 
+<p align="center"><img alt="Un montage à trois pistes" src="assets/gallery/fr/BP-Studio-FR.gif" width="70%"></p>
+
 ### 📱 Ton téléphone en télécommande, et en studio
 
 <p align="center"><img src="assets/screenshots/fr/pad.png" alt="Le pad et le studio sur téléphone" width="100%"></p>
 
 Scanne le QR code et le pad s'ouvre dans le navigateur du téléphone ou de la tablette. L'onglet Studio monte tes sons au doigt, avec plusieurs pistes.
 
+<table><tr><td width="50%"><img alt="Lancer un son depuis le téléphone" src="assets/gallery/fr/BP-Pad-FR.gif"></td><td width="50%"><img alt="Le téléphone et le PC ensemble" src="assets/gallery/fr/BP-DuoPlay-FR.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Placer et agrandir ses boutons" src="assets/gallery/fr/BP-Layout-FR.gif"></td><td width="50%"><img alt="Des profils de pad pour chaque soirée" src="assets/gallery/fr/BP-Profiles-FR.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Les favoris rejoignent une page toute seule" src="assets/gallery/fr/BP-AutoPage-FR.gif"></td><td width="50%"><img alt="Des micro-dossiers sur le pad" src="assets/gallery/fr/BP-Folders-FR.gif"></td></tr></table>
+
+<table><tr><td width="50%"><img alt="Écouter un passage sur le téléphone avant de le diffuser" src="assets/gallery/fr/BP-Pocket-FR.gif"></td><td width="50%"><img alt="Diffuser un extrait depuis le téléphone" src="assets/gallery/fr/BP-DuoStudio-FR.gif"></td></tr></table>
+
 ### 🎯 Des extraits, sans créer de fichiers
 
 <p align="center"><img src="assets/screenshots/fr/clips.png" alt="Les extraits d'un son, et leurs boutons au-dessus de la liste" width="100%"></p>
 
 Garde un passage comme extrait, avec sa boucle, son raccourci clavier et son bouton. Ton fichier d'origine ne change pas. Tes extraits se gèrent depuis l'appli, l'éditeur, le mode gaming et le pad.
+
+<p align="center"><img alt="Un extrait rejoué avec une touche" src="assets/gallery/fr/BP-Clips-FR.gif" width="70%"></p>
 
 ### 📁 Des dossiers reliés à ton PC
 
@@ -198,6 +195,10 @@ Relie un dossier BetterPad à un dossier de ton PC. Quand de nouveaux sons y arr
 | 🤖 **Automatisations** | « Quand un jeu se lance, baisse la musique » : sons, volumes, événements de Windows, conditions « si / sinon ». |
 | 🗣️ **Effets de voix** | Robot, écho, radio, voix grave ou aiguë, dans ton micro. |
 | 🕒 **En arrière-plan** | Fenêtre fermée, BetterPad reste près de l'horloge et tout continue. |
+
+<table><tr><td width="50%"><img alt="Sauver les 30 dernières secondes" src="assets/gallery/fr/BP-Replay-FR.gif"></td><td width="50%"><img alt="Couper son micro dans Discord pendant un son" src="assets/gallery/fr/BP-Mute-FR.gif"></td></tr></table>
+
+<sub>Animations de démonstration : l'interface réelle peut un peu différer.</sub>
 
 ## Comment ça marche
 
