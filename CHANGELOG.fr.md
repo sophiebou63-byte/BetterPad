@@ -13,26 +13,31 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.31.0 | MicroLive devient BetterPad |
 | Décembre 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
 | Décembre 2026 | 0.50.0 | Les extensions |
-| Décembre 2026 | 0.78.0 | Automatisations, effets de voix, kit d’extensions |
+| Décembre 2026 | 0.81.0 | Onglet Voix, enchaînements, automatisations, effets de voix, kit d’extensions |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
 
-## 0.78.0 · Mixeur Windows, effets de voix, automatisations et kit d’extensions
+## 0.81.0 · Onglet Voix, enchaînements, mixeur Windows, effets de voix, automatisations et kit d’extensions
 
-> Regroupe le travail fait depuis la 0.50.0. **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage, faders, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
+> Regroupe le travail fait depuis la 0.50.0 (remplace la 0.78.0). **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage et son panneau de réglages, faders, enchaînements, boutons d'effet, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests, dans un navigateur plutôt que sur un vrai téléphone. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
 
 **Mixage et voix**
+- **Onglet Voix** : le volume de ta voix avec son niveau en direct, un bouton pour la couper, les effets et leur dosage, tes réglages de voix enregistrés et la priorité à ta voix.
 - **« Micro / Windows » dans chaque mixeur** (appli, mode gaming, pad) : « Windows » règle le vrai volume de chaque appli chez toi, comme le mélangeur de volume de Windows.
 - **Effets sur ta voix** : robot, écho, radio, voix grave, voix aiguë, avec un dosage. Réglage dans Mixage › Effet sur ma voix. Ils demandent d'installer le nouveau moteur (Paramètres › Micro et sortie › Installer le moteur). Ta voix redevient normale dès que BetterPad s'arrête.
 - **Écoute « pour moi seulement »** : un son peut jouer seulement dans ton casque, ou sur la sortie de ton choix, sans passer dans le micro.
 
 **Pad (téléphone et tablette)**
 - **Table de mixage plein écran**, et des **boutons « fader »** à poser entre tes boutons, à la taille que tu veux.
+- **Nouveaux types de page** : « Table de mixage » (le mixeur avec son panneau de réglages : volume envoyé au micro, gain automatique, priorités, effet, démarrer/arrêter la diffusion) et « Ma voix et ses effets ».
+- **Boutons d'effet de voix** : un appui active l'effet, un deuxième le coupe.
+- **Boutons « Enchaînement », sans programmer** : un seul appui joue plusieurs sons, actions, effets et pauses à la suite. Les étapes se choisissent dans des listes.
 - **« Demander de confirmer »** sur un bouton : il faut le toucher deux fois. Pratique pour « Tout arrêter ».
 - Les extensions peuvent avoir **leurs pages et leurs boutons** sur le pad.
 
 **Mode gaming**
 - **Choisis les boutons de la barre** d'un clic droit, y compris ceux des extensions.
+- Un bouton de la barre ouvre les **effets sur ta voix**.
 - Barre redimensionnable (même en colonne), panneau qui s'élargit et s'allonge par ses bords, mixeur dans sa propre fenêtre qui se réduit entièrement, barre de lecture flottante.
 
 **Automatisations** (Paramètres › Automatisations)
@@ -44,10 +49,11 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 - À l'enregistrement, **choisis le dossier**. Un dossier relié à ton PC reçoit aussi le fichier.
 
 **En arrière-plan**
-- Fermer la fenêtre laisse **BetterPad près de l'horloge** : sons, raccourcis, pad et automatisations continuent. Clic droit sur l'icône › Quitter pour le fermer (réglable dans Paramètres › Démarrage).
+- Fermer la fenêtre laisse **BetterPad près de l'horloge** : sons, raccourcis, pad et automatisations continuent. Clic droit sur l'icône › Quitter pour le fermer, même quand la fenêtre est réduite (réglable dans Paramètres › Démarrage).
+- Les « Derniers instants » prennent **deux fois moins de mémoire** (10 minutes : 115 Mo au lieu de 230 Mo).
 
 **Extensions**
-- Bien plus de possibilités : pages, boutons qui montrent un état, pad, barre gaming, automatisations, mixeur, sons en direct, gestes sur le pad.
+- Bien plus de possibilités : pages, boutons qui montrent un état, pad, barre gaming, automatisations, mixeur, sons en direct, gestes sur le pad, et **tâches longues** affichées en bas à droite avec leur progression et un bouton pour les arrêter.
 - Les extensions non officielles tournent à part : si l'une plante, BetterPad continue. Une mise à jour d'extension qui ne démarre pas revient à la version d'avant.
 - **Le kit de création d'extensions est disponible.**
 - **API locale v2** : une clé par programme (lecture seule possible), événements en direct, mixeur, automatisations, et « importer un lien » avec l'extension Téléchargement.

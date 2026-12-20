@@ -7,13 +7,13 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <b>BetterPad 0.78.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
+  <b>BetterPad 0.81.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Télécharger pour Windows" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-0.78.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-0.78.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-0.81.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-0.81.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html?lang=fr"><img alt="VirusTotal : consulter le rapport antivirus du dernier installateur" src="https://img.shields.io/badge/VirusTotal-Voir%20le%20rapport-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
   <br><br><sub>Versions précédentes, toujours disponibles : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (sans extensions)</a></sub>
@@ -39,13 +39,15 @@
 
 <p align="center"><a href="EXTENSIONS.fr.md"><img src="assets/banner-extensions-fr.png" alt="Extensions : ajoute seulement ce qui te sert. Voir les extensions" width="100%"></a></p>
 
-## 🆕 Nouveau dans la 0.78.0
+## 🆕 Nouveau dans la 0.81.0
 
-⚠️ **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage, faders, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
+⚠️ **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage et son panneau de réglages, faders, enchaînements, boutons d'effet, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests, dans un navigateur plutôt que sur un vrai téléphone. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
 
 - 🎚️ **« Micro / Windows » dans chaque mixeur** : règle ce qui part dans le micro, ou le vrai volume de chaque appli chez toi.
 - 🗣️ **Effets sur ta voix** : robot, écho, radio, voix grave ou aiguë (nouveau moteur à installer).
-- 📱 **Le pad** : table de mixage plein écran, boutons « fader », confirmation par double toucher.
+- 🎙️ **Onglet Voix** : volume, niveau, effets, réglages enregistrés et priorité à ta voix, au même endroit.
+- ⚡ **Enchaînements sans programmer** sur le pad : plusieurs sons, actions, effets et pauses d'un seul appui.
+- 📱 **Le pad** : pages « Table de mixage » (avec ses réglages) et « Ma voix », boutons « fader » et d'effet, confirmation par double toucher.
 - 🤖 **Automatisations** : « quand… alors… », avec les événements de Windows et des conditions « si / sinon ».
 - 🕒 **En arrière-plan** : BetterPad reste près de l'horloge quand tu fermes la fenêtre.
 - 🎮 **Mode gaming** : choisis les boutons de la barre, et tout se redimensionne.
@@ -54,17 +56,22 @@
 <summary>Tout ce qui est nouveau depuis la 0.50.0</summary>
 
 **Mixage et voix**
+- **Onglet Voix** : le volume de ta voix avec son niveau en direct, un bouton pour la couper, les effets et leur dosage, tes réglages de voix enregistrés et la priorité à ta voix.
 - **« Micro / Windows » dans chaque mixeur** (appli, mode gaming, pad) : « Windows » règle le vrai volume de chaque appli chez toi, comme le mélangeur de volume de Windows.
 - **Effets sur ta voix** : robot, écho, radio, voix grave, voix aiguë, avec un dosage. Réglage dans Mixage › Effet sur ma voix. Ils demandent d'installer le nouveau moteur (Paramètres › Micro et sortie › Installer le moteur). Ta voix redevient normale dès que BetterPad s'arrête.
 - **Écoute « pour moi seulement »** : un son peut jouer seulement dans ton casque, ou sur la sortie de ton choix, sans passer dans le micro.
 
 **Pad (téléphone et tablette)**
 - **Table de mixage plein écran**, et des **boutons « fader »** à poser entre tes boutons, à la taille que tu veux.
+- **Nouveaux types de page** : « Table de mixage » (le mixeur avec son panneau de réglages : volume envoyé au micro, gain automatique, priorités, effet, démarrer/arrêter la diffusion) et « Ma voix et ses effets ».
+- **Boutons d'effet de voix** : un appui active l'effet, un deuxième le coupe.
+- **Boutons « Enchaînement », sans programmer** : un seul appui joue plusieurs sons, actions, effets et pauses à la suite. Les étapes se choisissent dans des listes.
 - **« Demander de confirmer »** sur un bouton : il faut le toucher deux fois. Pratique pour « Tout arrêter ».
 - Les extensions peuvent avoir **leurs pages et leurs boutons** sur le pad.
 
 **Mode gaming**
 - **Choisis les boutons de la barre** d'un clic droit, y compris ceux des extensions.
+- Un bouton de la barre ouvre les **effets sur ta voix**.
 - Barre redimensionnable (même en colonne), panneau qui s'élargit et s'allonge par ses bords, mixeur dans sa propre fenêtre qui se réduit entièrement, barre de lecture flottante.
 
 **Automatisations** (Paramètres › Automatisations)
@@ -76,10 +83,11 @@
 - À l'enregistrement, **choisis le dossier**. Un dossier relié à ton PC reçoit aussi le fichier.
 
 **En arrière-plan**
-- Fermer la fenêtre laisse **BetterPad près de l'horloge** : sons, raccourcis, pad et automatisations continuent. Clic droit sur l'icône › Quitter pour le fermer (réglable dans Paramètres › Démarrage).
+- Fermer la fenêtre laisse **BetterPad près de l'horloge** : sons, raccourcis, pad et automatisations continuent. Clic droit sur l'icône › Quitter pour le fermer, même quand la fenêtre est réduite (réglable dans Paramètres › Démarrage).
+- Les « Derniers instants » prennent **deux fois moins de mémoire** (10 minutes : 115 Mo au lieu de 230 Mo).
 
 **Extensions**
-- Bien plus de possibilités : pages, boutons qui montrent un état, pad, barre gaming, automatisations, mixeur, sons en direct, gestes sur le pad.
+- Bien plus de possibilités : pages, boutons qui montrent un état, pad, barre gaming, automatisations, mixeur, sons en direct, gestes sur le pad, et **tâches longues** affichées en bas à droite avec leur progression et un bouton pour les arrêter.
 - Les extensions non officielles tournent à part : si l'une plante, BetterPad continue. Une mise à jour d'extension qui ne démarre pas revient à la version d'avant.
 - **Le kit de création d'extensions est disponible.**
 - **API locale v2** : une clé par programme (lecture seule possible), événements en direct, mixeur, automatisations, et « importer un lien » avec l'extension Téléchargement.
@@ -94,7 +102,7 @@
 
 L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad, depuis l'appli ou par clic droit dans Chrome, Brave ou Edge. Glisse le fichier dans BetterPad pour l'installer. Importe seulement ce que tu as le droit d'utiliser.
 
-👉 **[Télécharger l'extension Téléchargement 1.0.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad)** (130 Mo) · **[Les autres extensions et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
+👉 **[Télécharger l'extension Téléchargement 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 Mo) · **[Les autres extensions et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
 
 ## 🚧 En construction et en test
 

@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner-extensions-en.png" alt="Extensions: add only what you need" width="100%"></p>
 
-An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm. They work with BetterPad **0.78.0**.
+An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm. They work with BetterPad **0.78.0 or later** (Download 1.0.4: **0.81.0**).
 
 > ⚠️ **Not everything has been fully tested.** All these extensions pass the kit's lab (a fake BetterPad that presses every button). Those that talk to other software (OBS, Streamer.bot, Twitch, music players) haven't all been tried with the real software yet, and their pad buttons were mostly skimmed. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
@@ -18,10 +18,11 @@ An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it in
 
 ## 🌐 The official extension
 
-### Download 1.0.3 · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.78.0/BetterPad-extension-telechargement-1.0.3.betterpad) (130 MB)
+### Download 1.0.4 · [download](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad) (130 MB)
 Imports a video's audio (YouTube, X, TikTok, Twitch, SoundCloud…) **as an MP3, straight into a BetterPad folder**.
 - **In BetterPad:** the “Download a sound” card on the home page. Paste the link, pick the folder, and the sound arrives, ready to edit.
 - **In your browser:** click “Add to the browser” once and follow the steps shown (Chrome, Brave or Edge). Then: **right-click a video › Import into BetterPad**.
+- Each download shows up at the bottom right of BetterPad with its progress, and can be stopped.
 - Another program can also send it a link, through BetterPad's local API.
 - If the chosen folder is linked to your PC, the MP3 goes there. Otherwise it goes to `Downloads\BetterPad`.
 - Third-party tools included: yt-dlp, Deno and FFmpeg (LGPL), with their licenses.
@@ -65,7 +66,7 @@ Examples that show what an extension can do. Mostly useful if you want to make y
 
 ## Build your own extensions
 
-👉 **[Download the creator kit 4.11](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.11.zip)** (220 KB)
+👉 **[Download the creator kit 4.12](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.12.zip)** (220 KB)
 
 Extensions are made in **C# (.NET 10, Windows)**, with no access to BetterPad's code. The kit contains:
 - `outil\BetterPad.Extensions.dll`: what your extension uses to talk to BetterPad.

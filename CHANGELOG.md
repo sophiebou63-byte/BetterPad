@@ -13,26 +13,31 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.31.0 | MicroLive becomes BetterPad |
 | December 2026 | 0.43.0 | Gaming mode, mixer and multitrack editor |
 | December 2026 | 0.50.0 | Extensions |
-| December 2026 | 0.78.0 | Automations, voice effects, extension kit |
+| December 2026 | 0.81.0 | Voice tab, sequences, automations, voice effects, extension kit |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
 
-## 0.78.0 · Windows mixer, voice effects, automations and extension kit
+## 0.81.0 · Voice tab, sequences, Windows mixer, voice effects, automations and extension kit
 
-> Brings together the work done since 0.50.0. **Not everything has been fully tested.** The new pad features (mixing desk, faders, confirmations, gestures, extension pages) were mostly skimmed during testing. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) and [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) are still available.
+> Brings together the work done since 0.50.0 (replaces 0.78.0). **Not everything has been fully tested.** The new pad features (mixing desk and its settings panel, faders, sequences, effect buttons, confirmations, gestures, extension pages) were mostly skimmed during testing, in a browser rather than on a real phone. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) and [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) are still available.
 
 **Mixing and voice**
+- **Voice tab**: your voice volume with its live level, a mute button, the effects and their amount, your saved voice settings and voice priority.
 - **“Mic / Windows” in every mixer** (app, gaming mode, pad): “Windows” sets each app's real volume on your PC, like the Windows volume mixer.
 - **Effects on your voice**: robot, echo, radio, deep voice, high voice, with an amount. Set it in Mix › Effect on my voice. They need the new engine (Settings › Mic and output › Install the engine). Your voice goes back to normal as soon as BetterPad stops.
 - **“Just for me” listening**: a sound can play only in your headset, or on the output you choose, without going into the mic.
 
 **Pad (phone and tablet)**
 - **Full-screen mixing desk**, and **“fader” buttons** to place between your buttons, at the size you want.
+- **New page types**: “Mixing desk” (the mixer with its settings panel: volume sent to the mic, auto gain, priorities, effect, start/stop streaming) and “My voice and its effects”.
+- **Voice effect buttons**: one tap turns the effect on, a second turns it off.
+- **“Sequence” buttons, no coding**: one tap plays several sounds, actions, effects and pauses in a row. Steps are picked from lists.
 - **“Ask to confirm”** on a button: you have to tap it twice. Handy for “Stop everything”.
 - Extensions can have **their own pages and buttons** on the pad.
 
 **Gaming mode**
 - **Choose the bar's buttons** with a right-click, extension buttons included.
+- A bar button opens the **effects on your voice**.
 - Resizable bar (even as a column), panel that grows wider and taller from its edges, mixer in its own window that scales as a whole, floating playback bar.
 
 **Automations** (Settings › Automations)
@@ -44,10 +49,11 @@ The app's whole history, from the latest to the very first version. Many of thes
 - When saving, **choose the folder**. A folder linked to your PC also gets the file.
 
 **In the background**
-- Closing the window keeps **BetterPad next to the clock**: sounds, shortcuts, the pad and automations keep going. Right-click the icon › Quit to close it (Settings › Startup).
+- Closing the window keeps **BetterPad next to the clock**: sounds, shortcuts, the pad and automations keep going. Right-click the icon › Quit to close it, even when the window is minimized (Settings › Startup).
+- “Last moments” use **half the memory** (10 minutes: 115 MB instead of 230 MB).
 
 **Extensions**
-- Much more is possible: pages, buttons that show a state, pad, gaming bar, automations, mixer, live sound, gestures on the pad.
+- Much more is possible: pages, buttons that show a state, pad, gaming bar, automations, mixer, live sound, gestures on the pad, and **long tasks** shown at the bottom right with their progress and a button to stop them.
 - Non-official extensions run on their own: if one crashes, BetterPad keeps going. An extension update that doesn't start goes back to the previous version.
 - **The extension creator kit is available.**
 - **Local API v2**: one key per program (read-only possible), live events, mixer, automations, and “import a link” with the Download extension.
