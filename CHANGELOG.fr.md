@@ -15,8 +15,39 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.50.0 | Les extensions |
 | Décembre 2026 | 0.81.0 | Onglet Voix, enchaînements, automatisations, effets de voix, kit d’extensions |
 | Décembre 2026 | 0.89.0 | Pad sur plusieurs appareils, gestes, fiabilité |
+| Décembre 2026 | 0.93.0 | Pad plus léger, suppression complète, fichiers protégés |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.93.0 · Pad plus léger, suppression complète et fichiers protégés
+
+> Regroupe le travail fait depuis la 0.89.0. Le pad a été testé dans un navigateur, pas sur un vrai téléphone.
+
+**Pad (téléphone et tablette)**
+- **Beaucoup plus léger.** Dès qu'un son jouait, la page redessinait tous les boutons 60 fois par seconde. Dans un navigateur ralenti pour imiter un téléphone, elle occupait 97 % du processeur, contre moins de 4 % maintenant. L'aspect ne change pas.
+- Jouer un son ne refait plus toute la page, changer une image ne fait plus retélécharger toutes les autres, et un téléphone en veille ne ralentit plus les autres.
+- **Bouton d'extension maintenu à plusieurs doigts**, ou sur deux appareils : l'effet dure jusqu'au dernier doigt levé.
+
+**Fichiers et suppression**
+- **« Tout supprimer »** est proposé partout : fenêtre du PC, éditeur, barre gaming et pad. La copie de BetterPad, ses anciennes versions et ton fichier d'origine partent ensemble à la corbeille de Windows. Si ton fichier d'origine doit partir, BetterPad demande d'abord et montre son emplacement.
+- **Clic droit sur un dossier** : « Supprimer le dossier et ses sons… ».
+- **Fichiers que plus aucun son n'utilise** (Paramètres › Fichiers des sons) : tu vois les copies oubliées et tu peux les mettre à la corbeille. Rien ne part sans ton accord.
+- **PC éteint en plein milieu** d'une suppression ou d'un enregistrement : BetterPad récupère le fichier au démarrage suivant.
+- **Sons longs** : la place prise sur le disque est affichée, avec une limite au choix (2 à 50 Go) et un bouton « Vider maintenant ». Supprimer un son long libère aussi sa copie préparée.
+- **Fichier verrouillé par un autre logiciel** pendant un rangement : BetterPad réessaie tout seul. Si un enregistrement est refusé (disque plein), tout revient comme avant.
+- Supprimer plusieurs sons : le compte rendu sépare ce qui est retiré, mis à la corbeille, gardé ou en échec.
+
+**Mode gaming**
+- **Source des derniers instants**, directement depuis la barre : PC et micro, PC seul, ou les applications de ton choix.
+- **Ordre des boutons de la barre** : clic droit sur la barre, puis les flèches.
+- Bouton **Protection de la voix** dans la barre.
+- Chaque ouverture du mode gaming laissait une fenêtre entière en mémoire. Corrigé.
+
+**Appli**
+- **Plantage corrigé** en lisant ou reprenant un extrait qui avait un point d'écoute.
+- Le lecteur d'extraits et le lecteur intégré partagent maintenant la même pause et la même position.
+- **Accueil** : glisse un bouton sur un autre pour changer l'ordre.
+- **Éditeur** : la corbeille ouvre de nouveau son menu sur le bureau, et tous les boutons restent visibles dans une petite fenêtre.
 
 ## 0.89.0 · Pad sur plusieurs appareils, gestes et fiabilité
 

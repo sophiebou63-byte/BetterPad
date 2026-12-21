@@ -20,7 +20,7 @@ Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : 
 
 Trois extensions officielles : **Téléchargement**, **Lecteur de musique** et **Effets Studio**.
 
-### Téléchargement 1.0.5 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-extension-telechargement-1.0.5.betterpad) (130 Mo)
+### Téléchargement 1.0.5 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-extension-telechargement-1.0.5.betterpad) (130 Mo)
 Importe l'audio d'une vidéo (YouTube, X, TikTok, Twitch, SoundCloud…) **en MP3, directement dans un dossier de BetterPad**.
 - **Dans BetterPad :** carte « Télécharger un son » sur l'accueil. Colle le lien, choisis le dossier, et le son arrive, prêt à être édité.
 - **Dans ton navigateur :** clique une fois sur « Ajouter au navigateur » et suis les étapes affichées (Chrome, Brave ou Edge). Ensuite : **clic droit sur une vidéo › Importer dans BetterPad**.

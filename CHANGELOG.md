@@ -15,8 +15,39 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.50.0 | Extensions |
 | December 2026 | 0.81.0 | Voice tab, sequences, automations, voice effects, extension kit |
 | December 2026 | 0.89.0 | Pad on several devices, gestures, reliability |
+| December 2026 | 0.93.0 | Lighter pad, full deletion, protected files |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.93.0 · Lighter pad, full deletion and protected files
+
+> Brings together the work done since 0.89.0. The pad was tested in a browser, not on a real phone.
+
+**Pad (phone and tablet)**
+- **Much lighter.** As soon as a sound played, the page redrew every button 60 times a second. In a browser slowed down to act like a phone, it used 97% of the processor; now it's under 4%. It looks the same.
+- Playing a sound no longer rebuilds the page, changing one picture no longer downloads all the others again, and a sleeping phone no longer slows the others down.
+- **Extension button held with several fingers**, or on two devices: the effect lasts until the last finger is lifted.
+
+**Files and deletion**
+- **“Delete everything”** is offered everywhere: PC window, editor, gaming bar and pad. BetterPad's copy, its older versions and your original file go to the Windows Recycle Bin together. If your original file has to go, BetterPad asks first and shows where it is.
+- **Right-click a folder**: “Delete the folder and its sounds…”.
+- **Files no sound uses any more** (Settings › Sound files): see the copies left behind and move them to the Recycle Bin. Nothing goes without your agreement.
+- **PC switched off in the middle** of a deletion or a recording: BetterPad recovers the file at the next start.
+- **Long sounds**: the disk space they take is shown, with a limit you choose (2 to 50 GB) and a “Clear now” button. Deleting a long sound also frees its prepared copy.
+- **File locked by another program** while it's being moved: BetterPad tries again on its own. If a save is refused (disk full), everything goes back to how it was.
+- Deleting several sounds: the report separates what was removed, moved to the bin, kept or failed.
+
+**Gaming mode**
+- **Source of the last moments**, straight from the bar: PC and mic, PC only, or the apps you choose.
+- **Order of the bar's buttons**: right-click the bar, then use the arrows.
+- **Voice protection** button in the bar.
+- Each time gaming mode opened, a whole window stayed in memory. Fixed.
+
+**App**
+- **Crash fixed** when playing or resuming a clip with a listening point.
+- The clip player and the built-in player now share the same pause and position.
+- **Home**: drag a button onto another to change the order.
+- **Editor**: the bin button opens its menu again on the desktop, and every button stays visible in a small window.
 
 ## 0.89.0 · Pad on several devices, gestures and reliability
 

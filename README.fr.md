@@ -7,16 +7,16 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <b>BetterPad 0.89.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
+  <b>BetterPad 0.93.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Télécharger pour Windows" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-0.89.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-0.89.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html?lang=fr"><img alt="VirusTotal : consulter le rapport antivirus du dernier installateur" src="https://img.shields.io/badge/VirusTotal-Voir%20le%20rapport-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
-  <br><br><sub>Versions précédentes, toujours disponibles : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0">0.81.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (sans extensions)</a></sub>
+  <br><br><sub>Versions précédentes, toujours disponibles : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.89.0">0.89.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0">0.81.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (sans extensions)</a></sub>
 </p>
 
 <p align="center">
@@ -39,9 +39,18 @@
 
 <p align="center"><a href="EXTENSIONS.fr.md"><img src="assets/banner-extensions-fr.png" alt="Extensions : ajoute seulement ce qui te sert. Voir les extensions" width="100%"></a></p>
 
-## 🆕 Nouveau dans la 0.89.0
+## 🆕 Nouveau dans la 0.93.0
 
-⚠️ **Tout n'a pas été essayé sur de vrais appareils.** Le pad a été testé dans un navigateur simulé, pas sur un vrai téléphone, et les effets de voix n'ont pas encore été essayés avec un vrai micro en appel. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : la version [0.81.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0) reste disponible.
+⚠️ **Tout n'a pas été essayé sur de vrais appareils.** Le pad a été testé dans un navigateur simulé, pas sur un vrai téléphone, et les effets de voix n'ont pas encore été essayés avec un vrai micro en appel. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : la version [0.89.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.89.0) reste disponible.
+
+- 📱 **Pad beaucoup plus léger** : dans un navigateur ralenti pour imiter un téléphone, la page passe de 97 % à moins de 4 % du processeur quand des sons jouent.
+- 🗑️ **« Tout supprimer »** partout, même le fichier d'origine, toujours par la corbeille de Windows. Et « Supprimer le dossier et ses sons… ».
+- 🧹 **Fichiers que plus aucun son n'utilise** : tu les vois enfin, et tu décides.
+- 🛟 **PC éteint brutalement** : une suppression ou un enregistrement coupé est récupéré au démarrage suivant.
+- 🎮 **Barre gaming** : source des derniers instants, ordre des boutons et protection de la voix, sans revenir au bureau.
+- 🔧 **Corrections** : un plantage en lisant un extrait, la pause commune aux deux lecteurs, et une fuite de mémoire du mode gaming.
+
+**Déjà nouveau dans la 0.89.0 :**
 
 - 📱 **Pad sur plusieurs appareils** : les changements sur des boutons différents sont réunis, et tu es prévenu si deux appareils modifient ou déplacent le même bouton.
 - 📶 **Hors connexion** : une modification est gardée sur le téléphone et part à la reconnexion.
@@ -51,7 +60,8 @@
 - ✂️ **Éditeur** : « Remplacer le son sans garder de sauvegarde », et un historique d'annulation limité à 768 Mo.
 - 🧩 **Extensions** : les extensions isolées sont plus fiables, les mises à jour gardent tes choix, et le kit de création 4.13.3 propose un modèle par usage.
 
-**Déjà nouveau dans la 0.81.0 :**
+<details>
+<summary>Nouveau dans la 0.81.0</summary>
 
 - 🎚️ **« Micro / Windows » dans chaque mixeur** : règle ce qui part dans le micro, ou le vrai volume de chaque appli chez toi.
 - 🗣️ **Effets sur ta voix** : robot, écho, radio, voix grave ou aiguë (nouveau moteur à installer).
@@ -61,6 +71,8 @@
 - 🤖 **Automatisations** : « quand… alors… », avec les événements de Windows et des conditions « si / sinon ».
 - 🕒 **En arrière-plan** : BetterPad reste près de l'horloge quand tu fermes la fenêtre.
 - 🎮 **Mode gaming** : choisis les boutons de la barre, et tout se redimensionne.
+
+</details>
 
 <details>
 <summary>Tout ce qui est nouveau depuis la 0.50.0</summary>
@@ -114,7 +126,7 @@ L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier
 
 **Lecteur de musique** commande Spotify, Deezer, YouTube Music… depuis BetterPad, et **Effets Studio** ajoute huit effets à l'éditeur (Radio, Téléphone, Robot…). Toutes les autres extensions sont des vitrines de ce qu'une extension peut faire.
 
-👉 **[Télécharger l'extension Téléchargement 1.0.5](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-extension-telechargement-1.0.5.betterpad)** (130 Mo) · **[Lecteur de musique, Effets Studio, les vitrines et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
+👉 **[Télécharger l'extension Téléchargement 1.0.5](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-extension-telechargement-1.0.5.betterpad)** (130 Mo) · **[Lecteur de musique, Effets Studio, les vitrines et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
 
 ## 🚧 En construction et en test
 
@@ -232,8 +244,8 @@ Tout est dans la **[dernière version](https://github.com/sophiebou63-byte/Bette
 
 | Fichier | Pour qui |
 | --- | --- |
-| `BetterPad-x.y.z-Setup.exe` | **Conseillé.** S'installe pour ton compte et se désinstalle depuis Windows. |
-| `BetterPad-x.y.z-portable.zip` | Sans installation : dézippe où tu veux et lance `BetterPad.exe`. |
+| **[BetterPad-0.93.0-Setup.exe](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-Setup.exe)** | **Conseillé.** S'installe pour ton compte et se désinstalle depuis Windows. |
+| **[BetterPad-0.93.0-portable.zip](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-portable.zip)** | Sans installation : dézippe où tu veux et lance `BetterPad.exe`. |
 
 > **Pourquoi Windows affiche un avertissement ?** BetterPad n'a pas encore de certificat de signature, qui est payant. Windows ne connaît donc pas son éditeur. Télécharge-le seulement depuis cette page, et compare si tu veux l'empreinte SHA-256 du fichier avec celle indiquée dans la version. En cas de doute, ne l'ouvre pas et [pose-moi la question](https://github.com/sophiebou63-byte/BetterPad/discussions).
 
