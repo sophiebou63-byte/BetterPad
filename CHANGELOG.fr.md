@@ -14,8 +14,40 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.43.0 | Mode gaming, mixeur et éditeur à plusieurs pistes |
 | Décembre 2026 | 0.50.0 | Les extensions |
 | Décembre 2026 | 0.81.0 | Onglet Voix, enchaînements, automatisations, effets de voix, kit d’extensions |
+| Décembre 2026 | 0.89.0 | Pad sur plusieurs appareils, gestes, fiabilité |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.89.0 · Pad sur plusieurs appareils, gestes et fiabilité
+
+> Regroupe le travail fait depuis la 0.81.0. Le pad a été testé dans un navigateur simulé, pas sur un vrai téléphone.
+
+**Pad (téléphone et tablette)**
+- **Plusieurs appareils sur le même pad** : les changements sur des boutons différents sont réunis. Si deux appareils modifient le même bouton, ou le déplacent à deux endroits, le pad te prévient.
+- **Hors connexion** : une modification est gardée sur le téléphone tout de suite et part à la reconnexion. Si le téléphone ne peut pas la garder, le pad le dit.
+- **Gestes dans les micro-dossiers** : les boutons d'extension y comprennent aussi le double appui, l'appui long, le glisser, la répétition et le maintien.
+- **« Demander de confirmer »** couvre maintenant tous les gestes et le menu « Déclencher » : rien ne part avant ton accord, et l'accord ne vaut que pour la commande que tu as vue.
+- **« Tout arrêter »** arrête aussi les enchaînements (même pendant une pause) et les appuis encore en attente. Réappuyer sur un enchaînement en cours l'arrête.
+- **Enchaînements** : les actions d'extensions sont de retour dans la liste, chaque étape attend que son son soit lancé, et une étape dont la cible a disparu est signalée.
+- **Boutons maintenus** : deux doigts font deux appuis, et une action maintenue est toujours relâchée, même si le dossier se ferme ou si tu quittes la page.
+- Bouger un volume ne fait plus renvoyer toute ta bibliothèque par le PC.
+
+**Appli**
+- **Menu de gauche** : un clic droit choisit ce qu'il affiche. « Éditeur » en est parti, il est déjà en haut. Les dossiers restent toujours affichés.
+- **Éditeur** : un nouveau choix à l'enregistrement, **« Remplacer le son sans garder de sauvegarde »** (l'ancienne version part à la corbeille de Windows). Un effet sur le mélange ne finit plus sur une piste muette. L'historique d'annulation est limité à 768 Mo, et le bouton Annuler indique ce qu'il occupe.
+- **Import** : un fichier que Windows ne sait pas lire est refusé au lieu d'être ajouté sans rien dire. L'import des réglages se fait en entier ou pas du tout, et comprend maintenant ton effet de voix et tes préréglages de voix.
+- **Derniers instants** : la mémoire prise s'affiche pour la durée choisie (environ 110 Mo pour 10 minutes).
+
+**Extensions**
+- **Extensions isolées** : importer un son et ouvrir l'éditeur marchent, les appuis et relâchements arrivent dans l'ordre, les sources audio et tâches terminées sont libérées, et un démarrage raté ne laisse rien tourner.
+- **Les mises à jour gardent tes choix** : une extension éteinte reste éteinte, « Isolée » est gardé, et l'ancienne version revient si la nouvelle ne démarre pas, même plus tard.
+- **Nouveau pour les créateurs** (API 4.13) : favoris, proposition de thème, boutons dans la barre du haut, le mixeur, l'onglet Voix et sur les cartes des sons, et `"apiMinor"` dans `extension.json`.
+- **Minuteur 1.4.2** : la durée affichée est celle qui est lancée, sur le PC comme sur le pad, et 0 min 0 s ne sonne plus. **Son au hasard 1.1.0** : un favori au hasard.
+- **Kit de création 4.13.3** : `new` propose un modèle par usage (bouton, page, page web, effet, service), `check` suit les mêmes règles que BetterPad, et `pack` n'abîme plus l'ancien paquet.
+
+**Corrections**
+- En mode « fichiers d'origine », un nouveau son créé dans l'éditeur garde son fichier. Avant, la ligne pouvait se retrouver sans son.
+- Deux sons qui partagent le même fichier ne changent plus ensemble quand tu en modifies un.
 
 ## 0.81.0 · Onglet Voix, enchaînements, mixeur Windows, effets de voix, automatisations et kit d’extensions
 

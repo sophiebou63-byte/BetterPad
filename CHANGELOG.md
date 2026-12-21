@@ -14,8 +14,40 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.43.0 | Gaming mode, mixer and multitrack editor |
 | December 2026 | 0.50.0 | Extensions |
 | December 2026 | 0.81.0 | Voice tab, sequences, automations, voice effects, extension kit |
+| December 2026 | 0.89.0 | Pad on several devices, gestures, reliability |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.89.0 · Pad on several devices, gestures and reliability
+
+> Brings together the work done since 0.81.0. The pad was tested in a simulated browser, not on a real phone.
+
+**Pad (phone and tablet)**
+- **Several devices on the same pad**: changes to different buttons are combined. If two devices change the same button, or move it to two places, the pad tells you.
+- **Offline**: a change is kept on the phone right away and sent when it reconnects. If the phone can't keep it, the pad says so.
+- **Gestures in mini-folders**: extension buttons understand double tap, long press, swipe, repeat and hold there too.
+- **“Ask to confirm”** now covers every gesture and the “Trigger” menu: nothing is sent before you agree, and the agreement only counts for the command you saw.
+- **“Stop everything”** also stops sequences (even during a pause) and taps still waiting. Pressing a running sequence again stops it.
+- **Sequences**: extension actions are back in the list, each step waits for its sound to start, and a step whose target is gone is reported.
+- **Held buttons**: two fingers make two presses, and a held action is always released, even if the folder closes or you leave the page.
+- Moving a volume no longer makes the PC resend your whole library.
+
+**App**
+- **Left menu**: right-click it to choose what it shows. “Editor” left it, since it's already at the top. Folders always stay visible.
+- **Editor**: a new save choice, **“Replace the sound without keeping a backup”** (the old version goes to the Windows Recycle Bin). An effect on the mix never lands on a muted track. The undo history is limited to 768 MB and the Undo button shows what it uses.
+- **Import**: a file Windows can't read is refused instead of being added silently. Importing settings is all-or-nothing, and now includes your voice effect and voice presets.
+- **Last moments**: the memory used is shown for the length you choose (about 110 MB for 10 minutes).
+
+**Extensions**
+- **Isolated extensions**: importing a sound and opening the editor work, presses and releases arrive in order, finished audio sources and tasks are freed, and a failed start leaves nothing running.
+- **Updates keep your choices**: a turned-off extension stays off, “Isolated” is kept, and the previous version comes back if the new one doesn't start, even later.
+- **New for creators** (API 4.13): favorites, theme proposals, buttons in the top bar, the mixer, the Voice tab and on sound cards, and `"apiMinor"` in `extension.json`.
+- **Timer 1.4.2**: the length shown is the one started, on the PC and the pad, and 0 min 0 s no longer rings. **Random sound 1.1.0**: a random favorite.
+- **Creator kit 4.13.3**: `new` offers a template per use (button, page, web page, effect, service), `check` follows the same rules as BetterPad, and `pack` never damages the previous package.
+
+**Fixes**
+- In “original files” mode, a new sound made in the editor keeps its file. Before, the entry could end up with no sound.
+- Two sounds sharing the same file no longer change together when you edit one of them.
 
 ## 0.81.0 · Voice tab, sequences, Windows mixer, voice effects, automations and extension kit
 

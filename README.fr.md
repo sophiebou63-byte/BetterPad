@@ -7,16 +7,16 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <b>BetterPad 0.81.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
+  <b>BetterPad 0.89.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.fr.md">Découvrir les extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Télécharger pour Windows" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-0.81.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-0.81.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-0.89.0-Setup.exe"><img alt="Téléchargement direct : installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-0.89.0-portable.zip"><img alt="Téléchargement direct : version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB"></a>
   <br><sub>Ces deux boutons lancent le téléchargement tout de suite.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html?lang=fr"><img alt="VirusTotal : consulter le rapport antivirus du dernier installateur" src="https://img.shields.io/badge/VirusTotal-Voir%20le%20rapport-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
-  <br><br><sub>Versions précédentes, toujours disponibles : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (sans extensions)</a></sub>
+  <br><br><sub>Versions précédentes, toujours disponibles : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0">0.81.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (sans extensions)</a></sub>
 </p>
 
 <p align="center">
@@ -39,9 +39,19 @@
 
 <p align="center"><a href="EXTENSIONS.fr.md"><img src="assets/banner-extensions-fr.png" alt="Extensions : ajoute seulement ce qui te sert. Voir les extensions" width="100%"></a></p>
 
-## 🆕 Nouveau dans la 0.81.0
+## 🆕 Nouveau dans la 0.89.0
 
-⚠️ **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage et son panneau de réglages, faders, enchaînements, boutons d'effet, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests, dans un navigateur plutôt que sur un vrai téléphone. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
+⚠️ **Tout n'a pas été essayé sur de vrais appareils.** Le pad a été testé dans un navigateur simulé, pas sur un vrai téléphone, et les effets de voix n'ont pas encore été essayés avec un vrai micro en appel. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : la version [0.81.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0) reste disponible.
+
+- 📱 **Pad sur plusieurs appareils** : les changements sur des boutons différents sont réunis, et tu es prévenu si deux appareils modifient ou déplacent le même bouton.
+- 📶 **Hors connexion** : une modification est gardée sur le téléphone et part à la reconnexion.
+- ✋ **Gestes et confirmation** : les gestes marchent aussi dans les micro-dossiers, et avec « Demander de confirmer » rien ne part avant ton accord, quel que soit le geste.
+- ⏹️ **« Tout arrêter »** arrête aussi les enchaînements et les appuis encore en attente.
+- 🧭 **Menu de gauche** : un clic droit choisit ce qu'il affiche. Les dossiers restent toujours affichés.
+- ✂️ **Éditeur** : « Remplacer le son sans garder de sauvegarde », et un historique d'annulation limité à 768 Mo.
+- 🧩 **Extensions** : les extensions isolées sont plus fiables, les mises à jour gardent tes choix, et le kit de création 4.13.3 propose un modèle par usage.
+
+**Déjà nouveau dans la 0.81.0 :**
 
 - 🎚️ **« Micro / Windows » dans chaque mixeur** : règle ce qui part dans le micro, ou le vrai volume de chaque appli chez toi.
 - 🗣️ **Effets sur ta voix** : robot, écho, radio, voix grave ou aiguë (nouveau moteur à installer).
@@ -104,7 +114,7 @@ L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier
 
 **Lecteur de musique** commande Spotify, Deezer, YouTube Music… depuis BetterPad, et **Effets Studio** ajoute huit effets à l'éditeur (Radio, Téléphone, Robot…). Toutes les autres extensions sont des vitrines de ce qu'une extension peut faire.
 
-👉 **[Télécharger l'extension Téléchargement 1.0.4](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.81.0/BetterPad-extension-telechargement-1.0.4.betterpad)** (130 Mo) · **[Lecteur de musique, Effets Studio, les vitrines et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
+👉 **[Télécharger l'extension Téléchargement 1.0.5](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.89.0/BetterPad-extension-telechargement-1.0.5.betterpad)** (130 Mo) · **[Lecteur de musique, Effets Studio, les vitrines et le kit de création](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [mode d'emploi](EXTENSIONS.fr.md)
 
 ## 🚧 En construction et en test
 
