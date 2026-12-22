@@ -133,6 +133,15 @@
 
 ## 🌐 Official extensions
 
+Click a name to download it.
+
+| Extension (click to download) | What it does | Size |
+| --- | --- | --- |
+| 🌐 **[Browser 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** | The web above your game, without ads or trackers. Needs BetterPad 0.94.0. | 9.3 MB |
+| ⬇️ **[Download 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder. | 130 MB |
+| 🎵 **[Music player 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Play/pause, next, previous for Spotify, Deezer, YouTube Music… with no account. | 7 KB |
+| ✨ **[Studio effects 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Eight editor effects: Radio, Phone, Robot, Megaphone, Echo… | 9 KB |
+
 <p align="center"><img alt="The Browser, its shield and the Download window, in gaming mode colors" src="assets/screenshots/en/browser.png" width="100%"></p>
 
 ### 🌐 + ⬇️ Browser and Download: the duo

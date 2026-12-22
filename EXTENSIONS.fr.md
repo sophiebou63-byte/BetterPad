@@ -18,7 +18,14 @@ Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : 
 
 ## 🌐 Les extensions officielles
 
-Quatre extensions officielles : **Navigateur**, **Téléchargement**, **Lecteur de musique** et **Effets Studio**.
+Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
+
+| Extension (clique pour télécharger) | Ce qu'elle fait | Taille |
+| --- | --- | --- |
+| 🌐 **[Navigateur 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Demande BetterPad 0.94.0. | 9,3 Mo |
+| ⬇️ **[Téléchargement 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad. | 130 Mo |
+| 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music… sans compte. | 7 Ko |
+| ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho… | 9 Ko |
 
 <p align="center"><img alt="Le Navigateur, son bouclier et la fenêtre de Téléchargement, aux couleurs du mode gaming" src="assets/screenshots/fr/browser.png" width="100%"></p>
 
@@ -75,6 +82,8 @@ Importe l'audio d'une vidéo (YouTube, X, TikTok, Twitch, SoundCloud…) **en MP
 - Si le dossier choisi est relié à ton PC, le MP3 va dans ce dossier. Sinon, il va dans `Téléchargements\BetterPad`.
 - Outils tiers inclus : yt-dlp, Deno et FFmpeg (LGPL), avec leurs licences.
 - ⚠️ Importe seulement ce que tu as le droit d'utiliser, et respecte les conditions des sites.
+
+### Lecteur de musique et Effets Studio
 
 | Extension | Ce qu'elle fait |
 | --- | --- |
