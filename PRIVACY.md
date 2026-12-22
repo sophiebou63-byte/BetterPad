@@ -16,6 +16,8 @@
 
 BetterPad doesn't contact the Internet by itself. The "Updates" button only opens the GitHub page in your browser. GitHub and PayPal have their own policies when you visit their pages.
 
+The **Browser** extension, if you install it, opens the sites you ask for. Its windows keep their cookies on your PC, and Microsoft SmartScreen may receive the address of the sites you open to spot dangerous ones. The **Download** extension only contacts the site of the link you give it.
+
 ## Recording other people
 
 Recordings and instant replay can contain the voices of people you talk to. Tell them, and ask before sharing.

@@ -16,8 +16,28 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.81.0 | Voice tab, sequences, automations, voice effects, extension kit |
 | December 2026 | 0.89.0 | Pad on several devices, gestures, reliability |
 | December 2026 | 0.93.0 | Lighter pad, full deletion, protected files |
+| December 2026 | 0.94.0 | Ad-blocking browser, import in game, shortcuts to replace |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.94.0 · Ad-blocking browser, import in game and shortcuts to replace
+
+> The Browser and the import were tested with real videos, but not in a real game.
+
+**Shortcuts**
+- **Shortcut already used: BetterPad says by what, and offers to replace it.** “Ctrl+F7 is already used by: the sound “Airhorn””: “Replace” takes it from the old one and gives it to the new one.
+- Works for sounds, clips, recording, “Stop everything”, gaming mode, streaming, the last moments, extensions, and from the pad.
+- Shortcut held by another program on the PC: BetterPad tells you, and you can keep it anyway.
+- Extension shortcuts weren't checked: two actions could share the same key. Fixed.
+- A refused “Stop everything” or “gaming mode” shortcut stayed in place and then stopped every other setting from being saved. Fixed.
+
+**Linked folders**
+- A folder linked to a missing network share could freeze BetterPad for several seconds. It's now checked on the side, without holding up the window.
+
+**Extensions**
+- An extension can follow BetterPad's colors, desktop and gaming mode, and change live.
+- An official extension can ask to run in a separate program. The Browser does.
+- **New official extension: Browser 2.2.0.** **Download 1.1.0** works in gaming mode and hand in hand with the Browser.
 
 ## 0.93.0 · Lighter pad, full deletion and protected files
 

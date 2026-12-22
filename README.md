@@ -7,16 +7,16 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
-  <b>BetterPad 0.93.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.md">Explore extensions</a><br>
+  <b>BetterPad 0.94.0</b> · <a href="https://github.com/sophiebou63-byte/BetterPad/blob/main/EXTENSIONS.md">Explore extensions</a><br>
   <a href="https://github.com/sophiebou63-byte/BetterPad/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-00C795?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-Setup.exe"><img alt="Direct download: installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-1F6FEB"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-portable.zip"><img alt="Direct download: portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB"></a>
   <br><sub>These two buttons start the download right away.</sub>
   <br><br><a href="https://sophiebou63-byte.github.io/BetterPad/verify.html"><img alt="VirusTotal: view the latest installer antivirus report" src="https://img.shields.io/badge/VirusTotal-View%20scan%20report-177D87?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=15283C"></a>
-  <br><br><sub>Previous versions, still available: <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.89.0">0.89.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0">0.81.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (without extensions)</a></sub>
+  <br><br><sub>Previous versions, still available: <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.93.0">0.93.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.89.0">0.89.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.81.0">0.81.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0">0.50.0</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0">0.46.0 (without extensions)</a></sub>
 </p>
 
 <p align="center">
@@ -39,9 +39,17 @@
 
 <p align="center"><a href="EXTENSIONS.md"><img src="assets/banner-extensions-en.png" alt="Extensions: add only what you need. See the extensions" width="100%"></a></p>
 
-## 🆕 New in 0.93.0
+## 🆕 New in 0.94.0
 
-⚠️ **Not everything has been tested on real devices.** The pad was tested in a simulated browser, not on a real phone, and the voice effects haven't been tried with a real microphone in a call. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): version [0.89.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.89.0) is still available.
+⚠️ **Not everything has been tested on real devices.** The pad was tested in a simulated browser, not on a real phone, and the voice effects haven't been tried with a real microphone in a call. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): version [0.93.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.93.0) is still available.
+
+- 🌐 **Browser, the new official extension**: the web above your game, without the ads, even inside YouTube videos.
+- ⬇️ **The Browser + Download duo**: one click on a video, and its audio lands in BetterPad without leaving the game.
+- ⌨️ **Shortcut already used**: BetterPad says by what, and offers to replace it.
+- 📁 **Folder linked to a missing network**: it no longer freezes BetterPad.
+- 🔧 **Fix**: a refused shortcut no longer stops the other settings from being saved.
+
+**Already new in 0.93.0:**
 
 - 📱 **A much lighter pad**: in a browser slowed down to act like a phone, the page goes from 97% to under 4% of the processor while sounds play.
 - 🗑️ **“Delete everything”** everywhere, even the original file, always through the Windows Recycle Bin. Plus “Delete the folder and its sounds…”.
@@ -50,7 +58,8 @@
 - 🎮 **Gaming bar**: source of the last moments, button order and voice protection, without going back to the desktop.
 - 🔧 **Fixes**: a crash when playing a clip, one shared pause for both players, and a memory leak in gaming mode.
 
-**Already new in 0.89.0:**
+<details>
+<summary>New in 0.89.0</summary>
 
 - 📱 **Pad on several devices**: changes to different buttons are combined, and you're told when two devices change or move the same button.
 - 📶 **Offline**: a change is kept on the phone and sent when it reconnects.
@@ -59,6 +68,8 @@
 - 🧭 **Left menu**: right-click it to choose what it shows. Folders always stay visible.
 - ✂️ **Editor**: “Replace the sound without keeping a backup”, and an undo history limited to 768 MB.
 - 🧩 **Extensions**: isolated extensions are more reliable, updates keep your choices, and the creator kit 4.13.3 has a template per use.
+
+</details>
 
 <details>
 <summary>New in 0.81.0</summary>
@@ -120,13 +131,34 @@
 
 </details>
 
-### 🌐 Official extensions: Download, Music player and Studio effects
+## 🌐 Official extensions
+
+<p align="center"><img alt="The Browser, its shield and the Download window, in gaming mode colors" src="assets/screenshots/en/browser.png" width="100%"></p>
+
+### 🌐 + ⬇️ Browser and Download: the duo
+
+**You're watching a video above your game, without the ads. Like a sound? One click, and its audio is in BetterPad, ready to play into your mic.** You never left the game.
+
+1. Open the Browser from the gaming bar, the pad or a shortcut.
+2. On a video (YouTube, X, TikTok…), click the arrow next to the shield and pick the folder.
+3. The percentage shows up. At the end, “Listen” plays the sound just for you.
+
+- 🛡️ **Blocks ads, even inside YouTube videos**, and trackers from the start, thanks to uBlock Origin Lite.
+- 🔒 **Careful by default**: secure connection first, microphone, camera and location asked every time, a warning before downloading a program, private window.
+- 🎮 **Made for gaming**: opacity, compact mode, clicks that go through to the game, gaming mode colors.
+- 🧩 **Each one also works alone.** Together, they talk to each other on their own: nothing to set up.
+
+👉 **[Browser 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** (9.3 MB) + **[Download 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-extension-telechargement-1.1.0.betterpad)** (130 MB) · [how to use them](EXTENSIONS.md)
+
+> **Good to know.** The Browser needs BetterPad 0.94.0. YouTube and Twitch often change their ads: some may get through, mostly on Twitch. The window stays in front of a windowed or borderless game, not exclusive fullscreen. Everything was tried with real videos, but not in a real game yet: [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) what you find. Only import what you have the right to use.
+
+### The others: Download on its own, Music player and Studio effects
 
 A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder, from the app or by right-click in Chrome, Brave or Edge. Drop the file into BetterPad to install it. Only import what you have the right to use.
 
 **Music player** controls Spotify, Deezer, YouTube Music… from BetterPad, and **Studio effects** adds eight effects to the editor (Radio, Phone, Robot…). All the other extensions are showcases of what an extension can do.
 
-👉 **[Download the Download extension 1.0.5](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-extension-telechargement-1.0.5.betterpad)** (130 MB) · **[Music player, Studio effects, the showcases and the creator kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [how to use them](EXTENSIONS.md)
+👉 **[Download the Download extension 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-extension-telechargement-1.1.0.betterpad)** (130 MB) · **[Music player, Studio effects, the showcases and the creator kit](https://github.com/sophiebou63-byte/BetterPad/releases/tag/extensions)** · [how to use them](EXTENSIONS.md)
 
 ## 🚧 Under construction and in testing
 
@@ -244,8 +276,8 @@ Everything is in the **[latest release](https://github.com/sophiebou63-byte/Bett
 
 | File | For |
 | --- | --- |
-| **[BetterPad-0.93.0-Setup.exe](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-Setup.exe)** | **Recommended.** Installs for your account and uninstalls from Windows settings. |
-| **[BetterPad-0.93.0-portable.zip](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-0.93.0-portable.zip)** | No installation: unzip anywhere and run `BetterPad.exe`. |
+| **[BetterPad-0.94.0-Setup.exe](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-Setup.exe)** | **Recommended.** Installs for your account and uninstalls from Windows settings. |
+| **[BetterPad-0.94.0-portable.zip](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-portable.zip)** | No installation: unzip anywhere and run `BetterPad.exe`. |
 
 > **Why does Windows show a warning?** BetterPad doesn't have a signing certificate yet, as they cost money, so Windows doesn't know its publisher. Only download it from this page and, if you like, compare the file's SHA-256 hash with the one in the release. If you have any doubt, don't open it and [ask me](https://github.com/sophiebou63-byte/BetterPad/discussions).
 

@@ -16,8 +16,28 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.81.0 | Onglet Voix, enchaînements, automatisations, effets de voix, kit d’extensions |
 | Décembre 2026 | 0.89.0 | Pad sur plusieurs appareils, gestes, fiabilité |
 | Décembre 2026 | 0.93.0 | Pad plus léger, suppression complète, fichiers protégés |
+| Décembre 2026 | 0.94.0 | Navigateur anti-pub, import en jeu, raccourcis à remplacer |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.94.0 · Navigateur anti-pub, import en jeu et raccourcis à remplacer
+
+> Le Navigateur et l'import ont été testés avec de vraies vidéos, mais pas dans un vrai jeu.
+
+**Raccourcis**
+- **Raccourci déjà utilisé : BetterPad dit par quoi, et propose de le remplacer.** « Ctrl+F7 est déjà utilisé par : le son « Klaxon » » : « Remplacer » le retire de l'ancien et le donne au nouveau.
+- Valable pour les sons, les extraits, l'enregistrement, « Tout arrêter », le mode gaming, la diffusion, les derniers instants, les extensions, et depuis le pad.
+- Combinaison tenue par un autre programme du PC : BetterPad le dit, et tu peux la garder quand même.
+- Les raccourcis des extensions n'étaient pas vérifiés : deux actions pouvaient avoir la même touche. Corrigé.
+- Un raccourci « Tout arrêter » ou « mode gaming » refusé restait en place et empêchait ensuite d'enregistrer tous les autres réglages. Corrigé.
+
+**Dossiers reliés**
+- Un dossier relié à un partage réseau absent pouvait figer BetterPad plusieurs secondes. Il est maintenant vérifié à part, sans gêner la fenêtre.
+
+**Extensions**
+- Une extension peut suivre les couleurs de BetterPad, celles du bureau et celles du mode gaming, et changer en direct.
+- Une extension officielle peut demander à tourner dans un programme à part. C'est le cas du Navigateur.
+- **Nouvelle extension officielle : Navigateur 2.2.0.** **Téléchargement 1.1.0** marche en mode gaming, et main dans la main avec le Navigateur.
 
 ## 0.93.0 · Pad plus léger, suppression complète et fichiers protégés
 

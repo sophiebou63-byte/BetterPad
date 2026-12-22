@@ -16,6 +16,8 @@
 
 BetterPad ne contacte pas Internet de lui-même. Le bouton « Mises à jour » ouvre seulement la page GitHub dans ton navigateur. GitHub et PayPal ont leurs propres règles quand tu visites leurs pages.
 
+L'extension **Navigateur**, si tu l'installes, ouvre les sites que tu demandes. Ses fenêtres gardent leurs cookies sur ton PC, et SmartScreen de Microsoft peut recevoir l'adresse des sites ouverts pour repérer ceux qui sont dangereux. L'extension **Téléchargement** contacte seulement le site du lien que tu lui donnes.
+
 ## Enregistrer les autres
 
 Les enregistrements et les derniers instants peuvent contenir la voix des personnes avec qui tu parles. Préviens-les, et demande leur accord avant de partager.

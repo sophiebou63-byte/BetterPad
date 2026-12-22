@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner-extensions-fr.png" alt="Extensions : ajoute seulement ce qui te sert" width="100%"></p>
 
-Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : **glisse-le dans la fenêtre de BetterPad**, ou va dans **Paramètres › Extensions › Ajouter une extension**. BetterPad te montre son nom, son auteur et sa taille, et te demande toujours de confirmer. Elles marchent avec BetterPad **0.78.0 ou plus récent** (Téléchargement 1.0.4 : **0.81.0**).
+Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : **glisse-le dans la fenêtre de BetterPad**, ou va dans **Paramètres › Extensions › Ajouter une extension**. BetterPad te montre son nom, son auteur et sa taille, et te demande toujours de confirmer. Elles marchent avec BetterPad **0.78.0 ou plus récent** (Téléchargement : **0.81.0**, Navigateur : **0.94.0**).
 
 > ⚠️ **Tout n'a pas été entièrement testé.** Toutes ces extensions passent le labo du kit (un faux BetterPad qui appuie sur chaque bouton). Celles qui parlent à un autre logiciel (OBS, Streamer.bot, Twitch, lecteurs de musique) n'ont pas encore toutes été essayées avec le vrai logiciel, et leurs boutons sur le pad ont surtout été survolés. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
@@ -18,11 +18,57 @@ Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : 
 
 ## 🌐 Les extensions officielles
 
-Trois extensions officielles : **Téléchargement**, **Lecteur de musique** et **Effets Studio**.
+Quatre extensions officielles : **Navigateur**, **Téléchargement**, **Lecteur de musique** et **Effets Studio**.
 
-### Téléchargement 1.0.5 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.93.0/BetterPad-extension-telechargement-1.0.5.betterpad) (130 Mo)
+<p align="center"><img alt="Le Navigateur, son bouclier et la fenêtre de Téléchargement, aux couleurs du mode gaming" src="assets/screenshots/fr/browser.png" width="100%"></p>
+
+### 🌐 + ⬇️ Navigateur et Téléchargement : le duo
+
+**Tu regardes une vidéo par-dessus ton jeu, sans les pubs. Un son te plaît ? Un clic, et son audio est dans BetterPad, prêt à jouer dans ton micro.** Tu n'as pas quitté la partie.
+
+1. Ouvre le Navigateur depuis la barre gaming, le pad ou un raccourci.
+2. Sur une vidéo (YouTube, X, TikTok…), clique sur la flèche à côté du bouclier et choisis le dossier.
+3. Le pourcentage s'affiche. À la fin, « Écouter » joue le son pour toi seul.
+
+- 🛡️ **Anti-pub, même dans les vidéos YouTube**, et pisteurs bloqués dès l'installation, grâce à uBlock Origin Lite.
+- 🔒 **Prudent par défaut** : connexion protégée d'abord, micro, caméra et position demandés à chaque fois, avertissement avant de télécharger un programme, fenêtre privée.
+- 🎮 **Fait pour le jeu** : opacité, mode compact, clics qui traversent vers le jeu, couleurs du mode gaming.
+- 🧩 **Chacune marche aussi seule.** Ensemble, elles se parlent toutes seules : rien à régler.
+
+> **À savoir.** Le Navigateur demande BetterPad 0.94.0. YouTube et Twitch changent souvent leurs pubs : certaines peuvent passer, surtout sur Twitch. La fenêtre reste devant un jeu en fenêtre ou sans bordure, pas en plein écran exclusif. Tout a été essayé avec de vraies vidéos, mais pas encore dans un vrai jeu : [dis-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) ce que tu vois. Importe seulement ce que tu as le droit d'utiliser.
+
+### Navigateur 2.2.0 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad) (9,3 Mo)
+Des fenêtres web qui restent devant ton jeu, aux couleurs de BetterPad. Demande BetterPad **0.94.0**.
+
+**🛡️ Un vrai bouclier, allumé dès l'installation**
+- **Anti-pub, même dans les vidéos YouTube**, avec uBlock Origin Lite, livré dans l'extension.
+- **Pisteurs bloqués**, et adresses nettoyées de leurs codes de suivi (utm, fbclid…).
+- **« Ne vendez pas mes données »** : le signal est envoyé à chaque site (Global Privacy Control).
+- Un compteur montre ce qui est bloqué. Un clic pour l'éteindre sur un seul site, ou passer en Strict.
+
+**🔒 La sécurité sans y penser**
+- **HTTPS d'abord** : un site sans connexion protégée demande ton accord. Un faux certificat est refusé.
+- **Micro, caméra et position** demandés à chaque fois. Notifications et fenêtres surgissantes refusées.
+- **Téléchargements** toujours demandés, avec un avertissement pour les programmes.
+- **Fenêtre privée** : tout est effacé à la fermeture. Aucun mot de passe n'est enregistré.
+- Il tourne dans un programme à part : s'il a un souci, BetterPad continue.
+
+**🎮 Fait pour le jeu**
+- Opacité, mode compact, et des clics qui traversent vers le jeu.
+- Quatre fenêtres, douze onglets chacune, commandées aussi depuis la barre gaming, le pad et tes raccourcis.
+
+**⬇️ Avec Téléchargement**
+- La flèche à côté du bouclier, le clic droit sur un lien, ou le bouton « Importer la page » de la barre gaming.
+- Tu choisis le dossier, tu vois le pourcentage, tu peux arrêter. « Écouter » joue le son sans l'envoyer dans le micro.
+- Un MP3 ou un WAV téléchargé sur un site peut aussi être ajouté à BetterPad.
+
+<sub>uBlock Origin Lite, © Raymond Hill, [licence GPL 3](https://github.com/uBlockOrigin/uBOL-home). Le moteur est celui de Microsoft Edge, déjà présent dans Windows. SmartScreen de Microsoft vérifie les sites dangereux et peut envoyer leur adresse à Microsoft.</sub>
+
+### Téléchargement 1.1.0 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-extension-telechargement-1.1.0.betterpad) (130 Mo)
 Importe l'audio d'une vidéo (YouTube, X, TikTok, Twitch, SoundCloud…) **en MP3, directement dans un dossier de BetterPad**.
 - **Dans BetterPad :** carte « Télécharger un son » sur l'accueil. Colle le lien, choisis le dossier, et le son arrive, prêt à être édité.
+- **En jeu :** « Télécharger » dans la barre gaming ou sur le pad ouvre sa fenêtre devant le jeu. « Télécharger le lien copié » n'ouvre rien du tout.
+- **Avec le Navigateur de BetterPad :** un clic sur la flèche, voir plus haut.
 - **Dans ton navigateur :** clique une fois sur « Ajouter au navigateur » et suis les étapes affichées (Chrome, Brave ou Edge). Ensuite : **clic droit sur une vidéo › Importer dans BetterPad**.
 - Chaque téléchargement apparaît en bas à droite de BetterPad avec sa progression, et peut être arrêté.
 - Un autre programme peut aussi lui demander un lien, avec l'API locale de BetterPad.
@@ -64,13 +110,13 @@ Tout le reste : des extensions qui marchent, mais que je présente comme des vit
 
 ## Créer tes extensions
 
-👉 **[Télécharger le kit de création 4.13.3](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.13.3.zip)** (231 Ko)
+👉 **[Télécharger le kit de création 4.14.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.14.0.zip)** (236 Ko)
 
 Les extensions se créent en **C# (.NET 10, Windows)**, sans accès au code de BetterPad. Le kit contient :
 - `outil\BetterPad.Extensions.dll` : ce que ton extension utilise pour parler à BetterPad.
 - `outil\BetterPadKit.exe` : **new** crée un projet, **lab** l'essaie dans un faux BetterPad (sans micro, sans rien toucher chez toi), **pack** crée le fichier `.betterpad` à partager.
 - `documentation\extensions.md` : toute la documentation, avec des exemples.
-- `exemples\` : le code des extensions de cette page (sauf Téléchargement), à compiler et à modifier.
+- `exemples\` : le code des extensions de cette page (sauf Téléchargement et Navigateur), à compiler et à modifier.
 
 ```
 BetterPadKit new MonExtension mon-extension
