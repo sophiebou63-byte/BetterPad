@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/banner-extensions-en.png" alt="Extensions: add only what you need" width="100%"></p>
 
-An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm. They work with BetterPad **0.78.0 or later** (Download: **0.81.0**, Browser: **0.94.0**).
+An extension adds a feature to BetterPad. It's a `.betterpad` file: **drop it into the BetterPad window**, or go to **Settings › Extensions › Add an extension**. BetterPad shows its name, author and size, and always asks you to confirm. They work with BetterPad **0.78.0 or later** (Download: **0.81.0**, Browser: **0.96.0**).
 
 > ⚠️ **Not everything has been fully tested.** All these extensions pass the kit's lab (a fake BetterPad that presses every button). Those that talk to other software (OBS, Streamer.bot, Twitch, music players) haven't all been tried with the real software yet, and their pad buttons were mostly skimmed. [Tell me what you find](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
@@ -18,7 +18,7 @@ The four official extensions. Click a name to download it.
 
 | Extension (click to download) | What it does | Size |
 | --- | --- | --- |
-| 🌐 **[Browser 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** | The web above your game, without ads or trackers. Needs BetterPad 0.94.0. | 9.3 MB |
+| 🌐 **[Browser 2.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.0.betterpad)** | The web above your game, without ads or trackers. Its sound into your mic in one click. Needs BetterPad 0.96.0. | 9.3 MB |
 | ⬇️ **[Download 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder. | 130 MB |
 | 🎵 **[Music player 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Play/pause, next, previous for Spotify, Deezer, YouTube Music… with no account. | 7 KB |
 | ✨ **[Studio effects 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Eight editor effects: Radio, Phone, Robot, Megaphone, Echo… | 9 KB |
@@ -32,8 +32,9 @@ The four official extensions. Click a name to download it.
 1. Open the Browser from the gaming bar, the pad or a shortcut.
 2. On a video (YouTube, X, TikTok…), click the arrow next to the shield and pick the folder.
 3. The percentage shows up. At the end, “Listen” plays the sound just for you.
+4. Want your friends to hear it live? The “Micro” button sends the Browser's sound into your mic.
 
-> **Good to know.** The Browser needs BetterPad 0.94.0. YouTube and Twitch often change their ads: some may get through, mostly on Twitch. The window stays in front of a windowed or borderless game, not exclusive fullscreen. Everything was tried with real videos, but not in a real game yet: [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) what you find. Only import what you have the right to use.
+> **Good to know.** Browser 2.4.0 needs BetterPad 0.96.0. YouTube and Twitch often change their ads: some may get through, mostly on Twitch. The window stays in front of a windowed or borderless game, not exclusive fullscreen. Everything was tried with real videos, but not in a real game yet: [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) what you find. Only import what you have the right to use.
 
 ### How to use them
 
@@ -41,7 +42,7 @@ The four official extensions. Click a name to download it.
 <summary><b>🌐 Browser: protections, settings and import</b></summary>
 <br>
 
-Web windows that stay in front of your game, in BetterPad's colors. Needs BetterPad **0.94.0**.
+Web windows that stay in front of your game, in BetterPad's colors. Needs BetterPad **0.96.0**.
 
 **🛡️ A real shield, on from the start**
 - **Blocks ads, even inside YouTube videos**, with uBlock Origin Lite, included in the extension.
@@ -59,6 +60,11 @@ Web windows that stay in front of your game, in BetterPad's colors. Needs Better
 **🎮 Made for gaming**
 - Opacity, compact mode, and clicks that go through to the game.
 - Four windows, twelve tabs each, also controlled from the gaming bar, the pad and your shortcuts.
+
+**🎙️ Sound into your mic**
+- The “Micro” button sends what plays in the Browser into your mic, and nothing else. “Live” shows while it's being sent.
+- No need to stream your apps, and your voice stays on. Volume and mute in BetterPad's mixer.
+- Also from the gaming bar, the pad or a shortcut. Off at every start and with “Stop everything”.
 
 **⬇️ With Download**
 - The arrow next to the shield, a right-click on a link, or the “Import the page” button in the gaming bar.
@@ -134,7 +140,7 @@ Everything else: extensions that work, but that I present as showcases of what a
 
 ## Build your own extensions
 
-👉 **[Download the creator kit 4.14.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.14.0.zip)** (236 KB)
+👉 **[Download the creator kit 4.15.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.15.0.zip)** (237 KB)
 
 Extensions are made in **C# (.NET 10, Windows)**, with no access to BetterPad's code. The kit contains:
 - `outil\BetterPad.Extensions.dll`: what your extension uses to talk to BetterPad.
@@ -150,6 +156,6 @@ BetterPadKit lab sortie
 BetterPadKit pack sortie MyExtension.betterpad
 ```
 
-What an extension can do: buttons and pages in BetterPad, on the pad and in the gaming bar (with their state, picture, colors, per-button settings, gestures); play, stop and organize sounds; set the mixer; send live sound; trigger your automations; offer services to other extensions; have its own settings and shortcuts. Other people's extensions run on their own: an error doesn't take BetterPad down.
+What an extension can do: buttons and pages in BetterPad, on the pad and in the gaming bar (with their state, picture, colors, per-button settings, gestures); play, stop and organize sounds; set the mixer; send live sound; send its own sound into the mic; trigger your automations; offer services to other extensions; have its own settings and shortcuts. Other people's extensions run on their own: an error doesn't take BetterPad down.
 
 An extension you make isn't signed by SB: BetterPad flags it and asks for confirmation when installing.

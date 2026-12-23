@@ -17,8 +17,27 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.89.0 | Pad sur plusieurs appareils, gestes, fiabilité |
 | Décembre 2026 | 0.93.0 | Pad plus léger, suppression complète, fichiers protégés |
 | Décembre 2026 | 0.94.0 | Navigateur anti-pub, import en jeu, raccourcis à remplacer |
+| Décembre 2026 | 0.96.0 | Son du navigateur dans le micro, mises à jour d’extensions |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.96.0 · Le son du navigateur dans le micro
+
+> Essayé avec du vrai son, pas encore avec un ami au bout.
+
+**Le son d'une extension dans le micro**
+- **Navigateur 2.4.0 : un bouton « Micro »** envoie son son dans ton micro en un clic, sans démarrer la diffusion de tes applis. Aussi pour la barre gaming, le pad et un raccourci.
+- Sa tranche dans le mixeur : volume, muet, envoi. Coupé à chaque démarrage ; « Tout arrêter », désactiver ou fermer l'extension le coupe.
+- API 4.15 pour les créateurs d'extensions.
+
+## 0.95.0 · Mises à jour d'extensions et onglets en veille
+
+> Jamais parue seule : tout est dans la 0.96.0.
+
+- Les mises à jour d'extensions déjà téléchargées sont repérées, et la version d'avant peut être remise.
+- La place prise par chaque extension est affichée. Une extension officielle n'accepte jamais une mise à jour non signée.
+- Dossiers reliés : un nouveau fichier est annoncé tout de suite, avec un encart d'avancement.
+- Navigateur : un onglet caché et sans son est mis en veille après 15 minutes.
 
 ## 0.94.0 · Navigateur anti-pub, import en jeu et raccourcis à remplacer
 

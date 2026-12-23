@@ -7,9 +7,9 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad 0.94.0</b> · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.96.0</b> · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
 </p>
 
 <p align="center">
@@ -39,15 +39,14 @@
 
 To send Spotify, your game or a video too: open the **Mixer** tab, switch on the apps you want, then **Start streaming**.
 
-## 🆕 New in 0.94.0
+## 🆕 New in 0.96.0
 
-- 🌐 **Browser, the new official extension**: the web above your game, without the ads, even inside YouTube videos.
-- ⬇️ **The Browser + Download duo**: one click on a video, and its audio lands in BetterPad without leaving the game.
-- ⌨️ **Shortcut already used**: BetterPad says by what, and offers to replace it.
-- 📁 **Folder linked to a missing network**: it no longer freezes BetterPad.
-- 🔧 **Fix**: a refused shortcut no longer stops the other settings from being saved.
+- 🎙️ **The Browser's sound in your mic, in one click**: a “Micro” button, without streaming your apps.
+- 🧩 **Extensions**: downloaded updates are spotted, and you can go back to the previous version.
+- 📁 **Linked folders**: a new file is announced right away, with its progress.
+- 💤 **Browser**: a hidden, silent tab gives its memory back to the PC.
 
-⚠️ The pad hasn't been tried on a real phone yet, nor the voice effects in a call.
+⚠️ The “Micro” button hasn't been tried with a friend on the other end yet, nor the pad on a real phone.
 
 👉 [Everything that changed, version by version](CHANGELOG.md)
 
@@ -57,7 +56,7 @@ Click a name to download it.
 
 | Extension (click to download) | What it does | Size |
 | --- | --- | --- |
-| 🌐 **[Browser 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** | The web above your game, without ads or trackers. Needs BetterPad 0.94.0. | 9.3 MB |
+| 🌐 **[Browser 2.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.0.betterpad)** | The web above your game, without ads or trackers. Its sound into your mic in one click. Needs BetterPad 0.96.0. | 9.3 MB |
 | ⬇️ **[Download 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder. | 130 MB |
 | 🎵 **[Music player 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Play/pause, next, previous for Spotify, Deezer, YouTube Music… with no account. | 7 KB |
 | ✨ **[Studio effects 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Eight editor effects: Radio, Phone, Robot, Megaphone, Echo… | 9 KB |
@@ -71,6 +70,7 @@ Click a name to download it.
 1. Open the Browser from the gaming bar, the pad or a shortcut.
 2. On a video (YouTube, X, TikTok…), click the arrow next to the shield and pick the folder.
 3. The percentage shows up. At the end, “Listen” plays the sound just for you.
+4. Want your friends to hear it live? The “Micro” button sends the Browser's sound into your mic.
 
 <sub>Some ads may still get through, mostly on Twitch. Not tried in a real game yet. Only import what you have the right to use.</sub>
 

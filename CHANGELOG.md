@@ -17,8 +17,27 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.89.0 | Pad on several devices, gestures, reliability |
 | December 2026 | 0.93.0 | Lighter pad, full deletion, protected files |
 | December 2026 | 0.94.0 | Ad-blocking browser, import in game, shortcuts to replace |
+| December 2026 | 0.96.0 | Browser sound in the mic, extension updates |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.96.0 · The browser's sound in your mic
+
+> Tried with real sound, not yet with a friend on the other end.
+
+**An extension's sound in the mic**
+- **Browser 2.4.0: a “Micro” button** sends its sound into your mic in one click, without streaming your apps. Also for the gaming bar, the pad and a shortcut.
+- Its own mixer strip: volume, mute, send. Off at every start; “Stop everything”, disabling or closing the extension cuts it.
+- API 4.15 for extension creators.
+
+## 0.95.0 · Extension updates and sleeping tabs
+
+> Never released on its own: everything is in 0.96.0.
+
+- Already downloaded extension updates are spotted, and the previous version can be put back.
+- The space each extension takes is shown. An official extension never accepts an unsigned update.
+- Linked folders: a new file is announced right away, with a progress box.
+- Browser: a hidden, silent tab goes to sleep after 15 minutes.
 
 ## 0.94.0 · Ad-blocking browser, import in game and shortcuts to replace
 

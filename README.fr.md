@@ -7,9 +7,9 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-0.94.0-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad 0.94.0</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.96.0</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
 </p>
 
 <p align="center">
@@ -39,15 +39,14 @@
 
 Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active les applis voulues, puis **Démarrer la diffusion**.
 
-## 🆕 Nouveau dans la 0.94.0
+## 🆕 Nouveau dans la 0.96.0
 
-- 🌐 **Navigateur, la nouvelle extension officielle** : le web par-dessus ton jeu, sans les pubs, même dans les vidéos YouTube.
-- ⬇️ **Le duo Navigateur + Téléchargement** : un clic sur une vidéo, et son audio arrive dans BetterPad sans quitter la partie.
-- ⌨️ **Raccourci déjà utilisé** : BetterPad dit par quoi, et propose de le remplacer.
-- 📁 **Dossier relié à un réseau absent** : il ne fige plus BetterPad.
-- 🔧 **Correction** : un raccourci refusé n'empêche plus d'enregistrer les autres réglages.
+- 🎙️ **Le son du Navigateur dans ton micro, en un clic** : bouton « Micro », sans diffuser tes applis.
+- 🧩 **Extensions** : les mises à jour téléchargées sont repérées, et tu peux revenir à la version d'avant.
+- 📁 **Dossiers reliés** : un nouveau fichier est annoncé tout de suite, avec son avancement.
+- 💤 **Navigateur** : un onglet caché et sans son rend sa mémoire au PC.
 
-⚠️ Le pad n'a pas encore été essayé sur un vrai téléphone, ni les effets de voix en appel.
+⚠️ Le bouton « Micro » n'a pas encore été essayé avec un ami au bout, ni le pad sur un vrai téléphone.
 
 👉 [Tout ce qui a changé, version par version](CHANGELOG.fr.md)
 
@@ -57,7 +56,7 @@ Un clic sur le nom lance le téléchargement.
 
 | Extension (clique pour télécharger) | Ce qu'elle fait | Taille |
 | --- | --- | --- |
-| 🌐 **[Navigateur 2.2.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Demande BetterPad 0.94.0. | 9,3 Mo |
+| 🌐 **[Navigateur 2.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.0.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Son dans ton micro en un clic. Demande BetterPad 0.96.0. | 9,3 Mo |
 | ⬇️ **[Téléchargement 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad. | 130 Mo |
 | 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music… sans compte. | 7 Ko |
 | ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho… | 9 Ko |
@@ -71,6 +70,7 @@ Un clic sur le nom lance le téléchargement.
 1. Ouvre le Navigateur depuis la barre gaming, le pad ou un raccourci.
 2. Sur une vidéo (YouTube, X, TikTok…), clique sur la flèche à côté du bouclier et choisis le dossier.
 3. Le pourcentage s'affiche. À la fin, « Écouter » joue le son pour toi seul.
+4. Envie que tes amis l'entendent en direct ? Le bouton « Micro » envoie le son du Navigateur dans ton micro.
 
 <sub>Des pubs peuvent encore passer, surtout sur Twitch. Pas encore essayé dans un vrai jeu. Importe seulement ce que tu as le droit d'utiliser.</sub>
 
