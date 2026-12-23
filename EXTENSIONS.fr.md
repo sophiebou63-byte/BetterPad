@@ -12,10 +12,6 @@ Une extension ajoute une fonction à BetterPad. C'est un fichier `.betterpad` : 
 - Dans **Paramètres › Extensions** : activer, désactiver, retirer, régler, et donner un **raccourci clavier** à chaque bouton (même en jeu).
 - Leurs boutons peuvent aller **sur le pad**, dans la **barre gaming** (clic droit sur la barre) et dans tes **automatisations**.
 
-<table>
-<tr><td width="50%"><img alt="Activer les extensions" src="assets/gallery/fr/BP-AddOns-FR.gif"></td><td width="50%"><img alt="Créer une extension" src="assets/gallery/fr/BP-Create-FR.gif"></td></tr>
-</table>
-
 ## 🌐 Les extensions officielles
 
 Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
@@ -29,7 +25,7 @@ Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
 
 <p align="center"><img alt="Le Navigateur, son bouclier et la fenêtre de Téléchargement, aux couleurs du mode gaming" src="assets/screenshots/fr/browser.png" width="100%"></p>
 
-### 🌐 + ⬇️ Navigateur et Téléchargement : le duo
+### Navigateur et Téléchargement : le duo
 
 **Tu regardes une vidéo par-dessus ton jeu, sans les pubs. Un son te plaît ? Un clic, et son audio est dans BetterPad, prêt à jouer dans ton micro.** Tu n'as pas quitté la partie.
 
@@ -37,14 +33,14 @@ Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
 2. Sur une vidéo (YouTube, X, TikTok…), clique sur la flèche à côté du bouclier et choisis le dossier.
 3. Le pourcentage s'affiche. À la fin, « Écouter » joue le son pour toi seul.
 
-- 🛡️ **Anti-pub, même dans les vidéos YouTube**, et pisteurs bloqués dès l'installation, grâce à uBlock Origin Lite.
-- 🔒 **Prudent par défaut** : connexion protégée d'abord, micro, caméra et position demandés à chaque fois, avertissement avant de télécharger un programme, fenêtre privée.
-- 🎮 **Fait pour le jeu** : opacité, mode compact, clics qui traversent vers le jeu, couleurs du mode gaming.
-- 🧩 **Chacune marche aussi seule.** Ensemble, elles se parlent toutes seules : rien à régler.
-
 > **À savoir.** Le Navigateur demande BetterPad 0.94.0. YouTube et Twitch changent souvent leurs pubs : certaines peuvent passer, surtout sur Twitch. La fenêtre reste devant un jeu en fenêtre ou sans bordure, pas en plein écran exclusif. Tout a été essayé avec de vraies vidéos, mais pas encore dans un vrai jeu : [dis-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) ce que tu vois. Importe seulement ce que tu as le droit d'utiliser.
 
-### Navigateur 2.2.0 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.2.0.betterpad) (9,3 Mo)
+### Mode d'emploi
+
+<details>
+<summary><b>🌐 Navigateur : protections, réglages et import</b></summary>
+<br>
+
 Des fenêtres web qui restent devant ton jeu, aux couleurs de BetterPad. Demande BetterPad **0.94.0**.
 
 **🛡️ Un vrai bouclier, allumé dès l'installation**
@@ -71,7 +67,12 @@ Des fenêtres web qui restent devant ton jeu, aux couleurs de BetterPad. Demande
 
 <sub>uBlock Origin Lite, © Raymond Hill, [licence GPL 3](https://github.com/uBlockOrigin/uBOL-home). Le moteur est celui de Microsoft Edge, déjà présent dans Windows. SmartScreen de Microsoft vérifie les sites dangereux et peut envoyer leur adresse à Microsoft.</sub>
 
-### Téléchargement 1.1.0 · [télécharger](https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.94.0/BetterPad-extension-telechargement-1.1.0.betterpad) (130 Mo)
+</details>
+
+<details>
+<summary><b>⬇️ Téléchargement : dans BetterPad, en jeu et dans ton navigateur</b></summary>
+<br>
+
 Importe l'audio d'une vidéo (YouTube, X, TikTok, Twitch, SoundCloud…) **en MP3, directement dans un dossier de BetterPad**.
 - **Dans BetterPad :** carte « Télécharger un son » sur l'accueil. Colle le lien, choisis le dossier, et le son arrive, prêt à être édité.
 - **En jeu :** « Télécharger » dans la barre gaming ou sur le pad ouvre sa fenêtre devant le jeu. « Télécharger le lien copié » n'ouvre rien du tout.
@@ -83,12 +84,16 @@ Importe l'audio d'une vidéo (YouTube, X, TikTok, Twitch, SoundCloud…) **en MP
 - Outils tiers inclus : yt-dlp, Deno et FFmpeg (LGPL), avec leurs licences.
 - ⚠️ Importe seulement ce que tu as le droit d'utiliser, et respecte les conditions des sites.
 
-### Lecteur de musique et Effets Studio
+</details>
 
-| Extension | Ce qu'elle fait |
-| --- | --- |
-| 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music, le lecteur Windows… sans compte. Le morceau en cours s'affiche sur le bouton (Spotify). « Nouvelle chanson » pour tes automatisations. |
-| ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho, Saturation, À l'envers, Plus fort. Sélectionne un passage, puis « Effets… ». |
+<details>
+<summary><b>🎵 ✨ Lecteur de musique et Effets Studio</b></summary>
+<br>
+
+- 🎵 **Lecteur de musique** : Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music, le lecteur Windows… sans compte. Le morceau en cours s'affiche sur le bouton (Spotify). « Nouvelle chanson » pour tes automatisations.
+- ✨ **Effets Studio** : Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho, Saturation, À l'envers, Plus fort. Sélectionne un passage, puis « Effets… ».
+
+</details>
 
 ## 🧪 Vitrines de capacités
 
@@ -107,6 +112,14 @@ Tout le reste : des extensions qui marchent, mais que je présente comme des vit
 | 🎛️ **[Table de mixage tactile 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-table-mixage-1.0.0.betterpad)** | Une interface entièrement dessinée par l'extension (HTML) sur la tablette ou le téléphone. BetterPad a maintenant sa propre table de mixage dans le pad : celle-ci sert d'exemple. |
 | 🔀 **[Son au hasard 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-son-au-hasard-1.1.0.betterpad)** | La plus petite extension possible : un bouton qui joue un son pris au hasard, ou un favori au hasard (BetterPad 0.89.0). |
 
+<details>
+<summary>▶️ Voir les extensions en mouvement</summary>
+<br>
+
+<table>
+<tr><td width="50%"><img alt="Activer les extensions" src="assets/gallery/fr/BP-AddOns-FR.gif"></td><td width="50%"><img alt="Créer une extension" src="assets/gallery/fr/BP-Create-FR.gif"></td></tr>
+</table>
+
 <table>
 <tr><td width="50%"><img alt="Chat Twitch" src="assets/gallery/fr/BP-Twitch-FR.gif"></td><td width="50%"><img alt="Parler par-dessus (Tableau de bord)" src="assets/gallery/fr/BP-Talk-FR.gif"></td></tr>
 </table>
@@ -116,6 +129,8 @@ Tout le reste : des extensions qui marchent, mais que je présente comme des vit
 </table>
 
 <sub>Animations de démonstration : l'interface réelle peut un peu différer.</sub>
+
+</details>
 
 ## Créer tes extensions
 
