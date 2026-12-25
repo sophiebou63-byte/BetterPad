@@ -7,9 +7,10 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad 0.96.0</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.97.1</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
+  <br><sub>🧪 Envie de tout personnaliser ? <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-3">Essaie la Bêta 3</a>, à part de la version stable.</sub>
 </p>
 
 <p align="center">
@@ -39,14 +40,13 @@
 
 Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active les applis voulues, puis **Démarrer la diffusion**.
 
-## 🆕 Nouveau dans la 0.96.0
+## 🆕 Nouveau dans la 0.97.1
 
-- 🎙️ **Le son du Navigateur dans ton micro, en un clic** : bouton « Micro », sans diffuser tes applis.
-- 🧩 **Extensions** : les mises à jour téléchargées sont repérées, et tu peux revenir à la version d'avant.
-- 📁 **Dossiers reliés** : un nouveau fichier est annoncé tout de suite, avec son avancement.
-- 💤 **Navigateur** : un onglet caché et sans son rend sa mémoire au PC.
+- 🎮 **Le mode gaming revient devant tout de suite** quand le jeu le recouvre, barre de lecture comprise.
+- 🗑️ **Un son dont le fichier a changé sur le PC** peut de nouveau être supprimé en entier.
+- 📁 **Dossiers reliés** : un son retiré ne revient plus tout seul.
 
-⚠️ Le bouton « Micro » n'a pas encore été essayé avec un ami au bout, ni le pad sur un vrai téléphone.
+⚠️ Pas encore essayé dans une vraie partie, ni le pad sur un vrai téléphone.
 
 👉 [Tout ce qui a changé, version par version](CHANGELOG.fr.md)
 
@@ -289,7 +289,7 @@ Non. BetterPad est gratuit pour tout le monde, mais son code n'est pas public.
 
 - 🐞 [Signaler un bug ou proposer une idée](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose)
 - 💬 [Poser une question](https://github.com/sophiebou63-byte/BetterPad/discussions)
-- 📦 [Toutes les versions, même anciennes](https://github.com/sophiebou63-byte/BetterPad/releases)
+- 📦 [Toutes les pages de téléchargement](https://github.com/sophiebou63-byte/BetterPad/releases)
 - 🔒 [Confidentialité](PRIVACY.fr.md)
 - 👀 **Pour ne rien rater** : **Watch › Custom › Releases** en haut de cette page. Et une ⭐ si le projet te plaît.
 

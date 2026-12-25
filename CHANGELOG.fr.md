@@ -18,8 +18,22 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.93.0 | Pad plus léger, suppression complète, fichiers protégés |
 | Décembre 2026 | 0.94.0 | Navigateur anti-pub, import en jeu, raccourcis à remplacer |
 | Décembre 2026 | 0.96.0 | Son du navigateur dans le micro, mises à jour d’extensions |
+| Décembre 2026 | 0.97.1 | Mode gaming toujours devant, suppression réparée |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.97.1 · Suppression réparée
+
+- **Un son dont le fichier d'origine a changé sur le PC peut de nouveau être supprimé en entier.** BetterPad te prévient que le fichier a changé, puis met sa version actuelle à la corbeille.
+- Un son retiré ne revient plus tout seul depuis un dossier relié.
+
+## 0.97.0 · Mode gaming toujours devant
+
+> Jamais parue seule : tout est dans la 0.97.1.
+
+- **Il revient devant tout de suite** quand le jeu ou un autre programme le recouvre : moins d'une demi-seconde, au lieu de deux secondes.
+- La barre de lecture aussi, et même quand une liste ou un menu est ouvert.
+- Un jeu en plein écran exclusif le cache toujours : passe le jeu en « sans bordure ».
 
 ## 0.96.0 · Le son du navigateur dans le micro
 
@@ -121,7 +135,7 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 
 ## 0.81.0 · Onglet Voix, enchaînements, mixeur Windows, effets de voix, automatisations et kit d’extensions
 
-> Regroupe le travail fait depuis la 0.50.0 (remplace la 0.78.0). **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage et son panneau de réglages, faders, enchaînements, boutons d'effet, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests, dans un navigateur plutôt que sur un vrai téléphone. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) : les versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) et [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) restent disponibles.
+> Regroupe le travail fait depuis la 0.50.0 (remplace la 0.78.0). **Tout n'a pas été entièrement testé.** Les nouveautés du pad (table de mixage et son panneau de réglages, faders, enchaînements, boutons d'effet, confirmations, gestes, pages d'extensions) ont surtout été survolées pendant les tests, dans un navigateur plutôt que sur un vrai téléphone. Les effets de voix n'ont pas encore été essayés avec un vrai micro. Si quelque chose cloche, [dis-le-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 **Mixage et voix**
 - **Onglet Voix** : le volume de ta voix avec son niveau en direct, un bouton pour la couper, les effets et leur dosage, tes réglages de voix enregistrés et la priorité à ta voix.

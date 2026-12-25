@@ -7,9 +7,10 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.96.0/BetterPad-0.96.0-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad 0.96.0</b> · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.97.1</b> · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
+  <br><sub>🧪 Want to customize everything? <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-3">Try Beta 3</a>, separate from the stable version.</sub>
 </p>
 
 <p align="center">
@@ -39,14 +40,13 @@
 
 To send Spotify, your game or a video too: open the **Mixer** tab, switch on the apps you want, then **Start streaming**.
 
-## 🆕 New in 0.96.0
+## 🆕 New in 0.97.1
 
-- 🎙️ **The Browser's sound in your mic, in one click**: a “Micro” button, without streaming your apps.
-- 🧩 **Extensions**: downloaded updates are spotted, and you can go back to the previous version.
-- 📁 **Linked folders**: a new file is announced right away, with its progress.
-- 💤 **Browser**: a hidden, silent tab gives its memory back to the PC.
+- 🎮 **Gaming mode comes back to the front right away** when the game covers it, playback bar included.
+- 🗑️ **A sound whose file changed on the PC** can be fully deleted again.
+- 📁 **Linked folders**: a removed sound no longer comes back on its own.
 
-⚠️ The “Micro” button hasn't been tried with a friend on the other end yet, nor the pad on a real phone.
+⚠️ Not tried in a real game yet, nor the pad on a real phone.
 
 👉 [Everything that changed, version by version](CHANGELOG.md)
 
@@ -289,7 +289,7 @@ No. BetterPad is free for everyone, but its code isn't public.
 
 - 🐞 [Report a bug or suggest an idea](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose)
 - 💬 [Ask a question](https://github.com/sophiebou63-byte/BetterPad/discussions)
-- 📦 [Every version, even old ones](https://github.com/sophiebou63-byte/BetterPad/releases)
+- 📦 [All download pages](https://github.com/sophiebou63-byte/BetterPad/releases)
 - 🔒 [Privacy](PRIVACY.md)
 - 👀 **Don't miss a thing**: **Watch › Custom › Releases** at the top of this page. And a ⭐ if you like the project.
 

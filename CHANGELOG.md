@@ -18,8 +18,22 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.93.0 | Lighter pad, full deletion, protected files |
 | December 2026 | 0.94.0 | Ad-blocking browser, import in game, shortcuts to replace |
 | December 2026 | 0.96.0 | Browser sound in the mic, extension updates |
+| December 2026 | 0.97.1 | Gaming mode stays in front, deletion fixed |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.97.1 · Deletion fixed
+
+- **A sound whose original file changed on the PC can be fully deleted again.** BetterPad tells you the file changed, then moves its current version to the recycle bin.
+- A removed sound no longer comes back on its own from a linked folder.
+
+## 0.97.0 · Gaming mode stays in front
+
+> Never released on its own: everything is in 0.97.1.
+
+- **It comes back to the front right away** when the game or another program covers it: under half a second, instead of two seconds.
+- So does the playback bar, even while a list or a menu is open.
+- An exclusive fullscreen game still hides it: switch the game to “borderless”.
 
 ## 0.96.0 · The browser's sound in your mic
 
@@ -121,7 +135,7 @@ The app's whole history, from the latest to the very first version. Many of thes
 
 ## 0.81.0 · Voice tab, sequences, Windows mixer, voice effects, automations and extension kit
 
-> Brings together the work done since 0.50.0 (replaces 0.78.0). **Not everything has been fully tested.** The new pad features (mixing desk and its settings panel, faders, sequences, effect buttons, confirmations, gestures, extension pages) were mostly skimmed during testing, in a browser rather than on a real phone. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose): versions [0.50.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.50.0) and [0.46.0](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.46.0) are still available.
+> Brings together the work done since 0.50.0 (replaces 0.78.0). **Not everything has been fully tested.** The new pad features (mixing desk and its settings panel, faders, sequences, effect buttons, confirmations, gestures, extension pages) were mostly skimmed during testing, in a browser rather than on a real phone. The voice effects haven't been tried with a real microphone yet. If something goes wrong, [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 **Mixing and voice**
 - **Voice tab**: your voice volume with its live level, a mute button, the effects and their amount, your saved voice settings and voice priority.
