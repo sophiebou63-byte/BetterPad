@@ -7,10 +7,10 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad 0.97.1</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
-  <br><sub>🧪 Envie de tout personnaliser ? <a href="https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-3">Essaie la Bêta 3</a>, à part de la version stable.</sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-6/BetterPad-Beta-6-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-6/BetterPad-Beta-6-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad Bêta 6</b>, la dernière · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
+  <br><sub>Tu préfères la version stable ? 0.97.1 : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-Setup.exe">installateur</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.1/BetterPad-0.97.1-portable.zip">portable</a></sub>
 </p>
 
 <p align="center">
@@ -19,19 +19,20 @@
 
 <p align="center"><sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
 
-<p align="center"><img src="assets/screenshots/fr/home.png" alt="L'accueil de BetterPad : les sons, les outils et le mixeur" width="100%"></p>
-<p align="center"><sub>L'accueil, avec le mixeur de tes applis à droite.</sub></p>
+<p align="center"><img src="assets/screenshots/fr/beta-home.png" alt="L’accueil de BetterPad avec une image en fond et des boutons jaunes" width="100%"></p>
+<p align="center"><sub>L'accueil personnalisé : ton image, tes couleurs, et le mixeur de tes applis à droite.</sub></p>
 
 - 🎵 **Tes sons dans ton micro.** Tes amis les entendent sur Discord, VRChat, en jeu ou en appel.
 - 🔌 **Sans câble virtuel.** Tu gardes ton micro : rien à changer dans Discord.
 - 🎮 **Utilisable en jeu.** Une petite barre, des raccourcis et les derniers instants à portée de clic.
+- 🎨 **À ton goût.** Couleurs, images, icônes et placement : tout se change dans le studio.
 - ✂️ **Un vrai éditeur.** Coupe, superpose et diffuse un passage, sans quitter l'appli.
 
 **Accès anticipé :** il reste des bugs, et certains micros peuvent ne pas être compatibles. [Dis-moi ce que tu vois](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose).
 
 ## Prêt en 4 étapes
 
-1. **Installe** BetterPad avec le fichier `Setup.exe` de la [dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/latest). Pas besoin de droits administrateur.
+1. **Installe** BetterPad avec le fichier `Setup.exe` de la [dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-6). Pas besoin de droits administrateur.
 2. **Choisis ton micro**, celui que tu utilises déjà dans Discord ou ton jeu.
 3. **Installe le moteur** sur ce micro. Windows demande ton accord administrateur et le son se coupe un instant. Pas de redémarrage.
 4. **Glisse un son** dans la fenêtre et clique sur ▶. Dans Discord, garde ton micro habituel.
@@ -40,13 +41,15 @@
 
 Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active les applis voulues, puis **Démarrer la diffusion**.
 
-## 🆕 Nouveau dans la 0.97.1
+## 🆕 Nouveau dans la Bêta 6
 
-- 🎮 **Le mode gaming revient devant tout de suite** quand le jeu le recouvre, barre de lecture comprise.
-- 🗑️ **Un son dont le fichier a changé sur le PC** peut de nouveau être supprimé en entier.
-- 📁 **Dossiers reliés** : un son retiré ne revient plus tout seul.
+- 🗂️ **Les mêmes fichiers que ta BetterPad habituelle** : sons, dossiers, raccourcis, réglages et extensions. Une copie est faite avant, et tu peux changer d'avis.
+- 🖼️ **Glisse-dépose tes images** sur un bouton, un onglet, le logo ou le fond, dans l'appli et dans la barre gaming.
+- 🧩 **Tes extensions se personnalisent** : icône, nom, ordre et place de leur menu. Elles peuvent prendre les couleurs de l'appli.
+- ↩️ **Remets d'origine une seule partie** : couleurs, images, barre gaming… Le reste ne bouge pas.
+- 👓 **Plus lisible** : noms entiers dans un menu étroit, textes nets sur une image.
 
-⚠️ Pas encore essayé dans une vraie partie, ni le pad sur un vrai téléphone.
+⚠️ Pas encore essayée dans une vraie partie ni avec un vrai téléphone.
 
 👉 [Tout ce qui a changé, version par version](CHANGELOG.fr.md)
 
@@ -56,7 +59,7 @@ Un clic sur le nom lance le téléchargement.
 
 | Extension (clique pour télécharger) | Ce qu'elle fait | Taille |
 | --- | --- | --- |
-| 🌐 **[Navigateur 2.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.0.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Son dans ton micro en un clic. Demande BetterPad 0.96.0. | 9,3 Mo |
+| 🌐 **[Navigateur 2.4.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.1.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Son dans ton micro en un clic. Demande BetterPad 0.96.0. | 9,3 Mo |
 | ⬇️ **[Téléchargement 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad. | 130 Mo |
 | 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music… sans compte. | 7 Ko |
 | ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho… | 9 Ko |

@@ -18,7 +18,7 @@ Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
 
 | Extension (clique pour télécharger) | Ce qu'elle fait | Taille |
 | --- | --- | --- |
-| 🌐 **[Navigateur 2.4.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.0.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Son dans ton micro en un clic. Demande BetterPad 0.96.0. | 9,3 Mo |
+| 🌐 **[Navigateur 2.4.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.1.betterpad)** | Le web par-dessus ton jeu, sans les pubs ni les pisteurs. Son dans ton micro en un clic. Demande BetterPad 0.96.0. | 9,3 Mo |
 | ⬇️ **[Téléchargement 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | L'audio d'une vidéo (YouTube, X, TikTok…) en MP3, directement dans un dossier de BetterPad. | 130 Mo |
 | 🎵 **[Lecteur de musique 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Lecture/pause, suivant, précédent pour Spotify, Deezer, YouTube Music… sans compte. | 7 Ko |
 | ✨ **[Effets Studio 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Huit effets pour l'éditeur : Radio, Téléphone, Robot, Mégaphone, Écho… | 9 Ko |
@@ -34,7 +34,7 @@ Les quatre extensions officielles. Un clic sur le nom lance le téléchargement.
 3. Le pourcentage s'affiche. À la fin, « Écouter » joue le son pour toi seul.
 4. Envie que tes amis l'entendent en direct ? Le bouton « Micro » envoie le son du Navigateur dans ton micro.
 
-> **À savoir.** Le Navigateur 2.4.0 demande BetterPad 0.96.0. YouTube et Twitch changent souvent leurs pubs : certaines peuvent passer, surtout sur Twitch. La fenêtre reste devant un jeu en fenêtre ou sans bordure, pas en plein écran exclusif. Tout a été essayé avec de vraies vidéos, mais pas encore dans un vrai jeu : [dis-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) ce que tu vois. Importe seulement ce que tu as le droit d'utiliser.
+> **À savoir.** Le Navigateur 2.4.1 demande BetterPad 0.96.0. YouTube et Twitch changent souvent leurs pubs : certaines peuvent passer, surtout sur Twitch. La fenêtre reste devant un jeu en fenêtre ou sans bordure, pas en plein écran exclusif. Tout a été essayé avec de vraies vidéos, mais pas encore dans un vrai jeu : [dis-moi](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) ce que tu vois. Importe seulement ce que tu as le droit d'utiliser.
 
 ### Mode d'emploi
 

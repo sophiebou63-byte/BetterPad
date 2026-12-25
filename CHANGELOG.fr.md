@@ -19,8 +19,26 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.94.0 | Navigateur anti-pub, import en jeu, raccourcis à remplacer |
 | Décembre 2026 | 0.96.0 | Son du navigateur dans le micro, mises à jour d’extensions |
 | Décembre 2026 | 0.97.1 | Mode gaming toujours devant, suppression réparée |
+| Décembre 2026 | Bêta 6 | Tout se personnalise |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## Bêta 6 · Tout se personnalise
+
+> Une bêta, à côté de la stable 0.97.1.
+
+- **Le studio** : couleurs, formes, police, logo, icônes, images en fond, placement et barre gaming, avec neuf styles prêts et le partage de ton style.
+- **Les mêmes fichiers que ta BetterPad habituelle** : sons, dossiers, raccourcis, réglages et extensions. Une copie est faite avant, et tu peux changer d'avis.
+- **Glisse-dépose tes images** sur un bouton, un onglet, le logo ou le fond, dans l'appli et dans la barre gaming.
+- **Tes extensions se personnalisent** : icône, nom, ordre et place de leur menu. Elles peuvent prendre les couleurs de l'appli.
+- **Remets d'origine une seule partie** : couleurs, images, barre gaming… Le reste ne bouge pas.
+- **Plus lisible** : noms entiers dans un menu étroit, textes nets sur une image.
+
+**Navigateur 2.4.1**
+
+- Les onglets répondent de nouveau à chaque clic : changer de page, fermer, menu du clic droit.
+- Une vidéo continue quand tu ouvres ou regardes un autre onglet.
+- Clic droit sur un lien : « Ouvrir dans un nouvel onglet ».
 
 ## 0.97.1 · Suppression réparée
 

@@ -19,8 +19,26 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.94.0 | Ad-blocking browser, import in game, shortcuts to replace |
 | December 2026 | 0.96.0 | Browser sound in the mic, extension updates |
 | December 2026 | 0.97.1 | Gaming mode stays in front, deletion fixed |
+| December 2026 | Beta 6 | Everything can be customized |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## Beta 6 · Everything can be customized
+
+> A beta, next to the stable 0.97.1.
+
+- **The studio**: colors, shapes, font, logo, icons, background pictures, layout and gaming bar, with nine ready-made styles and style sharing.
+- **The same files as your usual BetterPad**: sounds, folders, hotkeys, settings and extensions. A backup is made first, and you can change your mind.
+- **Drag and drop your pictures** onto a button, a tab, the logo or the background, in the app and in the gaming bar.
+- **Your extensions can be customized**: icon, name, order, and where their menu sits. They can take the app's colors.
+- **Restore one part only**: colors, pictures, gaming bar… The rest doesn't move.
+- **Easier to read**: names no longer cut off in a narrow menu, clear texts over a picture.
+
+**Browser 2.4.1**
+
+- Tabs respond to every click again: switching, closing, right-click menu.
+- A video keeps playing when you open or look at another tab.
+- Right-click a link: “Open in a new tab”.
 
 ## 0.97.1 · Deletion fixed
 
