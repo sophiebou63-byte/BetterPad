@@ -20,8 +20,38 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | 0.96.0 | Son du navigateur dans le micro, mises à jour d’extensions |
 | Décembre 2026 | 0.97.1 | Mode gaming toujours devant, suppression réparée |
 | Décembre 2026 | Bêta 6 | Tout se personnalise |
+| Décembre 2026 | 0.97.2 | Dossiers débranchés, annuler fiable |
+| Décembre 2026 | Bêta 11 | Placement libre, blocs à cacher, styles complets |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## Bêta 11 · Place tout où tu veux
+
+> Une bêta, à côté de la stable 0.97.2. Les Bêtas 7 à 10 ne sont jamais parues seules.
+
+- **Place tout où tu veux** : menu, dossiers, mixeur, lecteur, onglets, logo, boutons du haut. Chaque bloc se déplace et s'agrandit à la souris.
+- **Cache ce qui ne te sert pas** : un menu, un bouton, un bloc, une page des paramètres. Trois affichages prêts : Tout, Simple, Que les sons.
+- **Des styles complets** : un clic garde les couleurs, les images, les icônes, le placement et la barre gaming. « Mettre à jour » y ajoute tes derniers changements.
+- **Une barre gaming plus soignée** : des coins propres, et une deuxième image quand un bouton est activé.
+- **Plus légère** : elle s'ouvre plus vite et prend environ 30 % de mémoire en moins, d'après mes mesures.
+- **Disque débranché ?** Un son rangé dans un dossier relié absent attend, et son fichier suit quand le dossier revient.
+- **Annuler, en confiance**, dans l'appli et dans le studio, avec un message si le disque refuse d'enregistrer.
+
+## 0.97.2 · Dossiers débranchés, annuler fiable
+
+**Dossiers reliés**
+- **Dossier absent du PC (disque débranché) :** un son rangé dedans attend. Son fichier reste à sa place et suit quand le dossier revient, même après avoir fermé BetterPad.
+- **Un fichier remplacé par un autre de même taille et de même date** est maintenant remarqué. « Actualiser » relit vraiment chaque fichier : c'est un peu plus long sur les gros dossiers.
+- **Un fichier illisible :** un message le dit, et rien ne bouge.
+
+**Annuler**
+- Un son retiré, ajouté de nouveau, puis Annuler : tes réglages reviennent sur le son déjà là, sans doublon. Son image, ses boutons du pad et tes automatisations suivent.
+- Un ajout refusé par le disque ne laisse plus de trace dans Annuler.
+
+**Navigateur 2.5.1**
+
+- Reprends là où tu t'étais arrêté : tes onglets reviennent à l'ouverture. Historique, adresses proposées, recherche dans la page, zoom par site et plein écran. Une fenêtre privée reste toujours dans BetterPad, et effacer les données ne touche que le mode d'où tu le demandes.
+- **Téléchargement 1.1.1** : chaque fenêtre montre son propre téléchargement.
 
 ## Bêta 6 · Tout se personnalise
 

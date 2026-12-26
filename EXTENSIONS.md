@@ -18,8 +18,8 @@ The four official extensions. Click a name to download it.
 
 | Extension (click to download) | What it does | Size |
 | --- | --- | --- |
-| 🌐 **[Browser 2.4.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.4.1.betterpad)** | The web above your game, without ads or trackers. Its sound into your mic in one click. Needs BetterPad 0.96.0. | 9.3 MB |
-| ⬇️ **[Download 1.1.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.0.betterpad)** | A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder. | 130 MB |
+| 🌐 **[Browser 2.5.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-navigateur-2.5.1.betterpad)** | The web above your game, without ads or trackers. Its sound into your mic in one click. Needs BetterPad 0.96.0. | 9.3 MB |
+| ⬇️ **[Download 1.1.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-telechargement-1.1.1.betterpad)** | A video's audio (YouTube, X, TikTok…) as an MP3, straight into a BetterPad folder. | 130 MB |
 | 🎵 **[Music player 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-lecteur-musique-1.0.0.betterpad)** | Play/pause, next, previous for Spotify, Deezer, YouTube Music… with no account. | 7 KB |
 | ✨ **[Studio effects 1.0.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-extension-effets-studio-1.0.0.betterpad)** | Eight editor effects: Radio, Phone, Robot, Megaphone, Echo… | 9 KB |
 
@@ -34,7 +34,7 @@ The four official extensions. Click a name to download it.
 3. The percentage shows up. At the end, “Listen” plays the sound just for you.
 4. Want your friends to hear it live? The “Micro” button sends the Browser's sound into your mic.
 
-> **Good to know.** Browser 2.4.1 needs BetterPad 0.96.0. YouTube and Twitch often change their ads: some may get through, mostly on Twitch. The window stays in front of a windowed or borderless game, not exclusive fullscreen. Everything was tried with real videos, but not in a real game yet: [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) what you find. Only import what you have the right to use.
+> **Good to know.** Browser 2.5.1 needs BetterPad 0.96.0. YouTube and Twitch often change their ads: some may get through, mostly on Twitch. The window stays in front of a windowed or borderless game, not exclusive fullscreen. Everything was tried with real videos, but not in a real game yet: [tell me](https://github.com/sophiebou63-byte/BetterPad/issues/new/choose) what you find. Only import what you have the right to use.
 
 ### How to use them
 
@@ -140,7 +140,7 @@ Everything else: extensions that work, but that I present as showcases of what a
 
 ## Build your own extensions
 
-👉 **[Download the creator kit 4.15.0](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.15.0.zip)** (237 KB)
+👉 **[Download the creator kit 4.15.1](https://github.com/sophiebou63-byte/BetterPad/releases/download/extensions/BetterPad-kit-extensions-4.15.1.zip)** (238 KB)
 
 Extensions are made in **C# (.NET 10, Windows)**, with no access to BetterPad's code. The kit contains:
 - `outil\BetterPad.Extensions.dll`: what your extension uses to talk to BetterPad.

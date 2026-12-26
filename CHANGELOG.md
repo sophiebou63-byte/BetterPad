@@ -20,8 +20,38 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | 0.96.0 | Browser sound in the mic, extension updates |
 | December 2026 | 0.97.1 | Gaming mode stays in front, deletion fixed |
 | December 2026 | Beta 6 | Everything can be customized |
+| December 2026 | 0.97.2 | Unplugged folders, reliable undo |
+| December 2026 | Beta 11 | Free layout, blocks to hide, complete styles |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## Beta 11 · Put everything where you want
+
+> A beta, next to the stable 0.97.2. Betas 7 to 10 were never released on their own.
+
+- **Put everything where you want**: menu, folders, mixer, player, tabs, logo, top buttons. Move and resize each block with the mouse.
+- **Hide what you don't use**: a menu, a button, a block, a settings page. Three ready-made views: Everything, Simple, Just the sounds.
+- **Complete styles**: one click saves the colors, pictures, icons, layout and gaming bar. “Update” adds your latest changes.
+- **Tidier gaming bar**: clean corners, and a second picture when a button is on.
+- **Lighter**: it opens faster and uses about 30% less memory in my measurements.
+- **Unplugged drive?** A sound filed into a missing linked folder waits, and its file follows when the folder comes back.
+- **Undo you can trust**, in the app and in the studio, with a warning if the disk refuses to save.
+
+## 0.97.2 · Unplugged folders, reliable undo
+
+**Linked folders**
+- **Folder missing from the PC (unplugged drive):** a sound filed into it waits. Its file stays where it is and follows when the folder comes back, even after closing BetterPad.
+- **A file replaced by another one of the same size and date** is now noticed. “Refresh” really rereads every file, so it can take a little longer on big folders.
+- **A file that can't be read:** a message says so, and nothing moves.
+
+**Undo**
+- A sound removed, added again, then Undo: your settings come back on the sound already there, with no duplicate. Its picture, pad buttons and automations follow.
+- An import refused by the disk no longer leaves a trace in Undo.
+
+**Browser 2.5.1**
+
+- Pick up where you left off: your tabs come back when you open it. History, address suggestions, find in page, zoom per site and fullscreen. A private window always stays in BetterPad, and clearing data only affects the mode you do it from.
+- **Download 1.1.1**: each window shows its own download.
 
 ## Beta 6 · Everything can be customized
 
