@@ -22,8 +22,28 @@ Toute l'histoire de l'appli, de la plus récente à la toute première version. 
 | Décembre 2026 | Bêta 6 | Tout se personnalise |
 | Décembre 2026 | 0.97.2 | Dossiers débranchés, annuler fiable |
 | Décembre 2026 | Bêta 11 | Placement libre, blocs à cacher, styles complets |
+| Décembre 2026 | 0.98.1 | La bêta devient la version officielle |
 
 **Aller à :** [le pad, 0.17 à 0.27](#pad) · [les débuts, 0.1 à 0.14](#debuts)
+
+## 0.98.1 · La bêta devient la version officielle
+
+> Une seule BetterPad à partir de maintenant. Tout ce que les bêtas ont apporté est dedans, et l'installateur remplace la stable et la bêta en gardant tes sons, tes réglages et ton apparence. La 0.98.0 n'est jamais parue seule.
+
+**Son**
+- **Casque absent :** « Micro et moi » ne part plus dans le micro si la sortie choisie manque.
+- **Tout arrêter :** un son encore en préparation ne démarre plus après. Arrêter un seul son l'arrête aussi dans ton casque.
+- **Volume demandé par une extension ou l'API locale :** il s'applique maintenant aussi dans le micro.
+
+**Dossiers reliés**
+- **Un son déplacé puis retrouvé** joue le bon fichier, même si un autre a repris son ancien nom.
+- **Un dossier relié ailleurs pendant que des fichiers attendent :** BetterPad demande avant de les y envoyer.
+- **Un son retiré pendant que son disque est débranché** ne revient plus.
+
+**Extensions et automatisations**
+- Une extension désactivée le reste, et l'arrêter pendant son démarrage l'arrête vraiment.
+- Chaque durée d'inactivité part à son heure : 2 et 15 minutes ne partent plus ensemble.
+- Un effet vocal à 0 % est appliqué. Dans tes anciennes automatisations, un 0 devient une case vide, qui garde le dosage en cours : retape 0 si tu voulais vraiment 0 %.
 
 ## Bêta 11 · Place tout où tu veux
 

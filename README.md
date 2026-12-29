@@ -7,10 +7,9 @@
 <p align="center"><b>Play sounds, mix app audio and capture moments using your usual microphone.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-11/BetterPad-Beta-11-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-11/BetterPad-Beta-11-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad Beta 11</b>, the latest · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
-  <br><sub>Prefer the stable version? 0.97.2: <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.2/BetterPad-0.97.2-Setup.exe">installer</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.2/BetterPad-0.97.2-portable.zip">portable</a></sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.98.1/BetterPad-0.98.1-Setup.exe"><img alt="Download the installer" src="https://img.shields.io/badge/⬇_Installer-.exe_%C2%B7_70_MB-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.98.1/BetterPad-0.98.1-portable.zip"><img alt="Download the portable version" src="https://img.shields.io/badge/⬇_Portable_version-.zip_%C2%B7_65_MB-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.98.1</b> · Windows 10 or 11, 64-bit · Free, no account, no ads</sub>
 </p>
 
 <p align="center">
@@ -19,7 +18,7 @@
 
 <p align="center"><sub>BetterPad is a side project I'm sharing after losing my job. If you enjoy it and want to help, a small coffee is always appreciated: <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
 
-<p align="center"><img src="assets/screenshots/en/beta-home.png" alt="The BetterPad home page with a picture as its background and yellow buttons" width="100%"></p>
+<p align="center"><img src="assets/screenshots/en/custom-home.png" alt="The BetterPad home page with a picture as its background and yellow buttons" width="100%"></p>
 <p align="center"><sub>A customized home page: your picture, your colors, and your app mixer on the right.</sub></p>
 
 - 🎵 **Your sounds in your mic.** Friends hear them on Discord, VRChat, in games and calls.
@@ -32,7 +31,7 @@
 
 ## Ready in 4 steps
 
-1. **Install** BetterPad with the `Setup.exe` file from the [latest release](https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-11). No admin rights needed.
+1. **Install** BetterPad with the `Setup.exe` file from the [latest release](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.98.1). No admin rights needed.
 2. **Choose your mic**, the one you already use in Discord or your game.
 3. **Install the engine** on that mic. Windows asks for administrator approval and audio cuts out for a moment. No reboot.
 4. **Drop a sound** into the window and click ▶. In Discord, keep your usual mic.
@@ -41,15 +40,15 @@
 
 To send Spotify, your game or a video too: open the **Mixer** tab, switch on the apps you want, then **Start streaming**.
 
-## 🆕 New in Beta 11
+## 🆕 New in 0.98.1
 
 - 🧲 **Put everything where you want**: menu, folders, mixer, player, tabs, logo, top buttons. Move and resize each block with the mouse.
-- 🙈 **Hide what you don't use**: a menu, a button, a block, a settings page. Three ready-made views: Everything, Simple, Just the sounds.
-- 💾 **Complete styles**: one click saves the colors, pictures, icons, layout and gaming bar. “Update” adds your latest changes.
-- 🎮 **Tidier gaming bar**: clean corners, and a second picture when a button is on.
+- 🙈 **Hide what you don't use**: a menu, a button, a block, a settings page.
+- 🎨 **A studio for your look**: colors, shapes, font, pictures, icons and gaming bar, with ready-made styles. Yours are saved in one click.
 - ⚡ **Lighter**: it opens faster and uses about 30% less memory in my measurements.
-- 🔌 **Unplugged drive?** A sound filed into a missing linked folder waits, and its file follows when the folder comes back.
-- ↩️ **Undo you can trust**, in the app and in the studio, with a warning if the disk refuses to save.
+- 🛑 **Safer sounds**: if your headset is missing, nothing goes to the mic. “Stop all” also stops a sound still getting ready.
+- 📁 **Safer linked folders**: a sound that was moved plays the right file, and a sound you removed doesn't come back when a drive is plugged in again.
+- 🧩 **Extensions**: one you switched off stays off.
 
 ⚠️ Not tried in a real game or with a real phone yet.
 
@@ -222,7 +221,7 @@ BetterPad doesn't have a signing certificate yet, as they cost money, so Windows
 <summary><b>How do I update, or uninstall?</b></summary>
 <br>
 
-**Update:** close BetterPad, then run the new installer. Your sounds and settings are kept.
+**Update:** close BetterPad, then run the new installer. Your sounds and settings are kept. It also replaces the beta, if you had it.
 
 **Uninstall and restore your mic:**
 

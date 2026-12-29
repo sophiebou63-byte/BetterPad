@@ -7,10 +7,9 @@
 <p align="center"><b>Joue tes sons, mixe tes applis et capture les bons moments, avec ton micro habituel.</b></p>
 
 <p align="center">
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-11/BetterPad-Beta-11-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
-  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/beta-11/BetterPad-Beta-11-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
-  <br><sub><b>BetterPad Bêta 11</b>, la dernière · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
-  <br><sub>Tu préfères la version stable ? 0.97.2 : <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.2/BetterPad-0.97.2-Setup.exe">installateur</a> · <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.97.2/BetterPad-0.97.2-portable.zip">portable</a></sub>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.98.1/BetterPad-0.98.1-Setup.exe"><img alt="Télécharger l’installateur" src="https://img.shields.io/badge/⬇_Installateur-.exe_%C2%B7_70_Mo-00C795?style=for-the-badge"></a>
+  <a href="https://github.com/sophiebou63-byte/BetterPad/releases/download/v0.98.1/BetterPad-0.98.1-portable.zip"><img alt="Télécharger la version portable" src="https://img.shields.io/badge/⬇_Version_portable-.zip_%C2%B7_65_Mo-1F6FEB?style=for-the-badge"></a>
+  <br><sub><b>BetterPad 0.98.1</b> · Windows 10 ou 11, 64 bits · Gratuit, sans compte ni publicité</sub>
 </p>
 
 <p align="center">
@@ -19,7 +18,7 @@
 
 <p align="center"><sub>BetterPad est un projet perso que je partage après avoir perdu mon travail. S'il te plaît et que tu veux me donner un coup de pouce, un petit café fait toujours plaisir : <a href="https://paypal.me/SophieBoubou">paypal.me/SophieBoubou</a> 💛</sub></p>
 
-<p align="center"><img src="assets/screenshots/fr/beta-home.png" alt="L’accueil de BetterPad avec une image en fond et des boutons jaunes" width="100%"></p>
+<p align="center"><img src="assets/screenshots/fr/custom-home.png" alt="L’accueil de BetterPad avec une image en fond et des boutons jaunes" width="100%"></p>
 <p align="center"><sub>L'accueil personnalisé : ton image, tes couleurs, et le mixeur de tes applis à droite.</sub></p>
 
 - 🎵 **Tes sons dans ton micro.** Tes amis les entendent sur Discord, VRChat, en jeu ou en appel.
@@ -32,7 +31,7 @@
 
 ## Prêt en 4 étapes
 
-1. **Installe** BetterPad avec le fichier `Setup.exe` de la [dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/tag/beta-11). Pas besoin de droits administrateur.
+1. **Installe** BetterPad avec le fichier `Setup.exe` de la [dernière version](https://github.com/sophiebou63-byte/BetterPad/releases/tag/v0.98.1). Pas besoin de droits administrateur.
 2. **Choisis ton micro**, celui que tu utilises déjà dans Discord ou ton jeu.
 3. **Installe le moteur** sur ce micro. Windows demande ton accord administrateur et le son se coupe un instant. Pas de redémarrage.
 4. **Glisse un son** dans la fenêtre et clique sur ▶. Dans Discord, garde ton micro habituel.
@@ -41,15 +40,15 @@
 
 Pour envoyer aussi Spotify, ton jeu ou une vidéo : onglet **Mixeur**, active les applis voulues, puis **Démarrer la diffusion**.
 
-## 🆕 Nouveau dans la Bêta 11
+## 🆕 Nouveau dans la 0.98.1
 
 - 🧲 **Place tout où tu veux** : menu, dossiers, mixeur, lecteur, onglets, logo, boutons du haut. Chaque bloc se déplace et s'agrandit à la souris.
-- 🙈 **Cache ce qui ne te sert pas** : un menu, un bouton, un bloc, une page des paramètres. Trois affichages prêts : Tout, Simple, Que les sons.
-- 💾 **Des styles complets** : un clic garde les couleurs, les images, les icônes, le placement et la barre gaming. « Mettre à jour » y ajoute tes derniers changements.
-- 🎮 **Une barre gaming plus soignée** : des coins propres, et une deuxième image quand un bouton est activé.
+- 🙈 **Cache ce qui ne te sert pas** : un menu, un bouton, un bloc, une page des paramètres.
+- 🎨 **Un studio pour ton apparence** : couleurs, formes, police, images, icônes et barre gaming, avec des styles prêts. Les tiens s'enregistrent en un clic.
 - ⚡ **Plus légère** : elle s'ouvre plus vite et prend environ 30 % de mémoire en moins, d'après mes mesures.
-- 🔌 **Disque débranché ?** Un son rangé dans un dossier relié absent attend, et son fichier suit quand le dossier revient.
-- ↩️ **Annuler, en confiance**, dans l'appli et dans le studio, avec un message si le disque refuse d'enregistrer.
+- 🛑 **Des sons plus sûrs** : si ton casque manque, rien ne part dans le micro. « Tout arrêter » arrête aussi un son encore en préparation.
+- 📁 **Des dossiers reliés plus sûrs** : un son déplacé joue le bon fichier, et un son retiré ne revient pas quand tu rebranches un disque.
+- 🧩 **Extensions** : celle que tu as désactivée le reste.
 
 ⚠️ Pas encore essayée dans une vraie partie ni avec un vrai téléphone.
 
@@ -222,7 +221,7 @@ BetterPad n'a pas encore de certificat de signature, qui est payant. Windows ne 
 <summary><b>Comment mettre à jour, ou désinstaller ?</b></summary>
 <br>
 
-**Mettre à jour :** ferme BetterPad, puis lance le nouvel installateur. Tes sons et tes réglages sont gardés.
+**Mettre à jour :** ferme BetterPad, puis lance le nouvel installateur. Tes sons et tes réglages sont gardés. Il remplace aussi la bêta, si tu l'avais.
 
 **Désinstaller et retrouver ton micro comme avant :**
 

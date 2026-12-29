@@ -22,8 +22,28 @@ The app's whole history, from the latest to the very first version. Many of thes
 | December 2026 | Beta 6 | Everything can be customized |
 | December 2026 | 0.97.2 | Unplugged folders, reliable undo |
 | December 2026 | Beta 11 | Free layout, blocks to hide, complete styles |
+| December 2026 | 0.98.1 | The beta becomes the official version |
 
 **Jump to:** [the pad, 0.17 to 0.27](#pad) · [the early days, 0.1 to 0.14](#debuts)
+
+## 0.98.1 · The beta becomes the official version
+
+> Only one BetterPad from now on. It has everything the betas brought, and the installer replaces both the stable version and the beta while keeping your sounds, settings and look. 0.98.0 was never released on its own.
+
+**Sound**
+- **Missing headset:** “Mic and me” no longer plays into the mic if the chosen output is missing.
+- **Stop all:** a sound still getting ready no longer starts afterwards. Stopping one sound also stops it in your headset.
+- **Volume asked for by an extension or the local API:** it now applies in the mic too.
+
+**Linked folders**
+- **A moved sound that was found again** plays the right file, even if another one took its old name.
+- **A folder linked elsewhere while files are waiting:** BetterPad asks before sending them there.
+- **A sound removed while its drive was unplugged** no longer comes back.
+
+**Extensions and automations**
+- A disabled extension stays disabled, and stopping one while it starts really stops it.
+- Each idle time starts at its own time: 2 and 15 minutes no longer go off together.
+- A voice effect at 0% is applied. In your older automations, a 0 becomes an empty box, which keeps the current amount: type 0 again if you really wanted 0%.
 
 ## Beta 11 · Put everything where you want
 
